@@ -36,6 +36,7 @@ export const TEMPLATES = [
     themeColor: '#4285F4',
     cover: '/logos/Pattern.png',
     logo: '/logos/GDG_On_Campus_TMSL.png',
+    livePreview: true,
     ratio: 'Portrait card · made for LinkedIn & Instagram posts',
     component: GdgTmslMemberCard,
   },
