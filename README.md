@@ -25,6 +25,7 @@ Every template has its own page, its own design and its own link, so a host can 
 | --- | --- |
 | `/` | Template gallery — every card template on the platform |
 | `/GDG-TMSL/membercard` | GDG TMSL member card (Template #1) |
+| `/FOF/LEOxFOF-Kolkata` | FOF Kolkata × GDG TMSL × LEO Make-a-Thon attendee card (Template #2) |
 
 Template routes follow one pattern: `/<event>/<template>`.
 
@@ -33,6 +34,7 @@ Template routes follow one pattern: `/<event>/<template>`.
 | Template | Event | Route | Card |
 | --- | --- | --- | --- |
 | Member Card | GDG TMSL — Google Developer Groups On Campus, Techno Main Salt Lake | `/GDG-TMSL/membercard` | Portrait, sized for LinkedIn and Instagram posts |
+| Attendee Card | Friends of Figma Kolkata × GDG TMSL × LEO — Make-a-Thon | `/FOF/LEOxFOF-Kolkata` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 
 More templates are added over time. Each one is independent: its own route, favicon, title and design.
 
@@ -105,6 +107,7 @@ Deployment is on Vercel. `vercel.json` rewrites every route to `index.html` so s
 | `src/App.jsx` | App shell and routing |
 | `src/templates/registry.js` | Template registry — the single source of truth |
 | `src/templates/gdg-tmsl/` | Template #1: the GDG TMSL member card |
+| `src/templates/fof-kolkata/` | Template #2: the FOF Kolkata × LEO Make-a-Thon attendee card |
 | `src/pages/GalleryHome.jsx` | Platform home — the template gallery |
 | `src/utils/applyHead.js` | Per-route title, favicon and theme colour |
 | `src/components/` | Shared card components (frame, cropper, decorations) |

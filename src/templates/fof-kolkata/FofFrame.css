@@ -1,0 +1,461 @@
+/* ══════════════════════════════════════════
+   FofFrame.css — Make-a-Thon card styles
+   Scoped under .fof-kolkata-page
+   html2canvas compatible — NO clamp(), NO var() on card elements
+   ══════════════════════════════════════════ */
+
+.fof-kolkata-page .frame-outer {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  overflow: visible;
+}
+
+/* ── Checkerboard border ── */
+.fof-kolkata-page .frame-checkerboard {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  padding: 18px;
+  background-color: #E4EE86;
+  background-image:
+    linear-gradient(45deg, #F3A7C8 25%, transparent 25%, transparent 75%, #F3A7C8 75%),
+    linear-gradient(45deg, #F3A7C8 25%, transparent 25%, transparent 75%, #F3A7C8 75%);
+  background-size: 60px 60px;
+  background-position: 0 0, 30px 30px;
+  border-radius: 16px;
+}
+
+/* ── Inner cream card ── */
+.fof-kolkata-page .frame-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #FBF8F2;
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* ── Decorative dashed guide lines ── */
+.fof-kolkata-page .guide {
+  position: absolute;
+  border-color: #5C1B1B;
+  opacity: 0.6;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.fof-kolkata-page .guide-top {
+  top: 14px; left: 14px; right: 14px;
+  border-top: 2px dashed #5C1B1B;
+}
+
+.fof-kolkata-page .guide-bottom {
+  bottom: 14px; left: 14px; right: 14px;
+  border-bottom: 2px dashed #5C1B1B;
+}
+
+.fof-kolkata-page .guide-left {
+  left: 14px; top: 14px; bottom: 14px;
+  border-left: 2px dashed #5C1B1B;
+}
+
+.fof-kolkata-page .guide-right {
+  right: 14px; top: 14px; bottom: 14px;
+  border-right: 2px dashed #5C1B1B;
+}
+
+/* Left edge broken ticks */
+.fof-kolkata-page .guide-tick {
+  position: absolute;
+  left: 0;
+  width: 14px;
+  border-top: 2px dashed #5C1B1B;
+  opacity: 0.6;
+  z-index: 1;
+}
+.fof-kolkata-page .tick-1 { top: 25%; }
+.fof-kolkata-page .tick-2 { top: 40%; }
+.fof-kolkata-page .tick-3 { top: 55%; }
+.fof-kolkata-page .tick-4 { top: 70%; }
+
+/* ── Card decorations (inside card, included in download) ── */
+.fof-kolkata-page .card-deco {
+  position: absolute;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.85;
+}
+
+.fof-kolkata-page .deco-top-left { top: 22%; left: 16px; }
+.fof-kolkata-page .deco-top-right { top: 15%; right: 18px; }
+.fof-kolkata-page .deco-right-mid { right: 16px; top: 42%; }
+.fof-kolkata-page .deco-bottom-left { bottom: 90px; left: 16px; }
+.fof-kolkata-page .deco-bottom-right { bottom: 32px; right: 24px; }
+.fof-kolkata-page .deco-left-mid { left: 14px; top: 58%; }
+
+.fof-kolkata-page .logo-pill {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  padding: 6px 14px;
+  max-width: 100%;
+  z-index: 2;
+  flex-shrink: 0;
+}
+.fof-kolkata-page .logo-pill::before {
+  content: '';
+  position: absolute;
+  top: -2px; bottom: -2px; left: -2px; right: -2px;
+  background: #fff;
+  border: 2px solid #5C1B1B;
+  border-radius: 999px;
+  z-index: -1;
+}
+.fof-kolkata-page .logo-pill::after {
+  content: '';
+  position: absolute;
+  top: -2px; bottom: -6px; left: -2px; right: -2px;
+  background: #5C1B1B;
+  border-radius: 999px;
+  z-index: -2;
+}
+
+.fof-kolkata-page .logo-img {
+  height: 30px;
+  width: auto;
+  max-width: 80px;
+  object-fit: contain;
+  flex-shrink: 1;
+  min-width: 0;
+}
+
+.fof-kolkata-page .logo-fofkol { max-width: 90px; }
+.fof-kolkata-page .logo-tmsl { height: 32px; max-width: 32px; }
+.fof-kolkata-page .logo-gdg { max-width: 120px; }
+.fof-kolkata-page .logo-leo { max-width: 55px; }
+
+.fof-kolkata-page .logo-separator {
+  color: #5C1B1B;
+  font-weight: 700;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+/* ── Title block ── */
+.fof-kolkata-page .title-block {
+  text-align: center;
+  margin-top: 14px;
+  z-index: 2;
+  flex-shrink: 0;
+}
+
+.fof-kolkata-page .title-attending {
+  font-family: 'Baloo 2', sans-serif;
+  font-style: italic;
+  font-weight: 700;
+  font-size: 15px;
+  color: #5C1B1B;
+  letter-spacing: 1px;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.fof-kolkata-page .title-main {
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 800;
+  font-size: 36px;
+  color: #5C1B1B;
+  line-height: 1.1;
+  margin: 4px 0 0;
+  padding-bottom: 12px;
+}
+
+.fof-kolkata-page .subtitle-pill {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  padding: 5px 16px;
+  font-family: 'Baloo 2', sans-serif;
+  font-style: italic;
+  font-weight: 600;
+  font-size: 13px;
+  color: #5C1B1B;
+  z-index: 2;
+}
+.fof-kolkata-page .subtitle-pill::before {
+  content: '';
+  position: absolute;
+  top: -2px; bottom: -2px; left: -2px; right: -2px;
+  background: #F0ED9F;
+  border: 2px solid #5C1B1B;
+  border-radius: 999px;
+  z-index: -1;
+}
+.fof-kolkata-page .subtitle-pill::after {
+  content: '';
+  position: absolute;
+  top: -2px; bottom: -6px; left: -2px; right: -2px;
+  background: #5C1B1B;
+  border-radius: 999px;
+  z-index: -2;
+}
+
+/* ── Photo area ── */
+.fof-kolkata-page .photo-area {
+  margin-top: 16px;
+  width: 78%;
+  height: 42%;
+  flex-shrink: 0;
+  background: #E7E5E1;
+  border: 2px dashed #5C1B1B;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  z-index: 2;
+  position: relative;
+}
+
+.fof-kolkata-page .user-photo {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  display: block;
+}
+
+.fof-kolkata-page .photo-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  opacity: 0.7;
+}
+
+.fof-kolkata-page .photo-placeholder-text {
+  font-family: 'Baloo 2', sans-serif;
+  font-style: italic;
+  font-weight: 600;
+  color: #5C1B1B;
+  font-size: 12px;
+}
+
+/* ── Remove photo button ── */
+.fof-kolkata-page .remove-photo-btn {
+  position: absolute;
+  top: 40%;
+  right: 14%;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgba(92, 27, 27, 0.85);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #fff;
+  cursor: pointer;
+  z-index: 10;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  transition: transform 0.15s ease, background 0.15s ease;
+  line-height: 1;
+  padding: 0;
+}
+
+.fof-kolkata-page .remove-photo-btn:hover {
+  background: rgba(92, 27, 27, 1);
+  transform: scale(1.15);
+}
+
+/* ── Info row (date + location) ── */
+.fof-kolkata-page .info-row {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Baloo 2', sans-serif;
+  font-style: italic;
+  font-weight: 600;
+  color: #5C1B1B;
+  font-size: 12px;
+  line-height: 14px;
+  z-index: 2;
+  flex-shrink: 0;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+  justify-content: center;
+}
+
+.fof-kolkata-page .info-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  line-height: 1;
+}
+
+.fof-kolkata-page .info-divider {
+  opacity: 0.5;
+}
+
+/* ── Bottom pill ── */
+.fof-kolkata-page .bottom-pill {
+  position: relative;
+  margin-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  padding: 7px 16px;
+  font-family: 'Baloo 2', sans-serif;
+  font-style: italic;
+  font-weight: 700;
+  font-size: 12px;
+  color: #5C1B1B;
+  z-index: 2;
+  text-align: center;
+  flex-shrink: 0;
+}
+.fof-kolkata-page .bottom-pill::before {
+  content: '';
+  position: absolute;
+  top: -2px; bottom: -2px; left: -2px; right: -2px;
+  background: #F3AFC9;
+  border: 2px solid #5C1B1B;
+  border-radius: 999px;
+  z-index: -1;
+}
+.fof-kolkata-page .bottom-pill::after {
+  content: '';
+  position: absolute;
+  top: -2px; bottom: -6px; left: -2px; right: -2px;
+  background: #5C1B1B;
+  border-radius: 999px;
+  z-index: -2;
+}
+
+/* ── Responsive tweaks ── */
+@media (max-width: 380px) {
+  .fof-kolkata-page .frame-checkerboard {
+    background-size: 45px 45px;
+    padding: 10px;
+  }
+
+  .fof-kolkata-page .frame-inner {
+    padding: 18px;
+  }
+
+  .fof-kolkata-page .logo-pill {
+    gap: 3px;
+    padding: 3px 6px;
+  }
+
+  .fof-kolkata-page .logo-img { height: 20px; max-width: 50px; }
+  .fof-kolkata-page .logo-fofkol { max-width: 55px; }
+  .fof-kolkata-page .logo-tmsl { height: 22px; max-width: 22px; }
+  .fof-kolkata-page .logo-gdg { max-width: 70px; }
+  .fof-kolkata-page .logo-leo { max-width: 40px; }
+  .fof-kolkata-page .logo-separator { font-size: 12px; }
+  .fof-kolkata-page .title-attending { font-size: 11px; }
+  .fof-kolkata-page .title-main { font-size: 22px; }
+  .fof-kolkata-page .subtitle-pill { font-size: 10px; padding: 4px 10px; }
+  .fof-kolkata-page .info-row { font-size: 9px; gap: 4px; margin-top: 6px; }
+  .fof-kolkata-page .bottom-pill { font-size: 9px; padding: 5px 10px; margin-top: 6px; }
+  .fof-kolkata-page .remove-photo-btn { width: 24px; height: 24px; font-size: 12px; }
+}
+
+@media (min-width: 381px) and (max-width: 480px) {
+  .fof-kolkata-page .frame-checkerboard {
+    background-size: 55px 55px;
+    padding: 14px;
+  }
+  .fof-kolkata-page .frame-inner {
+    padding: 18px;
+  }
+  .fof-kolkata-page .logo-pill { gap: 5px; padding: 4px 10px; }
+  .fof-kolkata-page .logo-img { height: 25px; max-width: 75px; }
+  .fof-kolkata-page .logo-fofkol { max-width: 80px; }
+  .fof-kolkata-page .logo-tmsl { height: 26px; max-width: 26px; }
+  .fof-kolkata-page .logo-gdg { max-width: 100px; }
+  .fof-kolkata-page .logo-leo { max-width: 45px; }
+  .fof-kolkata-page .logo-separator { font-size: 14px; }
+  .fof-kolkata-page .title-attending { font-size: 13px; }
+  .fof-kolkata-page .title-main { font-size: 28px; padding-bottom: 8px; }
+  .fof-kolkata-page .subtitle-pill { font-size: 11px; padding: 5px 12px; }
+  .fof-kolkata-page .info-row { font-size: 10px; gap: 6px; margin-top: 8px; }
+  .fof-kolkata-page .bottom-pill { font-size: 10px; padding: 6px 14px; margin-top: 8px; }
+  .fof-kolkata-page .remove-photo-btn { width: 26px; height: 26px; font-size: 13px; }
+}
+
+@media (min-width: 520px) {
+  .fof-kolkata-page .frame-checkerboard {
+    background-size: 70px 70px;
+    border-radius: 18px;
+    padding: 22px;
+  }
+
+  .fof-kolkata-page .frame-inner { border-radius: 14px; padding: 22px; }
+  .fof-kolkata-page .logo-img { height: 36px; max-width: 100px; }
+  .fof-kolkata-page .logo-fofkol { max-width: 110px; }
+  .fof-kolkata-page .logo-tmsl { height: 38px; max-width: 38px; }
+  .fof-kolkata-page .logo-gdg { max-width: 140px; }
+  .fof-kolkata-page .logo-leo { max-width: 70px; }
+  .fof-kolkata-page .logo-separator { font-size: 18px; }
+  .fof-kolkata-page .title-block { margin-top: 18px; }
+  .fof-kolkata-page .title-attending { font-size: 17px; }
+  .fof-kolkata-page .title-main { font-size: 42px; margin: 4px 0 12px; }
+  .fof-kolkata-page .subtitle-pill { font-size: 15px; padding: 7px 18px; }
+  .fof-kolkata-page .photo-area { margin-top: 18px; border-radius: 22px; }
+  .fof-kolkata-page .info-row { margin-top: 14px; font-size: 14px; gap: 10px; }
+  .fof-kolkata-page .bottom-pill { margin-top: 12px; font-size: 14px; padding: 9px 20px; }
+}
+
+/* ── html2canvas Export Overrides ── */
+.fof-kolkata-page .is-exporting .subtitle-pill {
+  padding-top: 1px !important;
+  padding-bottom: 9px !important;
+}
+
+.fof-kolkata-page .is-exporting .bottom-pill {
+  padding-top: 2px !important;
+  padding-bottom: 12px !important;
+}
+
+.fof-kolkata-page .is-exporting .logo-separator {
+  position: relative;
+  bottom: 2px !important;
+}
+
+.fof-kolkata-page .is-exporting .info-item svg {
+  position: relative;
+  top: 3px !important;
+}
+
+@media (max-width: 480px) {
+  .fof-kolkata-page .is-exporting .subtitle-pill {
+    padding-top: 0px !important;
+    padding-bottom: 8px !important;
+  }
+  .fof-kolkata-page .is-exporting .bottom-pill {
+    padding-top: 1px !important;
+    padding-bottom: 9px !important;
+  }
+}

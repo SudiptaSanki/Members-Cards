@@ -1,0 +1,513 @@
+/* ══════════════════════════════════════════
+   FofKolkataAttendeeCard.css — Scoped under .fof-kolkata-page
+   (cream, pink, lime, maroon palette)
+   ══════════════════════════════════════════ */
+
+.fof-kolkata-page {
+  --maroon: #5C1B1B;
+  --pink: #F3A7C8;
+  --lime: #E4EE86;
+  --cream: #FBF8F2;
+  --gray: #E7E5E1;
+  --pill-yellow: #F0ED9F;
+  --pill-pink: #F3AFC9;
+
+  font-family: 'Nunito', sans-serif;
+  color: #5C1B1B;
+  position: relative;
+}
+
+.fof-kolkata-page.app {
+  font-family: 'Nunito', sans-serif;
+  color: #5C1B1B;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background:
+    radial-gradient(ellipse at 20% 0%, rgba(243, 167, 200, 0.25) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 100%, rgba(228, 238, 134, 0.25) 0%, transparent 50%),
+    #FBF8F2;
+  padding: 0 16px;
+}
+
+/* ── Header ── */
+.fof-kolkata-page .app-header {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 24px 0 16px;
+  width: 100%;
+  max-width: 520px;
+}
+
+.fof-kolkata-page .app-title {
+  font-family: 'Baloo 2', sans-serif;
+  font-size: clamp(26px, 7vw, 36px);
+  font-weight: 800;
+  color: #5C1B1B;
+  line-height: 1.2;
+}
+
+.fof-kolkata-page .app-subtitle {
+  font-size: clamp(12px, 3vw, 15px);
+  color: rgba(92, 27, 27, 0.55);
+  margin-top: 4px;
+  font-weight: 600;
+}
+
+/* ── Main ── */
+.fof-kolkata-page .app-main {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 520px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-bottom: 20px;
+}
+
+/* ── Preview section ── */
+.fof-kolkata-page .preview-section {
+  display: block;
+  width: 100%;
+  animation: fofFadeIn 0.4s ease-out;
+}
+
+/* ── Upload section ── */
+.fof-kolkata-page .upload-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  animation: fofFadeIn 0.5s ease-out 0.1s both;
+}
+
+/* ── Hidden inputs ── */
+.fof-kolkata-page .hidden-input {
+  display: none;
+}
+
+/* ── Drop zone ── */
+.fof-kolkata-page .drop-zone {
+  width: 100%;
+  min-height: 80px;
+  border: 2.5px dashed rgba(92, 27, 27, 0.3);
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  background: rgba(228, 238, 134, 0.08);
+  padding: 16px;
+  box-shadow: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.fof-kolkata-page .drop-zone:hover,
+.fof-kolkata-page .drop-zone--active {
+  border-color: #5C1B1B;
+  background: rgba(228, 238, 134, 0.18);
+  transform: scale(1.01);
+  box-shadow: none;
+}
+
+.fof-kolkata-page .drop-zone--has-photo {
+  border-color: rgba(76, 175, 80, 0.5);
+  background: rgba(76, 175, 80, 0.06);
+  min-height: 56px;
+}
+
+.fof-kolkata-page .drop-zone--has-photo:hover {
+  border-color: rgba(76, 175, 80, 0.8);
+  background: rgba(76, 175, 80, 0.1);
+}
+
+.fof-kolkata-page .drop-zone-prompt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: #5C1B1B;
+}
+
+.fof-kolkata-page .drop-zone-text {
+  font-weight: 700;
+  font-size: 15px;
+  color: #5C1B1B;
+}
+
+.fof-kolkata-page .drop-zone-hint {
+  font-size: 12px;
+  opacity: 0.45;
+  color: #5C1B1B;
+}
+
+.fof-kolkata-page .drop-zone-success {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #388E3C;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* ── Buttons ── */
+.fof-kolkata-page .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 999px;
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 14px 24px;
+  transition: all 0.2s ease;
+  min-height: 48px;
+  border: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.fof-kolkata-page .btn:active {
+  transform: scale(0.97);
+}
+
+.fof-kolkata-page .btn-camera {
+  background: rgba(92, 27, 27, 0.06);
+  color: #5C1B1B;
+  border: 1.5px solid rgba(92, 27, 27, 0.2);
+  width: 100%;
+  box-shadow: none;
+}
+
+.fof-kolkata-page .btn-camera:hover {
+  background: rgba(92, 27, 27, 0.12);
+  border-color: rgba(92, 27, 27, 0.4);
+  color: #5C1B1B;
+}
+
+.fof-kolkata-page .action-buttons {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.fof-kolkata-page .btn-download {
+  flex: 1;
+  background: #5C1B1B;
+  color: #FBF8F2;
+  box-shadow: 0 4px 16px rgba(92, 27, 27, 0.25);
+}
+
+.fof-kolkata-page .btn-download:hover:not(:disabled) {
+  background: #7a2a2a;
+  box-shadow: 0 6px 20px rgba(92, 27, 27, 0.35);
+  transform: translateY(-1px);
+}
+
+.fof-kolkata-page .btn-download:disabled {
+  background: #5C1B1B;
+  color: #FBF8F2;
+  opacity: 0.35;
+  box-shadow: 0 4px 16px rgba(92, 27, 27, 0.25);
+  cursor: not-allowed;
+}
+
+.fof-kolkata-page .btn-download:disabled:active {
+  transform: none;
+}
+
+.fof-kolkata-page .btn-reset {
+  background: rgba(92, 27, 27, 0.06);
+  color: #5C1B1B;
+  border: 1.5px solid rgba(92, 27, 27, 0.2);
+  padding: 14px 18px;
+}
+
+.fof-kolkata-page .btn-reset:hover {
+  background: rgba(92, 27, 27, 0.12);
+  border-color: rgba(92, 27, 27, 0.4);
+  color: #5C1B1B;
+}
+
+/* ── Footer ── */
+.fof-kolkata-page .app-footer {
+  position: relative;
+  z-index: 1;
+  padding: 20px 0;
+  text-align: center;
+  width: 100%;
+  max-width: 520px;
+}
+
+.fof-kolkata-page .app-footer p {
+  font-size: 12px;
+  color: rgba(92, 27, 27, 0.35);
+}
+
+/* ── Background Decorations ── */
+.fof-kolkata-page .bg-decorations {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.fof-kolkata-page .anim-flower,
+.fof-kolkata-page .anim-sparkle,
+.fof-kolkata-page .anim-blob {
+  position: absolute;
+}
+
+.fof-kolkata-page .flower-1 {
+  width: 80px;
+  top: 10%;
+  left: 8%;
+  animation: fofFloatUp 6s ease-in-out infinite;
+}
+
+.fof-kolkata-page .flower-2 {
+  width: 100px;
+  bottom: 12%;
+  right: 8%;
+  animation: fofFloatDown 7s ease-in-out infinite;
+}
+
+.fof-kolkata-page .sparkle-1 {
+  width: 60px;
+  top: 15%;
+  right: 15%;
+  left: auto;
+  animation: fofSpinSlow 15s linear infinite;
+}
+
+.fof-kolkata-page .sparkle-2 {
+  width: 50px;
+  bottom: 20%;
+  left: 12%;
+  top: auto;
+  right: auto;
+  animation: fofSpinSlow 12s linear infinite reverse;
+}
+
+.fof-kolkata-page .blob-1 {
+  width: 300px;
+  top: -5%;
+  right: -5%;
+  animation: fofPulseSoft 8s ease-in-out infinite;
+  filter: blur(8px);
+}
+
+.fof-kolkata-page .blob-2 {
+  width: 250px;
+  bottom: -10%;
+  left: -5%;
+  animation: fofPulseSoft 9s ease-in-out infinite 2s;
+  filter: blur(8px);
+}
+
+/* ── Cropper Modal ── */
+.fof-kolkata-page .cropper-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+  backdrop-filter: blur(4px);
+}
+
+.fof-kolkata-page .cropper-modal-content {
+  background: var(--cream);
+  width: 100%;
+  max-width: 500px;
+  border-radius: 20px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  border: 2px solid var(--maroon);
+}
+
+.fof-kolkata-page .cropper-title {
+  margin: 0;
+  color: var(--maroon);
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 800;
+  font-size: 24px;
+  text-align: center;
+}
+
+.fof-kolkata-page .cropper-subtitle {
+  margin: 0;
+  color: rgba(92, 27, 27, 0.7);
+  font-family: 'Nunito', sans-serif;
+  font-size: 14px;
+  text-align: center;
+}
+
+.fof-kolkata-page .cropper-container {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+  min-height: 300px;
+  max-height: 400px;
+  background: #333;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid var(--maroon);
+}
+
+.fof-kolkata-page .reactEasyCrop_Container {
+  border-radius: 10px;
+}
+
+.fof-kolkata-page .cropper-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 10px;
+}
+
+.fof-kolkata-page .zoom-label {
+  font-family: 'Baloo 2', sans-serif;
+  font-weight: 700;
+  color: var(--maroon);
+  font-size: 16px;
+}
+
+.fof-kolkata-page .zoom-slider {
+  width: 100%;
+  accent-color: var(--maroon);
+}
+
+.fof-kolkata-page .cropper-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.fof-kolkata-page .cropper-btn-cancel {
+  flex: 1;
+  background: var(--gray);
+  color: var(--maroon);
+  font-size: 16px;
+  border: none;
+}
+
+.fof-kolkata-page .cropper-btn-apply {
+  flex: 2;
+  background: var(--maroon);
+  color: #fff;
+  font-size: 16px;
+  box-shadow: 0px 3px 0px rgba(0, 0, 0, 0.2);
+}
+
+/* ── Responsive ── */
+@media (max-width: 600px) {
+  .fof-kolkata-page .anim-sparkle { display: block; }
+  .fof-kolkata-page .flower-1 { width: 60px; top: 5%; left: 5%; }
+  .fof-kolkata-page .flower-2 { width: 70px; bottom: 5%; right: 5%; }
+  .fof-kolkata-page .sparkle-1 { width: 45px; top: 8%; right: 10%; }
+  .fof-kolkata-page .sparkle-2 { width: 40px; bottom: 10%; left: 5%; }
+  .fof-kolkata-page .blob-1 { width: 200px; }
+  .fof-kolkata-page .blob-2 { width: 180px; }
+}
+
+@media (max-width: 480px) {
+  .fof-kolkata-page .cropper-modal-overlay {
+    padding: 10px;
+  }
+  .fof-kolkata-page .cropper-modal-content {
+    padding: 16px;
+  }
+  .fof-kolkata-page .cropper-container {
+    height: 50vh;
+  }
+}
+
+@media (max-width: 380px) {
+  .fof-kolkata-page.app {
+    padding: 0 10px;
+  }
+
+  .fof-kolkata-page .app-header {
+    padding: 16px 0 8px;
+  }
+
+  .fof-kolkata-page .btn {
+    padding: 12px 18px;
+    font-size: 14px;
+    min-height: 44px;
+  }
+
+  .fof-kolkata-page .drop-zone {
+    min-height: 64px;
+    padding: 12px;
+  }
+
+  .fof-kolkata-page .action-buttons {
+    flex-direction: column;
+  }
+}
+
+@media (min-width: 768px) {
+  .fof-kolkata-page.app {
+    padding: 0 24px;
+  }
+
+  .fof-kolkata-page .app-header {
+    padding: 32px 0 16px;
+  }
+}
+
+/* ── Animations ── */
+@keyframes fofFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fofFloatUp {
+  0% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-20px) rotate(5deg); }
+  100% { transform: translateY(0) rotate(0deg); }
+}
+
+@keyframes fofFloatDown {
+  0% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(20px) rotate(-5deg); }
+  100% { transform: translateY(0) rotate(0deg); }
+}
+
+@keyframes fofSpinSlow {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes fofPulseSoft {
+  0% { transform: scale(1); opacity: 0.8; }
+  50% { transform: scale(1.1); opacity: 1; }
+  100% { transform: scale(1); opacity: 0.8; }
+}
