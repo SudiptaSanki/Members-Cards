@@ -42,7 +42,19 @@ export default function GalleryHome({ onNavigate }) {
               onClick={(e) => open(e, t.path)}
               aria-label={`Open the ${t.event} ${t.name} template`}
             >
-              <img src={t.cover} alt="" loading="lazy" />
+              {t.livePreview ? (
+                <span className="gallery-card-preview" aria-hidden="true">
+                  <img src={t.cover} alt="" loading="lazy" />
+                  <iframe
+                    src={t.path}
+                    title={`${t.event} ${t.name} — live preview`}
+                    loading="lazy"
+                    tabIndex={-1}
+                  />
+                </span>
+              ) : (
+                <img src={t.cover} alt="" loading="lazy" />
+              )}
             </a>
             <div className="gallery-card-body">
               <img className="gallery-card-logo" src={t.logo} alt={t.eventFull} loading="lazy" />
