@@ -1,5 +1,24 @@
 import GdgTmslMemberCard from './gdg-tmsl/GdgTmslMemberCard';
 import FofKolkataAttendeeCard from './fof-kolkata/FofKolkataAttendeeCard';
+import HackNightParticipantCard from './hacknight/HackNightParticipantCard';
+
+const HACKNIGHT_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#070B08"/><text x="50" y="66" font-family="monospace" font-size="40" font-weight="bold" fill="#33FF66" text-anchor="middle">&gt;_</text></svg>',
+  );
+
+const HACKNIGHT_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#070B08"/><text x="50" y="66" font-family="monospace" font-size="40" font-weight="bold" fill="#33FF66" text-anchor="middle">&gt;_</text></svg>',
+  );
+
+const HACKNIGHT_COVER =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200"><defs><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#33FF66" stroke-opacity="0.14"/></pattern></defs><rect width="320" height="200" fill="#070B08"/><rect width="320" height="200" fill="url(#g)"/><rect x="86" y="22" width="148" height="156" rx="8" fill="#0B120C" stroke="#2E7D46" stroke-width="2"/><text x="160" y="86" font-family="monospace" font-size="34" font-weight="bold" fill="#33FF66" text-anchor="middle">&gt;_</text><rect x="112" y="106" width="96" height="7" rx="3.5" fill="#33FF66" fill-opacity="0.55"/><rect x="126" y="124" width="68" height="7" rx="3.5" fill="#FFB000" fill-opacity="0.75"/><rect x="118" y="142" width="84" height="7" rx="3.5" fill="#33FF66" fill-opacity="0.3"/></svg>',
+  );
 
 const FOF_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
@@ -70,6 +89,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: FofKolkataAttendeeCard,
+  },
+  {
+    id: 'hacknight-participant',
+    event: 'HackNight ’26',
+    eventFull: 'HackNight ’26 — a 24-hour hackathon',
+    name: 'Participant Card',
+    path: '/HackNight/participant-card',
+    title: 'HackNight ’26 | Participant Card Generator',
+    description:
+      'Create your HackNight ’26 participant card. Add your photo, name and team, and download it in high quality!',
+    favicon: HACKNIGHT_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#070B08',
+    cover: HACKNIGHT_COVER,
+    logo: HACKNIGHT_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: HackNightParticipantCard,
   },
 ];
 
