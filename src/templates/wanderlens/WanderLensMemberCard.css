@@ -1,0 +1,430 @@
+/* ══════════════════════════════════════════
+   WanderLensMemberCard.css — Scoped under .wanderlens-page
+   (warm off-white editorial film: sepia + olive, serif type)
+   ══════════════════════════════════════════ */
+
+.wanderlens-page {
+  --wl-paper: #F7F2E9;
+  --wl-card: #FFFDF7;
+  --wl-ink: #2B2620;
+  --wl-sepia: #8A6D3B;
+  --wl-olive: #6B7250;
+  --wl-line: #D8CFBC;
+
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+  color: var(--wl-ink);
+  position: relative;
+}
+
+.wanderlens-page.app {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(138, 109, 59, 0.07) 0%, transparent 55%),
+    #F7F2E9;
+  padding: 0 16px;
+}
+
+/* ── Header ── */
+.wanderlens-page .app-header {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 28px 0 16px;
+  width: 100%;
+  max-width: 520px;
+}
+
+.wanderlens-page .app-title {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+  font-size: clamp(30px, 8vw, 40px);
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  color: var(--wl-ink);
+  line-height: 1.15;
+}
+
+.wanderlens-page .app-subtitle {
+  font-style: italic;
+  font-size: clamp(13px, 3.4vw, 15.5px);
+  color: var(--wl-sepia);
+  margin-top: 6px;
+}
+
+/* ── Main ── */
+.wanderlens-page .app-main {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 520px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-bottom: 20px;
+}
+
+.wanderlens-page .preview-section {
+  display: block;
+  width: 100%;
+  animation: wlFadeIn 0.4s ease-out;
+}
+
+.wanderlens-page .upload-section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+  animation: wlFadeIn 0.5s ease-out 0.1s both;
+}
+
+.wanderlens-page .hidden-input {
+  display: none;
+}
+
+/* ── Identity inputs (editorial, bottom rule only) ── */
+.wanderlens-page .wl-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.wanderlens-page .wl-field-label {
+  font-size: 11px;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--wl-sepia);
+}
+
+.wanderlens-page .wl-input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--wl-ink);
+  border-radius: 0;
+  color: var(--wl-ink);
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+  font-size: 17px;
+  padding: 8px 2px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.wanderlens-page .wl-input::placeholder {
+  color: rgba(43, 38, 32, 0.3);
+  font-style: italic;
+}
+
+.wanderlens-page .wl-input:focus {
+  border-bottom: 2px solid var(--wl-sepia);
+}
+
+/* ── Drop zone ── */
+.wanderlens-page .drop-zone {
+  width: 100%;
+  min-height: 80px;
+  border: 1px dashed rgba(138, 109, 59, 0.55);
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  background: rgba(255, 253, 247, 0.6);
+  padding: 16px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.wanderlens-page .drop-zone:hover,
+.wanderlens-page .drop-zone--active {
+  border-color: var(--wl-sepia);
+  background: rgba(138, 109, 59, 0.07);
+}
+
+.wanderlens-page .drop-zone--has-photo {
+  border-color: rgba(107, 114, 80, 0.65);
+  background: rgba(107, 114, 80, 0.06);
+  min-height: 56px;
+}
+
+.wanderlens-page .drop-zone-prompt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--wl-sepia);
+}
+
+.wanderlens-page .drop-zone-text {
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--wl-ink);
+}
+
+.wanderlens-page .drop-zone-hint {
+  font-size: 12px;
+  font-style: italic;
+  opacity: 0.55;
+  color: var(--wl-ink);
+}
+
+.wanderlens-page .drop-zone-success {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--wl-olive);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* ── Buttons ── */
+.wanderlens-page .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 3px;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+  font-weight: 700;
+  font-size: 13.5px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 14px 24px;
+  transition: all 0.2s ease;
+  min-height: 48px;
+  border: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.wanderlens-page .btn:active {
+  transform: scale(0.98);
+}
+
+.wanderlens-page .btn-camera {
+  background: transparent;
+  color: var(--wl-ink);
+  border: 1px solid var(--wl-ink);
+  width: 100%;
+}
+
+.wanderlens-page .btn-camera:hover {
+  background: rgba(43, 38, 32, 0.06);
+}
+
+.wanderlens-page .action-buttons {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.wanderlens-page .btn-download {
+  flex: 1;
+  background: var(--wl-ink);
+  color: #FFFDF7;
+  box-shadow: 0 4px 16px rgba(43, 38, 32, 0.22);
+}
+
+.wanderlens-page .btn-download:hover:not(:disabled) {
+  background: #453D33;
+  transform: translateY(-1px);
+}
+
+.wanderlens-page .btn-download:disabled {
+  background: var(--wl-ink);
+  color: #FFFDF7;
+  opacity: 0.3;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.wanderlens-page .btn-download:disabled:active {
+  transform: none;
+}
+
+.wanderlens-page .btn-reset {
+  background: transparent;
+  color: var(--wl-ink);
+  border: 1px solid var(--wl-ink);
+  padding: 14px 18px;
+}
+
+.wanderlens-page .btn-reset:hover {
+  background: rgba(43, 38, 32, 0.06);
+}
+
+/* ── Footer ── */
+.wanderlens-page .app-footer {
+  position: relative;
+  z-index: 1;
+  padding: 20px 0;
+  text-align: center;
+  width: 100%;
+  max-width: 520px;
+}
+
+.wanderlens-page .app-footer p {
+  font-size: 12px;
+  font-style: italic;
+  color: rgba(43, 38, 32, 0.4);
+}
+
+/* ── Cropper Modal (shared FofImageCropper, editorial skin) ── */
+.wanderlens-page .cropper-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(30, 26, 20, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+  backdrop-filter: blur(4px);
+}
+
+.wanderlens-page .cropper-modal-content {
+  background: var(--wl-card);
+  width: 100%;
+  max-width: 500px;
+  border-radius: 4px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  border: 1px solid var(--wl-ink);
+}
+
+.wanderlens-page .cropper-title {
+  margin: 0;
+  color: var(--wl-ink);
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+  font-weight: 400;
+  font-size: 23px;
+  text-align: center;
+}
+
+.wanderlens-page .cropper-subtitle {
+  margin: 0;
+  color: rgba(43, 38, 32, 0.65);
+  font-size: 13.5px;
+  font-style: italic;
+  text-align: center;
+}
+
+.wanderlens-page .cropper-container {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+  min-height: 300px;
+  max-height: 400px;
+  background: #211D17;
+  border-radius: 3px;
+  overflow: hidden;
+  border: 1px solid var(--wl-ink);
+}
+
+.wanderlens-page .reactEasyCrop_Container {
+  border-radius: 3px;
+}
+
+.wanderlens-page .cropper-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 10px;
+}
+
+.wanderlens-page .zoom-label {
+  font-weight: 700;
+  color: var(--wl-sepia);
+  font-size: 14px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.wanderlens-page .zoom-slider {
+  width: 100%;
+  accent-color: var(--wl-sepia);
+}
+
+.wanderlens-page .cropper-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.wanderlens-page .cropper-btn-cancel {
+  flex: 1;
+  background: transparent;
+  color: var(--wl-ink);
+  border: 1px solid var(--wl-ink);
+  font-size: 13px;
+}
+
+.wanderlens-page .cropper-btn-apply {
+  flex: 2;
+  background: var(--wl-ink);
+  color: #FFFDF7;
+  font-size: 13px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 480px) {
+  .wanderlens-page .cropper-modal-overlay {
+    padding: 10px;
+  }
+  .wanderlens-page .cropper-modal-content {
+    padding: 16px;
+  }
+  .wanderlens-page .cropper-container {
+    height: 50vh;
+  }
+}
+
+@media (max-width: 380px) {
+  .wanderlens-page.app {
+    padding: 0 10px;
+  }
+  .wanderlens-page .app-header {
+    padding: 20px 0 10px;
+  }
+  .wanderlens-page .btn {
+    padding: 12px 18px;
+    min-height: 44px;
+  }
+  .wanderlens-page .drop-zone {
+    min-height: 64px;
+    padding: 12px;
+  }
+  .wanderlens-page .action-buttons {
+    flex-direction: column;
+  }
+}
+
+@media (min-width: 768px) {
+  .wanderlens-page.app {
+    padding: 0 24px;
+  }
+  .wanderlens-page .app-header {
+    padding: 36px 0 18px;
+  }
+}
+
+/* ── Animations ── */
+@keyframes wlFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

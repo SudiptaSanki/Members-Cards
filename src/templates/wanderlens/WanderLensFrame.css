@@ -1,0 +1,211 @@
+/* ══════════════════════════════════════════
+   WanderLensFrame.css — WanderLens member card
+   Scoped under .wanderlens-page
+   html2canvas compatible — NO clamp(), NO var() on card elements
+   ══════════════════════════════════════════ */
+
+.wanderlens-page .wl-frame-outer {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  overflow: visible;
+}
+
+/* ── Card (4:5) ── */
+.wanderlens-page .wl-card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  background: #FFFDF7;
+  border: 1px solid #D8CFBC;
+  outline: 1px solid #E7DFCE;
+  outline-offset: -7px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0 16px 44px rgba(43, 38, 32, 0.14);
+}
+
+/* ── Film-strip sprocket edge ── */
+.wanderlens-page .wl-filmstrip {
+  width: 36px;
+  flex-shrink: 0;
+  background: #211D17;
+  display: flex;
+  justify-content: center;
+  padding: 10px 0;
+}
+
+.wanderlens-page .wl-sprockets {
+  width: 14px;
+  height: 100%;
+  background-image: repeating-linear-gradient(
+    180deg,
+    #EFE7D6 0px,
+    #EFE7D6 12px,
+    transparent 12px,
+    transparent 27px
+  );
+  border-radius: 3px;
+}
+
+/* ── Content ── */
+.wanderlens-page .wl-card-content {
+  flex: 1;
+  padding: 22px 24px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+}
+
+.wanderlens-page .wl-brand {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+  font-size: 19px;
+  letter-spacing: 0.42em;
+  margin-right: -0.42em;
+  color: #2B2620;
+  text-align: center;
+}
+
+.wanderlens-page .wl-brand-sub {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+  font-size: 9.5px;
+  letter-spacing: 0.3em;
+  margin-right: -0.3em;
+  color: #8A6D3B;
+  text-align: center;
+  margin-top: 5px;
+}
+
+.wanderlens-page .wl-rule {
+  width: 100%;
+  border-top: 1px solid #2B2620;
+  margin: 13px 0 15px;
+  position: relative;
+}
+
+.wanderlens-page .wl-rule::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 0;
+  right: 0;
+  border-top: 1px solid #D8CFBC;
+}
+
+/* ── Photo ── */
+.wanderlens-page .wl-photo-wrap {
+  position: relative;
+  width: 176px;
+  height: 176px;
+  flex-shrink: 0;
+}
+
+.wanderlens-page .wl-user-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border: 1px solid #2B2620;
+  outline: 1px solid #D8CFBC;
+  outline-offset: 4px;
+}
+
+.wanderlens-page .wl-photo-placeholder {
+  width: 100%;
+  height: 100%;
+  border: 1px solid #2B2620;
+  outline: 1px solid #D8CFBC;
+  outline-offset: 4px;
+  background: #F3EDDF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  text-align: center;
+}
+
+.wanderlens-page .wl-photo-placeholder-text {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+  font-style: italic;
+  font-size: 14px;
+  color: #8A6D3B;
+}
+
+.wanderlens-page .wl-remove-photo-btn {
+  position: absolute;
+  bottom: 6px;
+  right: 6px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #FFFDF7;
+  border: 1px solid #2B2620;
+  color: #2B2620;
+  font-size: 12px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 5;
+}
+
+.wanderlens-page .wl-caption {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+  font-style: italic;
+  font-size: 12.5px;
+  color: #6B7250;
+  margin-top: 12px;
+  text-align: center;
+}
+
+/* ── Identity ── */
+.wanderlens-page .wl-name {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+  font-size: 31px;
+  font-weight: 400;
+  color: #2B2620;
+  line-height: 1.15;
+  text-align: center;
+  margin-top: 10px;
+  word-break: break-word;
+}
+
+.wanderlens-page .wl-chapter {
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+  font-size: 11px;
+  letter-spacing: 0.26em;
+  margin-right: -0.26em;
+  color: #8A6D3B;
+  text-align: center;
+  margin-top: 7px;
+}
+
+/* ── Bottom register ── */
+.wanderlens-page .wl-register {
+  margin-top: auto;
+  width: 100%;
+  border-top: 1px solid #2B2620;
+  padding-top: 9px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+  font-size: 9.5px;
+  letter-spacing: 0.18em;
+  color: #2B2620;
+}
+
+.wanderlens-page .wl-register-mid {
+  color: #6B7250;
+}
+
+@media (max-width: 400px) {
+  .wanderlens-page .wl-photo-wrap { width: 152px; height: 152px; }
+  .wanderlens-page .wl-name { font-size: 26px; }
+  .wanderlens-page .wl-card-content { padding: 18px 16px 14px 14px; }
+  .wanderlens-page .wl-filmstrip { width: 28px; }
+  .wanderlens-page .wl-sprockets { width: 11px; }
+}
