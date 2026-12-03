@@ -1,6 +1,25 @@
 import GdgTmslMemberCard from './gdg-tmsl/GdgTmslMemberCard';
 import FofKolkataAttendeeCard from './fof-kolkata/FofKolkataAttendeeCard';
 import HackNightParticipantCard from './hacknight/HackNightParticipantCard';
+import WanderLensMemberCard from './wanderlens/WanderLensMemberCard';
+
+const WANDERLENS_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="14" fill="#F7F2E9"/><rect x="5" y="5" width="90" height="90" rx="10" fill="none" stroke="#2B2620" stroke-width="3"/><text x="50" y="68" font-family="Georgia, serif" font-size="52" fill="#8A6D3B" text-anchor="middle">W</text></svg>',
+  );
+
+const WANDERLENS_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="14" fill="#F7F2E9"/><rect x="5" y="5" width="90" height="90" rx="10" fill="none" stroke="#2B2620" stroke-width="3"/><text x="50" y="68" font-family="Georgia, serif" font-size="52" fill="#8A6D3B" text-anchor="middle">W</text></svg>',
+  );
+
+const WANDERLENS_COVER =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200"><rect width="320" height="200" fill="#F7F2E9"/><rect x="18" y="0" width="30" height="200" fill="#211D17"/><g fill="#EFE7D6"><rect x="26" y="10" width="14" height="11" rx="2"/><rect x="26" y="36" width="14" height="11" rx="2"/><rect x="26" y="62" width="14" height="11" rx="2"/><rect x="26" y="88" width="14" height="11" rx="2"/><rect x="26" y="114" width="14" height="11" rx="2"/><rect x="26" y="140" width="14" height="11" rx="2"/><rect x="26" y="166" width="14" height="11" rx="2"/></g><rect x="72" y="24" width="224" height="152" fill="#FFFDF7" stroke="#2B2620" stroke-width="1.5"/><text x="184" y="86" font-family="Georgia, serif" font-size="44" fill="#8A6D3B" text-anchor="middle">W</text><rect x="124" y="106" width="120" height="5" rx="2.5" fill="#2B2620" fill-opacity="0.65"/><rect x="142" y="122" width="84" height="5" rx="2.5" fill="#6B7250" fill-opacity="0.6"/><rect x="104" y="146" width="160" height="1.5" fill="#2B2620"/></svg>',
+  );
 
 const HACKNIGHT_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
@@ -107,6 +126,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: HackNightParticipantCard,
+  },
+  {
+    id: 'wanderlens-membercard',
+    event: 'WanderLens',
+    eventFull: 'WanderLens Photo Walks — a photography community',
+    name: 'Member Card',
+    path: '/WanderLens/member-card',
+    title: 'WanderLens | Member Card Generator',
+    description:
+      'Create your WanderLens Photo Walks member card. Add your photo, name and chapter, and download it in high quality!',
+    favicon: WANDERLENS_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#F7F2E9',
+    cover: WANDERLENS_COVER,
+    logo: WANDERLENS_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: WanderLensMemberCard,
   },
 ];
 
