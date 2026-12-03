@@ -1,0 +1,305 @@
+/* ══════════════════════════════════════════
+   HackNightFrame.css — HackNight '26 participant card
+   Scoped under .hacknight-page
+   html2canvas compatible — NO clamp(), NO var() on card elements
+   ══════════════════════════════════════════ */
+
+.hacknight-page .hn-frame-outer {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  overflow: visible;
+}
+
+/* ── Terminal window card (4:5) ── */
+.hacknight-page .hn-card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  background: #070B08;
+  border: 1px solid #2E7D46;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 0 1px rgba(51, 255, 102, 0.12), 0 18px 50px rgba(0, 0, 0, 0.55);
+}
+
+/* Faint terminal grid */
+.hacknight-page .hn-card-grid {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-image:
+    linear-gradient(rgba(51, 255, 102, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(51, 255, 102, 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Scanlines */
+.hacknight-page .hn-card-scanlines {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.22) 0px,
+    rgba(0, 0, 0, 0.22) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* ── Title bar ── */
+.hacknight-page .hn-titlebar {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 11px 14px;
+  background: #0B120C;
+  border-bottom: 1px solid #1E3A28;
+}
+
+.hacknight-page .hn-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.hacknight-page .hn-dot-amber { background: #FFB000; }
+.hacknight-page .hn-dot-green { background: #33FF66; }
+.hacknight-page .hn-dot-dim { background: #3A4A3E; }
+
+.hacknight-page .hn-titlebar-path {
+  font-family: ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, Consolas, monospace;
+  font-size: 11px;
+  color: #7EE2A0;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  overflow: hidden;
+  margin-left: 4px;
+}
+
+.hacknight-page .hn-titlebar-tty {
+  margin-left: auto;
+  font-family: ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, Consolas, monospace;
+  font-size: 10px;
+  color: #FFB000;
+  letter-spacing: 0.14em;
+}
+
+/* ── Card body ── */
+.hacknight-page .hn-card-body {
+  position: relative;
+  z-index: 2;
+  padding: 16px 20px 18px;
+  display: flex;
+  flex-direction: column;
+  height: calc(100% - 41px);
+}
+
+.hacknight-page .hn-prompt {
+  font-family: ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, Consolas, monospace;
+  font-size: 12px;
+  color: #4C7A5B;
+  margin-bottom: 2px;
+}
+
+.hacknight-page .hn-name {
+  font-family: ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, Consolas, monospace;
+  font-size: 30px;
+  font-weight: 700;
+  color: #33FF66;
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  word-break: break-word;
+  margin-bottom: 8px;
+}
+
+.hacknight-page .hn-cursor {
+  display: inline-block;
+  width: 15px;
+  height: 24px;
+  background: #33FF66;
+  margin-left: 7px;
+  vertical-align: -3px;
+  animation: hnBlink 1.05s steps(1) infinite;
+}
+
+.hacknight-page .hn-team {
+  font-family: ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, Consolas, monospace;
+  font-size: 17px;
+  font-weight: 600;
+  color: #FFB000;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 14px;
+  word-break: break-word;
+}
+
+/* ── Photo feed ── */
+.hacknight-page .hn-photo-wrap {
+  position: relative;
+  width: 168px;
+  height: 168px;
+  margin: 0 auto 14px;
+  flex-shrink: 0;
+}
+
+.hacknight-page .hn-user-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border: 1px solid #2E7D46;
+}
+
+.hacknight-page .hn-photo-placeholder {
+  width: 100%;
+  height: 100%;
+  border: 1px solid #2E7D46;
+  background: #0B120C;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px;
+  text-align: center;
+}
+
+.hacknight-page .hn-photo-placeholder-text {
+  font-family: ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, Consolas, monospace;
+  font-size: 13px;
+  font-weight: 700;
+  color: #33FF66;
+  letter-spacing: 0.12em;
+}
+
+.hacknight-page .hn-photo-placeholder-sub {
+  font-family: ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, Consolas, monospace;
+  font-size: 10px;
+  color: #4C7A5B;
+}
+
+.hacknight-page .hn-photo-scanlines {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(51, 255, 102, 0.05) 0px,
+    rgba(51, 255, 102, 0.05) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+  pointer-events: none;
+}
+
+.hacknight-page .hn-photo-rec {
+  position: absolute;
+  top: 7px;
+  right: 9px;
+  font-family: ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, Consolas, monospace;
+  font-size: 9px;
+  letter-spacing: 0.14em;
+  color: #FFB000;
+}
+
+/* Corner brackets */
+.hacknight-page .hn-corner {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.hacknight-page .hn-corner-tl { top: -6px; left: -6px; border-top: 2px solid #33FF66; border-left: 2px solid #33FF66; }
+.hacknight-page .hn-corner-tr { top: -6px; right: -6px; border-top: 2px solid #33FF66; border-right: 2px solid #33FF66; }
+.hacknight-page .hn-corner-bl { bottom: -6px; left: -6px; border-bottom: 2px solid #33FF66; border-left: 2px solid #33FF66; }
+.hacknight-page .hn-corner-br { bottom: -6px; right: -6px; border-bottom: 2px solid #33FF66; border-right: 2px solid #33FF66; }
+
+.hacknight-page .hn-remove-photo-btn {
+  position: absolute;
+  bottom: 6px;
+  right: 6px;
+  width: 26px;
+  height: 26px;
+  border-radius: 4px;
+  background: #0B120C;
+  border: 1px solid #2E7D46;
+  color: #33FF66;
+  font-size: 13px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 5;
+}
+
+/* ── Meta block ── */
+.hacknight-page .hn-meta {
+  font-family: ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, Consolas, monospace;
+  font-size: 11.5px;
+  line-height: 1.75;
+  color: #9FD8B2;
+  border-top: 1px dashed #1E3A28;
+  padding-top: 10px;
+}
+
+.hacknight-page .hn-meta-key {
+  color: #4C7A5B;
+  display: inline-block;
+  min-width: 86px;
+}
+
+.hacknight-page .hn-meta-granted {
+  color: #33FF66;
+  font-weight: 700;
+}
+
+/* ── Barcode ── */
+.hacknight-page .hn-barcode-row {
+  margin-top: auto;
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+  padding-top: 10px;
+}
+
+.hacknight-page .hn-barcode {
+  flex: 1;
+  height: 40px;
+  background-image: repeating-linear-gradient(
+    90deg,
+    #33FF66 0px, #33FF66 2px, transparent 2px, transparent 5px,
+    #33FF66 5px, #33FF66 8px, transparent 8px, transparent 10px,
+    #33FF66 10px, #33FF66 11px, transparent 11px, transparent 15px,
+    #33FF66 15px, #33FF66 18px, transparent 18px, transparent 20px,
+    #33FF66 20px, #33FF66 21px, transparent 21px, transparent 24px
+  );
+  opacity: 0.75;
+}
+
+.hacknight-page .hn-barcode-id {
+  font-family: ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, Consolas, monospace;
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  color: #FFB000;
+  padding-bottom: 2px;
+}
+
+@keyframes hnBlink {
+  0%, 55% { opacity: 1; }
+  56%, 100% { opacity: 0; }
+}
+
+@media (max-width: 400px) {
+  .hacknight-page .hn-name { font-size: 25px; }
+  .hacknight-page .hn-photo-wrap { width: 148px; height: 148px; }
+  .hacknight-page .hn-card-body { padding: 14px 16px 16px; }
+}
