@@ -2,6 +2,24 @@ import GdgTmslMemberCard from './gdg-tmsl/GdgTmslMemberCard';
 import FofKolkataAttendeeCard from './fof-kolkata/FofKolkataAttendeeCard';
 import HackNightParticipantCard from './hacknight/HackNightParticipantCard';
 import WanderLensMemberCard from './wanderlens/WanderLensMemberCard';
+import SoundCircleMemberCard from './soundcircle/SoundCircleMemberCard';
+import SOUNDCIRCLE_SAMPLE_B64 from './soundcircle/assets/card-sample.webp.b64?raw';
+/* Cover is the sample card as a data URI (see cardArt.js for why
+   the artwork travels as base64 text). */
+const SOUNDCIRCLE_SAMPLE = `data:image/webp;base64,${SOUNDCIRCLE_SAMPLE_B64.trim()}`;
+
+const SOUNDCIRCLE_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#1B1035"/><circle cx="50" cy="50" r="30" fill="none" stroke="#FFF6E8" stroke-width="6"/><circle cx="50" cy="50" r="12" fill="#FF4D8D"/><circle cx="50" cy="50" r="3" fill="#FFF6E8"/></svg>',
+  );
+
+const SOUNDCIRCLE_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#1B1035"/><circle cx="50" cy="50" r="30" fill="none" stroke="#FFF6E8" stroke-width="6"/><circle cx="50" cy="50" r="12" fill="#FF4D8D"/><circle cx="50" cy="50" r="3" fill="#FFF6E8"/></svg>',
+  );
+
 import PixelPlayMemberCard from './pixelplay/PixelPlayMemberCard';
 import PIXELPLAY_SAMPLE_B64 from './pixelplay/assets/card-sample.webp.b64?raw';
 /* Cover is the sample card as a data URI (see cardArt.js for why
@@ -161,6 +179,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: WanderLensMemberCard,
+  },
+  {
+    id: 'soundcircle-membercard',
+    event: 'SoundCircle',
+    eventFull: 'SoundCircle — an open-mic & jam community',
+    name: 'Member Card',
+    path: '/SoundCircle/member-card',
+    title: 'SoundCircle | Member Card Generator',
+    description:
+      'Create your SoundCircle open-mic & jam community member card. Add your photo, name and sound, and download it in high quality!',
+    favicon: SOUNDCIRCLE_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#1B1035',
+    cover: SOUNDCIRCLE_SAMPLE,
+    logo: SOUNDCIRCLE_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: SoundCircleMemberCard,
   },
   {
     id: 'pixelplay-membercard',

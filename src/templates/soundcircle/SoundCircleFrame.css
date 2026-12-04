@@ -1,0 +1,64 @@
+/* ══════════════════════════════════════════
+   SoundCircleFrame.css — SoundCircle member card
+   Image-first: the card is a stack of layers (artwork image,
+   photo, SVG text layer, artwork overlay) in a 520×650 space.
+   Scoped under .soundcircle-page
+   ══════════════════════════════════════════ */
+
+.soundcircle-page .sc-frame-outer {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  overflow: visible;
+}
+
+/* ── Night-violet vinyl card (4:5) ── */
+.soundcircle-page .sc-card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 0 1px rgba(255, 246, 232, 0.14), 0 18px 50px rgba(0, 0, 0, 0.55);
+}
+
+.soundcircle-page .sc-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+  user-select: none;
+}
+
+.soundcircle-page .sc-photo {
+  position: absolute;
+  object-fit: cover;
+  display: block;
+}
+
+.soundcircle-page .sc-textlayer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}
+
+.soundcircle-page .sc-remove-photo-btn {
+  position: absolute;
+  border-radius: 4px;
+  background: #1b1035;
+  border: 1px solid #fff6e8;
+  color: #fff6e8;
+  font-size: 13px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 5;
+  cursor: pointer;
+  padding: 0;
+}
