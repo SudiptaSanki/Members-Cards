@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="650" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <!-- Photo window dressing: cream border + accent dots.
+       Drawn over the member photo (transparent everywhere else). -->
+  <g clip-path="url(#cardClip)">
+    <rect x="170.5" y="150.5" width="179" height="179" fill="none" stroke="#FFF6E8" stroke-width="2.5"/>
+    <circle cx="350" cy="150" r="8" fill="#FFB020"/>
+    <circle cx="170" cy="330" r="8" fill="#FF4D8D"/>
+  </g>
+</svg>
