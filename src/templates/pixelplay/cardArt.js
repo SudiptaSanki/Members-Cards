@@ -1,6 +1,6 @@
-import backUrl from './assets/card-back.webp';
-import frontUrl from './assets/card-front.webp';
-import sampleUrl from './assets/card-sample.webp';
+import backB64 from './assets/card-back.webp.b64?raw';
+import frontB64 from './assets/card-front.webp.b64?raw';
+import sampleB64 from './assets/card-sample.webp.b64?raw';
 import {
   CARD_W,
   CARD_H,
@@ -12,9 +12,16 @@ import {
 } from './cardLayout';
 
 export { CARD_W, CARD_H, PHOTO_RECT, TEXTS, SANS_FONT, memberId };
-export const BACK_URL = backUrl;
-export const FRONT_URL = frontUrl;
-export const SAMPLE_URL = sampleUrl;
+/*
+ * Artwork transport: the GitHub connector cannot write binary files
+ * (create_or_update_file stores the string it is given, and
+ * push_files accepts UTF-8 text only), so the WebP artwork is stored
+ * in the repo as base64 text and decoded to a data URI here. The
+ * bytes are exactly the verified WebP files.
+ */
+export const BACK_URL = `data:image/webp;base64,${backB64.trim()}`;
+export const FRONT_URL = `data:image/webp;base64,${frontB64.trim()}`;
+export const SAMPLE_URL = `data:image/webp;base64,${sampleB64.trim()}`;
 
 /** Dynamic text runs for a member, shared by preview and download. */
 export function buildTexts(name, role) {

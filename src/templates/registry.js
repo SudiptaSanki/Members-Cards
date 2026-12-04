@@ -3,7 +3,10 @@ import FofKolkataAttendeeCard from './fof-kolkata/FofKolkataAttendeeCard';
 import HackNightParticipantCard from './hacknight/HackNightParticipantCard';
 import WanderLensMemberCard from './wanderlens/WanderLensMemberCard';
 import PixelPlayMemberCard from './pixelplay/PixelPlayMemberCard';
-import PIXELPLAY_SAMPLE from './pixelplay/assets/card-sample.webp';
+import PIXELPLAY_SAMPLE_B64 from './pixelplay/assets/card-sample.webp.b64?raw';
+/* Cover is the sample card as a data URI (see cardArt.js for why
+   the artwork travels as base64 text). */
+const PIXELPLAY_SAMPLE = `data:image/webp;base64,${PIXELPLAY_SAMPLE_B64.trim()}`;
 
 const PIXELPLAY_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
