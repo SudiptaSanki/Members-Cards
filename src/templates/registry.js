@@ -2,6 +2,20 @@ import GdgTmslMemberCard from './gdg-tmsl/GdgTmslMemberCard';
 import FofKolkataAttendeeCard from './fof-kolkata/FofKolkataAttendeeCard';
 import HackNightParticipantCard from './hacknight/HackNightParticipantCard';
 import WanderLensMemberCard from './wanderlens/WanderLensMemberCard';
+import PixelPlayMemberCard from './pixelplay/PixelPlayMemberCard';
+import PIXELPLAY_SAMPLE from './pixelplay/assets/card-sample.webp';
+
+const PIXELPLAY_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="14" fill="#F4EFE4"/><circle cx="28" cy="28" r="22" fill="#E8442E"/><circle cx="74" cy="72" r="18" fill="#2456E6"/><rect x="62" y="12" width="24" height="24" fill="#F2B705"/></svg>',
+  );
+
+const PIXELPLAY_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="14" fill="#F4EFE4"/><circle cx="28" cy="28" r="22" fill="#E8442E"/><circle cx="74" cy="72" r="18" fill="#2456E6"/><rect x="62" y="12" width="24" height="24" fill="#F2B705"/></svg>',
+  );
 
 const WANDERLENS_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
@@ -144,6 +158,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: WanderLensMemberCard,
+  },
+  {
+    id: 'pixelplay-membercard',
+    event: 'PixelPlay',
+    eventFull: 'PixelPlay — a UI/UX design community',
+    name: 'Member Card',
+    path: '/PixelPlay/member-card',
+    title: 'PixelPlay | Member Card Generator',
+    description:
+      'Create your PixelPlay UI/UX design community member card. Add your photo, name and focus, and download it in high quality!',
+    favicon: PIXELPLAY_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#F4EFE4',
+    cover: PIXELPLAY_SAMPLE,
+    logo: PIXELPLAY_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: PixelPlayMemberCard,
   },
 ];
 

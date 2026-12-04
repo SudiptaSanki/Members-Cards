@@ -1,0 +1,440 @@
+/* ══════════════════════════════════════════
+   PixelPlayMemberCard.css — Scoped under .pixelplay-page
+   (warm paper, ink, Bauhaus red / blue / yellow)
+   ══════════════════════════════════════════ */
+
+.pixelplay-page {
+  --pp-bg: #f4efe4;
+  --pp-paper: #fffdf7;
+  --pp-ink: #16130e;
+  --pp-red: #e8442e;
+  --pp-blue: #2456e6;
+  --pp-yellow: #f2b705;
+  --pp-muted: rgba(22, 19, 14, 0.6);
+
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  color: var(--pp-ink);
+  position: relative;
+}
+
+.pixelplay-page.app {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background:
+    radial-gradient(circle at 88% 4%, rgba(232, 68, 46, 0.1) 0, transparent 26%),
+    radial-gradient(circle at 6% 12%, rgba(36, 86, 230, 0.1) 0, transparent 24%),
+    var(--pp-bg);
+  padding: 0 16px;
+}
+
+/* ── Header ── */
+.pixelplay-page .app-header {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 26px 0 16px;
+  width: 100%;
+  max-width: 520px;
+}
+
+.pixelplay-page .app-title {
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  font-size: clamp(30px, 8vw, 40px);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--pp-ink);
+  line-height: 1.1;
+}
+
+.pixelplay-page .app-title::after {
+  content: '';
+  display: block;
+  width: 64px;
+  height: 8px;
+  margin: 10px auto 0;
+  background: linear-gradient(90deg, var(--pp-red) 0 33%, var(--pp-blue) 33% 66%, var(--pp-yellow) 66% 100%);
+}
+
+.pixelplay-page .app-subtitle {
+  font-size: clamp(12px, 3vw, 14px);
+  color: var(--pp-muted);
+  margin-top: 10px;
+}
+
+/* ── Main ── */
+.pixelplay-page .app-main {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 520px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-bottom: 20px;
+}
+
+.pixelplay-page .preview-section {
+  display: block;
+  width: 100%;
+  animation: ppFadeIn 0.4s ease-out;
+}
+
+.pixelplay-page .upload-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  animation: ppFadeIn 0.5s ease-out 0.1s both;
+}
+
+.pixelplay-page .hidden-input {
+  display: none;
+}
+
+/* ── Identity inputs ── */
+.pixelplay-page .pp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pixelplay-page .pp-field-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pp-ink);
+}
+
+.pixelplay-page .pp-input {
+  width: 100%;
+  background: var(--pp-paper);
+  border: 2px solid var(--pp-ink);
+  border-radius: 4px;
+  color: var(--pp-ink);
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px 14px;
+  outline: none;
+  transition: box-shadow 0.2s ease;
+}
+
+.pixelplay-page .pp-input::placeholder {
+  color: rgba(22, 19, 14, 0.35);
+  font-weight: 400;
+}
+
+.pixelplay-page .pp-input:focus {
+  box-shadow: 4px 4px 0 var(--pp-yellow);
+}
+
+/* ── Drop zone ── */
+.pixelplay-page .drop-zone {
+  width: 100%;
+  min-height: 80px;
+  border: 2px dashed rgba(22, 19, 14, 0.45);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  background: rgba(255, 253, 247, 0.6);
+  padding: 16px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.pixelplay-page .drop-zone:hover,
+.pixelplay-page .drop-zone--active {
+  border-color: var(--pp-blue);
+  background: rgba(36, 86, 230, 0.06);
+}
+
+.pixelplay-page .drop-zone--has-photo {
+  border-color: var(--pp-ink);
+  background: rgba(242, 183, 5, 0.12);
+  min-height: 56px;
+}
+
+.pixelplay-page .drop-zone-prompt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--pp-ink);
+}
+
+.pixelplay-page .drop-zone-text {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--pp-ink);
+}
+
+.pixelplay-page .drop-zone-hint {
+  font-size: 11.5px;
+  opacity: 0.55;
+  color: var(--pp-ink);
+}
+
+.pixelplay-page .drop-zone-success {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--pp-ink);
+  font-weight: 700;
+  font-size: 13.5px;
+}
+
+/* ── Buttons ── */
+.pixelplay-page .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 4px;
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  font-weight: 800;
+  font-size: 14.5px;
+  padding: 14px 24px;
+  transition: all 0.2s ease;
+  min-height: 48px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.pixelplay-page .btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0 0 0 var(--pp-ink);
+}
+
+.pixelplay-page .btn-camera {
+  background: var(--pp-paper);
+  color: var(--pp-ink);
+  border: 2px solid var(--pp-ink);
+  box-shadow: 4px 4px 0 var(--pp-ink);
+  width: 100%;
+}
+
+.pixelplay-page .btn-camera:hover {
+  background: var(--pp-yellow);
+}
+
+.pixelplay-page .action-buttons {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.pixelplay-page .btn-download {
+  flex: 1;
+  background: var(--pp-red);
+  color: #fffdf7;
+  border: 2px solid var(--pp-ink);
+  box-shadow: 4px 4px 0 var(--pp-ink);
+}
+
+.pixelplay-page .btn-download:hover:not(:disabled) {
+  background: #d63a24;
+}
+
+.pixelplay-page .btn-download:disabled {
+  background: var(--pp-red);
+  color: #fffdf7;
+  opacity: 0.35;
+  box-shadow: 4px 4px 0 var(--pp-ink);
+  cursor: not-allowed;
+}
+
+.pixelplay-page .btn-download:disabled:active {
+  transform: none;
+}
+
+.pixelplay-page .btn-reset {
+  background: var(--pp-paper);
+  color: var(--pp-ink);
+  border: 2px solid var(--pp-ink);
+  box-shadow: 4px 4px 0 var(--pp-ink);
+  padding: 14px 18px;
+}
+
+.pixelplay-page .btn-reset:hover {
+  background: var(--pp-yellow);
+}
+
+/* ── Footer ── */
+.pixelplay-page .app-footer {
+  position: relative;
+  z-index: 1;
+  padding: 20px 0;
+  text-align: center;
+  width: 100%;
+  max-width: 520px;
+}
+
+.pixelplay-page .app-footer p {
+  font-size: 11.5px;
+  color: rgba(22, 19, 14, 0.45);
+}
+
+/* ── Cropper Modal (shared FofImageCropper, Bauhaus skin) ── */
+.pixelplay-page .cropper-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(22, 19, 14, 0.82);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+  backdrop-filter: blur(4px);
+}
+
+.pixelplay-page .cropper-modal-content {
+  background: var(--pp-paper);
+  width: 100%;
+  max-width: 500px;
+  border-radius: 6px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 8px 8px 0 rgba(22, 19, 14, 0.9);
+  border: 2px solid var(--pp-ink);
+}
+
+.pixelplay-page .cropper-title {
+  margin: 0;
+  color: var(--pp-ink);
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  font-weight: 800;
+  font-size: 21px;
+  text-align: center;
+}
+
+.pixelplay-page .cropper-subtitle {
+  margin: 0;
+  color: var(--pp-muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+.pixelplay-page .cropper-container {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+  min-height: 300px;
+  max-height: 400px;
+  background: #000;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 2px solid var(--pp-ink);
+}
+
+.pixelplay-page .reactEasyCrop_Container {
+  border-radius: 4px;
+}
+
+.pixelplay-page .cropper-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 10px;
+}
+
+.pixelplay-page .zoom-label {
+  font-weight: 700;
+  color: var(--pp-ink);
+  font-size: 14px;
+}
+
+.pixelplay-page .zoom-slider {
+  width: 100%;
+  accent-color: var(--pp-blue);
+}
+
+.pixelplay-page .cropper-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.pixelplay-page .cropper-btn-cancel {
+  flex: 1;
+  background: var(--pp-paper);
+  color: var(--pp-ink);
+  border: 2px solid var(--pp-ink);
+  box-shadow: 3px 3px 0 var(--pp-ink);
+  font-size: 14px;
+}
+
+.pixelplay-page .cropper-btn-apply {
+  flex: 2;
+  background: var(--pp-red);
+  color: #fffdf7;
+  border: 2px solid var(--pp-ink);
+  box-shadow: 3px 3px 0 var(--pp-ink);
+  font-size: 14px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 480px) {
+  .pixelplay-page .cropper-modal-overlay {
+    padding: 10px;
+  }
+  .pixelplay-page .cropper-modal-content {
+    padding: 16px;
+  }
+  .pixelplay-page .cropper-container {
+    height: 50vh;
+  }
+}
+
+@media (max-width: 380px) {
+  .pixelplay-page.app {
+    padding: 0 10px;
+  }
+  .pixelplay-page .app-header {
+    padding: 18px 0 10px;
+  }
+  .pixelplay-page .btn {
+    padding: 12px 18px;
+    font-size: 13.5px;
+    min-height: 44px;
+  }
+  .pixelplay-page .drop-zone {
+    min-height: 64px;
+    padding: 12px;
+  }
+  .pixelplay-page .action-buttons {
+    flex-direction: column;
+  }
+}
+
+@media (min-width: 768px) {
+  .pixelplay-page.app {
+    padding: 0 24px;
+  }
+  .pixelplay-page .app-header {
+    padding: 34px 0 18px;
+  }
+}
+
+/* ── Animations ── */
+@keyframes ppFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
