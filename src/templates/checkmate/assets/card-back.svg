@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="650" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Card stock: paper covers y 0–96 and y 296–650 — the photo
+         band (y 96–296) stays open so the photograph shows through. -->
+    <rect x="0" y="0" width="520" height="96" fill="#F5F1E8"/>
+    <rect x="0" y="296" width="520" height="354" fill="#F5F1E8"/>
+
+    <!-- Brand: mini chessboard mark -->
+    <g>
+      <rect x="24" y="30" width="32" height="32" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+      <g fill="#111111">
+        <rect x="24" y="30" width="8" height="8"/>
+        <rect x="40" y="30" width="8" height="8"/>
+        <rect x="32" y="38" width="8" height="8"/>
+        <rect x="48" y="38" width="8" height="8"/>
+        <rect x="24" y="46" width="8" height="8"/>
+        <rect x="40" y="46" width="8" height="8"/>
+        <rect x="32" y="54" width="8" height="8"/>
+        <rect x="48" y="54" width="8" height="8"/>
+      </g>
+    </g>
+    <text x="68" y="58" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" letter-spacing="1" fill="#111111">CHECKMATE</text>
+    <text x="68" y="78" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="10.5" font-weight="700" letter-spacing="3.2" fill="#C1121F">CHESS CLUB</text>
+
+    <!-- Band rules -->
+    <rect x="0" y="92" width="520" height="4" fill="#C1121F"/>
+    <rect x="0" y="296" width="520" height="4" fill="#111111"/>
+
+    <!-- Photo window bed + hard crimson shadow (photo layer covers the bed) -->
+    <rect x="178" y="328" width="180" height="180" fill="#C1121F"/>
+    <rect x="170" y="320" width="180" height="180" fill="#DCD5C4"/>
+
+    <!-- Meta row (the member Nº on the right is a dynamic text layer) -->
+    <g font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="11" font-weight="700" letter-spacing="1.8" fill="#111111">
+      <text x="24" y="624">EST. 2026</text>
+      <text x="260" y="624" text-anchor="middle">YOUR MOVE</text>
+    </g>
+  </g>
+
+  <!-- Card border -->
+  <rect x="0.5" y="0.5" width="519" height="649" rx="10" fill="none" stroke="#111111" stroke-width="1.5"/>
+</svg>
