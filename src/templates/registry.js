@@ -44,6 +44,24 @@ import CHAPTERONE_SAMPLE_B64 from './chapterone/assets/card-sample.webp.b64?raw'
    the artwork travels as base64 text). */
 const CHAPTERONE_SAMPLE = `data:image/webp;base64,${CHAPTERONE_SAMPLE_B64.trim()}`;
 
+import CheckMateMemberCard from './checkmate/CheckMateMemberCard';
+import CHECKMATE_SAMPLE_B64 from './checkmate/assets/card-sample.webp.b64?raw';
+/* Cover is the sample card as a data URI (see cardArt.js for why
+   the artwork travels as base64 text). */
+const CHECKMATE_SAMPLE = `data:image/webp;base64,${CHECKMATE_SAMPLE_B64.trim()}`;
+
+const CHECKMATE_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#F5F1E8"/><rect x="26" y="26" width="48" height="48" fill="#FFFFFF" stroke="#111111" stroke-width="3"/><g fill="#111111"><rect x="26" y="26" width="12" height="12"/><rect x="50" y="26" width="12" height="12"/><rect x="38" y="38" width="12" height="12"/><rect x="62" y="38" width="12" height="12"/><rect x="26" y="50" width="12" height="12"/><rect x="50" y="50" width="12" height="12"/><rect x="38" y="62" width="12" height="12"/><rect x="62" y="62" width="12" height="12"/></g></svg>',
+  );
+
+const CHECKMATE_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#F5F1E8"/><rect x="26" y="26" width="48" height="48" fill="#FFFFFF" stroke="#111111" stroke-width="3"/><g fill="#111111"><rect x="26" y="26" width="12" height="12"/><rect x="50" y="26" width="12" height="12"/><rect x="38" y="38" width="12" height="12"/><rect x="62" y="38" width="12" height="12"/><rect x="26" y="50" width="12" height="12"/><rect x="50" y="50" width="12" height="12"/><rect x="38" y="62" width="12" height="12"/><rect x="62" y="62" width="12" height="12"/></g></svg>',
+  );
+
 import VeloClubMemberCard from './veloclub/VeloClubMemberCard';
 import VELOCLUB_SAMPLE_B64 from './veloclub/assets/card-sample.webp.b64?raw';
 /* Cover is the sample card as a data URI (see cardArt.js for why
@@ -287,6 +305,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: VeloClubMemberCard,
+  },
+  {
+    id: 'checkmate-membercard',
+    event: 'CheckMate',
+    eventFull: 'CheckMate — a chess club',
+    name: 'Member Card',
+    path: '/CheckMate/member-card',
+    title: 'CheckMate | Member Card Generator',
+    description:
+      'Create your CheckMate chess club member card. Add your photo, name and rating, and download it in high quality!',
+    favicon: CHECKMATE_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#F5F1E8',
+    cover: CHECKMATE_SAMPLE,
+    logo: CHECKMATE_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: CheckMateMemberCard,
   },
 ];
 

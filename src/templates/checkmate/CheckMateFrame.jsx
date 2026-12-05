@@ -1,0 +1,153 @@
+import {
+  BACK_URL,
+  FRONT_URL,
+  PHOTO_RECT,
+  CARD_W,
+  CARD_H,
+  buildTexts,
+} from './cardArt';
+import { fitTextFontSize } from '../../utils/renderCard';
+import './CheckMateFrame.css';
+
+/*
+ * CheckMate — chess club member card (image-first).
+ *
+ * The card is a stack of layers in a 520×650 design space:
+ * generated artwork (back) → member photo → dynamic texts (SVG)
+ * → generated artwork overlay (front). The download renderer in
+ * the page draws the exact same stack onto a canvas at 3×, so the
+ * preview and the downloaded PNG are the same card.
+ */
+
+const pct = (v, total) => `${(v / total) * 100}%`;
+const shown = (run) => (run.uppercase ? run.value.toUpperCase() : run.value);
+
+export default function CheckMateFrame({ userPhoto, name, role, onRemovePhoto }) {
+  const { runs } = buildTexts(name, role);
+  const [nameRun, roleRun, idRun] = runs;
+
+  const nameSize = fitTextFontSize(shown(nameRun), nameRun);
+  const roleSize = fitTextFontSize(shown(roleRun), roleRun);
+
+  const photoStyle = {
+    left: pct(PHOTO_RECT.x, CARD_W),
+    top: pct(PHOTO_RECT.y, CARD_H),
+    width: pct(PHOTO_RECT.w, CARD_W),
+    height: pct(PHOTO_RECT.h, CARD_H),
+  };
+  const removeStyle = {
+    left: pct(PHOTO_RECT.x + PHOTO_RECT.w - 32, CARD_W),
+    top: pct(PHOTO_RECT.y + PHOTO_RECT.h - 32, CARD_H),
+    width: pct(26, CARD_W),
+    height: pct(26, CARD_H),
+  };
+
+  return (
+    <div className="cm-frame-outer">
+      <div className="cm-card">
+        {/* Layer 1 — generated card artwork */}
+        <img className="cm-layer" src={BACK_URL} alt="" draggable="false" />
+
+        {/* Layer 2 — member photo in its window */}
+        {userPhoto && (
+          <img
+            className="cm-photo"
+            src={userPhoto}
+            alt="Your uploaded photo"
+            style={photoStyle}
+            draggable="false"
+          />
+        )}
+
+        {/* Layer 3 — dynamic texts (+ empty-photo placeholder) */}
+        <svg
+          className="cm-textlayer"
+          viewBox={`0 0 ${CARD_W} ${CARD_H}`}
+          aria-hidden="true"
+        >
+          <text
+            x={nameRun.cx}
+            y={nameRun.baseline}
+            textAnchor="middle"
+            fontFamily={nameRun.fontFamily}
+            fontSize={nameSize}
+            fontWeight={nameRun.fontWeight}
+            letterSpacing={nameRun.letterSpacing}
+            fill={nameRun.color}
+          >
+            {shown(nameRun)}
+          </text>
+          <text
+            x={roleRun.cx}
+            y={roleRun.baseline}
+            textAnchor="middle"
+            fontFamily={roleRun.fontFamily}
+            fontSize={roleSize}
+            fontWeight={roleRun.fontWeight}
+            letterSpacing={roleRun.letterSpacing}
+            fill={roleRun.color}
+          >
+            {shown(roleRun)}
+          </text>
+          <text
+            x={idRun.right}
+            y={idRun.baseline}
+            textAnchor="end"
+            fontFamily={idRun.fontFamily}
+            fontSize={idRun.fontSize}
+            fontWeight={idRun.fontWeight}
+            letterSpacing={idRun.letterSpacing}
+            fill={idRun.color}
+          >
+            {idRun.value}
+          </text>
+
+          {!userPhoto && (
+            <g>
+              <text
+                x={PHOTO_RECT.x + PHOTO_RECT.w / 2}
+                y={PHOTO_RECT.y + PHOTO_RECT.h / 2 - 6}
+                textAnchor="middle"
+                fontFamily={nameRun.fontFamily}
+                fontSize="12"
+                fontWeight="700"
+                letterSpacing="2"
+                fill="#111111"
+                fillOpacity="0.55"
+              >
+                ADD YOUR PHOTO
+              </text>
+              <text
+                x={PHOTO_RECT.x + PHOTO_RECT.w / 2}
+                y={PHOTO_RECT.y + PHOTO_RECT.h / 2 + 16}
+                textAnchor="middle"
+                fontFamily={nameRun.fontFamily}
+                fontSize="11"
+                fill="#111111"
+                fillOpacity="0.45"
+              >
+                square crop, any photo
+              </text>
+            </g>
+          )}
+        </svg>
+
+        {/* Layer 4 — generated overlay artwork (photo frame, corner ticks) */}
+        <img className="cm-layer" src={FRONT_URL} alt="" draggable="false" />
+
+        {/* UI only — never part of the card */}
+        {userPhoto && onRemovePhoto && (
+          <button
+            type="button"
+            className="cm-remove-photo-btn"
+            style={removeStyle}
+            onClick={onRemovePhoto}
+            title="Remove photo"
+          >
+            ✕
+          </button>
+        )}
+      </div>
+    </div>
+  );
+}
