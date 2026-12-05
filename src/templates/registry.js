@@ -98,6 +98,24 @@ const VELOCLUB_LOGO =
     '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#F7F3EA"/><circle cx="50" cy="50" r="30" fill="#F45D01"/><text x="50" y="66" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#F7F3EA" text-anchor="middle">V</text></svg>',
   );
 
+import EmberTableMemberCard from './embertable/EmberTableMemberCard';
+import EMBERTABLE_SAMPLE_B64 from './embertable/assets/card-sample.webp.b64?raw';
+/* Cover is the sample card as a data URI (see cardArt.js for why
+   the artwork travels as base64 text). */
+const EMBERTABLE_SAMPLE = `data:image/webp;base64,${EMBERTABLE_SAMPLE_B64.trim()}`;
+
+const EMBERTABLE_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#F8F0E4"/><path d="M50 80 C39 67 37 52 45 39 C47 47 52 51 54 57 C59 51 61 44 59 35 C70 46 73 63 66 74 C63 79 56 81 50 80 Z" fill="#D9502E"/><path d="M50 74 C45 67 45 58 50 51 C52 56 55 58 55 63 C58 60 58 55 57 51 C62 57 62 66 59 71 C57 74 53 75 50 74 Z" fill="#F8F0E4"/></svg>',
+  );
+
+const EMBERTABLE_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#F8F0E4"/><path d="M50 80 C39 67 37 52 45 39 C47 47 52 51 54 57 C59 51 61 44 59 35 C70 46 73 63 66 74 C63 79 56 81 50 80 Z" fill="#D9502E"/><path d="M50 74 C45 67 45 58 50 51 C52 56 55 58 55 63 C58 60 58 55 57 51 C62 57 62 66 59 71 C57 74 53 75 50 74 Z" fill="#F8F0E4"/></svg>',
+  );
+
 const CHAPTERONE_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
@@ -359,6 +377,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: GearWorksMemberCard,
+  },
+  {
+    id: 'embertable-membercard',
+    event: 'EmberTable',
+    eventFull: 'EmberTable — a cooking & supper club',
+    name: 'Member Card',
+    path: '/EmberTable/member-card',
+    title: 'EmberTable | Member Card Generator',
+    description:
+      'Create your EmberTable cooking & supper club member card. Add your photo, name and speciality, and download it in high quality!',
+    favicon: EMBERTABLE_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#F8F0E4',
+    cover: EMBERTABLE_SAMPLE,
+    logo: EMBERTABLE_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: EmberTableMemberCard,
   },
 ];
 
