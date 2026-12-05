@@ -65,6 +65,67 @@
   max-width: 560px;
 }
 
+.gallery-search {
+  max-width: 1120px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 28px 24px 0;
+}
+
+.gallery-search-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.gallery-search-input {
+  width: 100%;
+  max-width: 480px;
+  padding: 12px 16px;
+  font: inherit;
+  font-size: 15px;
+  color: #17233B;
+  background: #FFFFFF;
+  border: 1px solid #D8D3C6;
+  border-radius: 999px;
+  outline: none;
+}
+
+.gallery-search-input:focus {
+  border-color: #2F6BFF;
+  box-shadow: 0 0 0 3px rgba(47, 107, 255, 0.18);
+}
+
+.gallery-search-input::placeholder {
+  color: #8A93A6;
+}
+
+.gallery-search-count {
+  margin-top: 10px;
+  font-size: 13.5px;
+  color: #5B6478;
+}
+
+.gallery-search-clear {
+  margin-top: 4px;
+  padding: 10px 18px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  color: #FFFFFF;
+  background: #2F6BFF;
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.gallery-search-clear:hover {
+  background: #2458D6;
+}
+
 .gallery-grid {
   max-width: 1120px;
   width: 100%;

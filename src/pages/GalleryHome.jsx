@@ -1,3 +1,4 @@
+import { useMemo, useState } from 'react';
 import { TEMPLATES, PLATFORM } from '../templates/registry';
 import './GalleryHome.css';
 
@@ -5,12 +6,26 @@ import './GalleryHome.css';
  * MembersCards platform home — the template gallery.
  * Any host can browse the card templates, open one, add a photo
  * and share the template's own link with their members.
+ * A search box filters the gallery by event, community or style,
+ * so the list stays usable as it grows past a handful of cards.
  */
 export default function GalleryHome({ onNavigate }) {
+  const [query, setQuery] = useState('');
   const open = (e, path) => {
     e.preventDefault();
     onNavigate(path);
   };
+
+  const visible = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    if (!q) return TEMPLATES;
+    return TEMPLATES.filter((t) =>
+      [t.event, t.eventFull, t.name, t.description, t.path]
+        .join(' ')
+        .toLowerCase()
+        .includes(q),
+    );
+  }, [query]);
 
   return (
     <div className="gallery">
@@ -33,8 +48,30 @@ export default function GalleryHome({ onNavigate }) {
         </p>
       </section>
 
+      <div className="gallery-search">
+        <label className="gallery-search-label" htmlFor="gallery-search">
+          Search templates
+        </label>
+        <input
+          id="gallery-search"
+          className="gallery-search-input"
+          type="search"
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          placeholder="Try “chess”, “cycling”, “book club”…"
+          aria-label="Search templates by event or style"
+        />
+        {query.trim() && (
+          <p className="gallery-search-count" role="status">
+            {visible.length === 0
+              ? `No templates match “${query.trim()}”.`
+              : `${visible.length} of ${TEMPLATES.length} templates`}
+          </p>
+        )}
+      </div>
+
       <section className="gallery-grid" aria-label="Card templates">
-        {TEMPLATES.map((t) => (
+        {visible.map((t) => (
           <article className="gallery-card" key={t.id}>
             <a
               className="gallery-card-cover"
@@ -75,21 +112,48 @@ export default function GalleryHome({ onNavigate }) {
           </article>
         ))}
 
-        <article className="gallery-card gallery-card--soon" aria-label="More templates coming soon">
-          <div className="gallery-card-body gallery-card-body--soon">
-            <h2>More templates on the way</h2>
-            <p className="gallery-card-event">
-              New event and community templates are being added to the
-              collection. Hosting an event and want your own card page here?
-              Your template gets its own link, its own favicon and its own
-              design — independent, like every template in this gallery.
-            </p>
-          </div>
-        </article>
+        {visible.length === 0 && (
+          <article className="gallery-card gallery-card--soon" aria-label="No matching templates">
+            <div className="gallery-card-body gallery-card-body--soon">
+              <h2>Nothing matches that search</h2>
+              <p className="gallery-card-event">
+                Try another word — an event, a community or a style, like
+                “chess”, “photo” or “book”. Or clear the search to see every
+                template.
+              </p>
+              <button
+                type="button"
+                className="gallery-search-clear"
+                onClick={() => setQuery('')}
+              >
+                Show all templates
+              </button>
+            </div>
+          </article>
+        )}
+
+        {!query.trim() && (
+          <article className="gallery-card gallery-card--soon" aria-label="More templates coming soon">
+            <div className="gallery-card-body gallery-card-body--soon">
+              <h2>More templates on the way</h2>
+              <p className="gallery-card-event">
+                New event and community templates are being added to the
+                collection. Hosting an event and want your own card page here?
+                Your template gets its own link, its own favicon and its own
+                design — independent, like every template in this gallery.
+              </p>
+            </div>
+          </article>
+        )}
       </section>
 
       <footer className="gallery-footer">
         <p>MembersCards — member card templates for events, clubs and communities.</p>
+        <p>
+          Like the platform?{' '}
+          <a href="https://github.com/SudiptaSanki/Members-Cards">Star it on GitHub</a>{' '}
+          — it helps other communities find it.
+        </p>
       </footer>
     </div>
   );
