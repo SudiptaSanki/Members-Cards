@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="650" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Photo window frame: navy border with orange corner ticks -->
+    <rect x="160" y="108" width="200" height="200" fill="none" stroke="#14213D" stroke-width="3"/>
+    <g stroke="#F45D01" stroke-width="5" stroke-linecap="round" fill="none">
+      <path d="M152 124 L152 108 L168 108"/>
+      <path d="M352 108 L368 108 L368 124"/>
+      <path d="M368 292 L368 308 L352 308"/>
+      <path d="M168 308 L152 308 L152 292"/>
+    </g>
+  </g>
+
+  <!-- Card border -->
+  <rect x="0.5" y="0.5" width="519" height="649" rx="10" fill="none" stroke="#14213D" stroke-width="1.5"/>
+</svg>
