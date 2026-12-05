@@ -4,6 +4,8 @@ Member card templates for events and communities. A host picks a template, share
 
 Live site: https://memberscards.vercel.app/
 
+If the platform is useful to your community, star it on GitHub — it helps other hosts find it.
+
 The first template on the platform is the GDG TMSL member card. It started as a single page built for Google Developer Groups On Campus, Techno Main Salt Lake, and it is still here in full — same design, same assets — now living at its own address as Template #1.
 
 ## How it works
@@ -26,6 +28,14 @@ Every template has its own page, its own design and its own link, so a host can 
 | `/` | Template gallery — every card template on the platform |
 | `/GDG-TMSL/membercard` | GDG TMSL member card (Template #1) |
 | `/FOF/LEOxFOF-Kolkata` | FOF Kolkata × GDG TMSL × LEO Make-a-Thon attendee card (Template #2) |
+| `/HackNight/participant-card` | HackNight '26 participant card |
+| `/WanderLens/member-card` | WanderLens photo-walk member card |
+| `/PixelPlay/member-card` | PixelPlay UI/UX design community member card |
+| `/SoundCircle/member-card` | SoundCircle open-mic & jam community member card |
+| `/ChapterOne/member-card` | Chapter One book club member card |
+| `/VeloClub/member-card` | VeloClub cycling club member card |
+| `/CheckMate/member-card` | CheckMate chess club member card |
+| `/GearWorks/member-card` | GearWorks robotics club member card |
 
 Template routes follow one pattern: `/<event>/<template>`.
 
@@ -35,6 +45,14 @@ Template routes follow one pattern: `/<event>/<template>`.
 | --- | --- | --- | --- |
 | Member Card | GDG TMSL — Google Developer Groups On Campus, Techno Main Salt Lake | `/GDG-TMSL/membercard` | Portrait, sized for LinkedIn and Instagram posts |
 | Attendee Card | Friends of Figma Kolkata × GDG TMSL × LEO — Make-a-Thon | `/FOF/LEOxFOF-Kolkata` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Participant Card | HackNight '26 — a 24-hour hackathon | `/HackNight/participant-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | WanderLens Photo Walks — a photography community | `/WanderLens/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | PixelPlay — a UI/UX design community | `/PixelPlay/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | SoundCircle — an open-mic & jam community | `/SoundCircle/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | Chapter One — a book club & reading community | `/ChapterOne/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | VeloClub — a cycling club | `/VeloClub/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | CheckMate — a chess club | `/CheckMate/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | GearWorks — a robotics club | `/GearWorks/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 
 More templates are added over time. Each one is independent: its own route, favicon, title and design.
 
@@ -133,6 +151,6 @@ Ground rules:
 | --- | --- |
 | Framework | React 19 |
 | Build tool | Vite 8 |
-| Card export | html2canvas (PNG at 3x) |
+| Card export | Shared canvas renderer for new templates (PNG at 3x, preview and download drawn from the same artwork); html2canvas only in the two original templates (GDG TMSL, FOF Kolkata) |
 | Photo cropping | react-easy-crop |
 | Hosting | Vercel |
