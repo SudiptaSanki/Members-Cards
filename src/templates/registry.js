@@ -116,6 +116,24 @@ const EMBERTABLE_LOGO =
     '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#F8F0E4"/><path d="M50 80 C39 67 37 52 45 39 C47 47 52 51 54 57 C59 51 61 44 59 35 C70 46 73 63 66 74 C63 79 56 81 50 80 Z" fill="#D9502E"/><path d="M50 74 C45 67 45 58 50 51 C52 56 55 58 55 63 C58 60 58 55 57 51 C62 57 62 66 59 71 C57 74 53 75 50 74 Z" fill="#F8F0E4"/></svg>',
   );
 
+import StarFieldMemberCard from './starfield/StarFieldMemberCard';
+import STARFIELD_SAMPLE_B64 from './starfield/assets/card-sample.webp.b64?raw';
+/* Cover is the sample card as a data URI (see cardArt.js for why
+   the artwork travels as base64 text). */
+const STARFIELD_SAMPLE = `data:image/webp;base64,${STARFIELD_SAMPLE_B64.trim()}`;
+
+const STARFIELD_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#0B1026"/><g fill="#E8B84B"><circle cx="30" cy="32" r="4"/><circle cx="52" cy="22" r="3"/><circle cx="70" cy="36" r="4"/><circle cx="38" cy="58" r="3"/><circle cx="62" cy="62" r="4"/></g><g stroke="#E8B84B" stroke-width="2" opacity="0.7"><polyline points="30,32 52,22 70,36" fill="none"/><polyline points="38,58 62,62" fill="none"/></g></svg>',
+  );
+
+const STARFIELD_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#0B1026"/><g fill="#E8B84B"><circle cx="30" cy="32" r="4"/><circle cx="52" cy="22" r="3"/><circle cx="70" cy="36" r="4"/><circle cx="38" cy="58" r="3"/><circle cx="62" cy="62" r="4"/></g><g stroke="#E8B84B" stroke-width="2" opacity="0.7"><polyline points="30,32 52,22 70,36" fill="none"/><polyline points="38,58 62,62" fill="none"/></g></svg>',
+  );
+
 const CHAPTERONE_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
@@ -395,6 +413,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: EmberTableMemberCard,
+  },
+  {
+    id: 'starfield-membercard',
+    event: 'StarField',
+    eventFull: 'StarField — an astronomy club',
+    name: 'Member Card',
+    path: '/StarField/member-card',
+    title: 'StarField | Member Card Generator',
+    description:
+      'Create your StarField astronomy club member card. Add your photo, name and focus, and download it in high quality!',
+    favicon: STARFIELD_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#0B1026',
+    cover: STARFIELD_SAMPLE,
+    logo: STARFIELD_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: StarFieldMemberCard,
   },
 ];
 
