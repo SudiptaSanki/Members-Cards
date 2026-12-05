@@ -62,6 +62,24 @@ const CHECKMATE_LOGO =
     '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#F5F1E8"/><rect x="26" y="26" width="48" height="48" fill="#FFFFFF" stroke="#111111" stroke-width="3"/><g fill="#111111"><rect x="26" y="26" width="12" height="12"/><rect x="50" y="26" width="12" height="12"/><rect x="38" y="38" width="12" height="12"/><rect x="62" y="38" width="12" height="12"/><rect x="26" y="50" width="12" height="12"/><rect x="50" y="50" width="12" height="12"/><rect x="38" y="62" width="12" height="12"/><rect x="62" y="62" width="12" height="12"/></g></svg>',
   );
 
+import GearWorksMemberCard from './gearworks/GearWorksMemberCard';
+import GEARWORKS_SAMPLE_B64 from './gearworks/assets/card-sample.webp.b64?raw';
+/* Cover is the sample card as a data URI (see cardArt.js for why
+   the artwork travels as base64 text). */
+const GEARWORKS_SAMPLE = `data:image/webp;base64,${GEARWORKS_SAMPLE_B64.trim()}`;
+
+const GEARWORKS_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#0E2A47"/><g fill="none" stroke="#FF6B1A" stroke-width="6"><circle cx="50" cy="50" r="22"/><circle cx="50" cy="50" r="8"/></g><g fill="#FF6B1A"><rect x="46" y="12" width="8" height="12"/><rect x="46" y="12" width="8" height="12" transform="rotate(45 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(90 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(135 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(180 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(225 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(270 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(315 50 50)"/></g></svg>',
+  );
+
+const GEARWORKS_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#0E2A47"/><g fill="none" stroke="#FF6B1A" stroke-width="6"><circle cx="50" cy="50" r="22"/><circle cx="50" cy="50" r="8"/></g><g fill="#FF6B1A"><rect x="46" y="12" width="8" height="12"/><rect x="46" y="12" width="8" height="12" transform="rotate(45 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(90 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(135 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(180 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(225 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(270 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(315 50 50)"/></g></svg>',
+  );
+
 import VeloClubMemberCard from './veloclub/VeloClubMemberCard';
 import VELOCLUB_SAMPLE_B64 from './veloclub/assets/card-sample.webp.b64?raw';
 /* Cover is the sample card as a data URI (see cardArt.js for why
@@ -323,6 +341,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: CheckMateMemberCard,
+  },
+  {
+    id: 'gearworks-membercard',
+    event: 'GearWorks',
+    eventFull: 'GearWorks — a robotics club',
+    name: 'Member Card',
+    path: '/GearWorks/member-card',
+    title: 'GearWorks | Member Card Generator',
+    description:
+      'Create your GearWorks robotics club member card. Add your photo, name and build, and download it in high quality!',
+    favicon: GEARWORKS_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#0E2A47',
+    cover: GEARWORKS_SAMPLE,
+    logo: GEARWORKS_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: GearWorksMemberCard,
   },
 ];
 

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="650" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <!-- Photo window dressing: thin white frame + orange corner
+       brackets, blueprint style. Drawn over the member photo
+       (transparent everywhere else). -->
+  <g clip-path="url(#cardClip)">
+    <rect x="160.5" y="128.5" width="199" height="199" fill="none" stroke="#EAF2F8" stroke-opacity="0.55" stroke-width="1"/>
+    <g fill="none" stroke="#FF6B1A" stroke-width="3" stroke-linecap="square">
+      <path d="M160 156 V128 H188"/>
+      <path d="M360 156 V128 H332"/>
+      <path d="M160 300 V328 H188"/>
+      <path d="M360 300 V328 H332"/>
+    </g>
+    <g fill="#FF6B1A">
+      <circle cx="160" cy="128" r="3.5"/>
+      <circle cx="360" cy="128" r="3.5"/>
+      <circle cx="160" cy="328" r="3.5"/>
+      <circle cx="360" cy="328" r="3.5"/>
+    </g>
+  </g>
+</svg>
