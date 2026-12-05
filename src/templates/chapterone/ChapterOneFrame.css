@@ -1,0 +1,64 @@
+/* ══════════════════════════════════════════
+   ChapterOneFrame.css — ChapterOne member card
+   Image-first: the card is a stack of layers (artwork image,
+   photo, SVG text layer, artwork overlay) in a 520×650 space.
+   Scoped under .chapterone-page
+   ══════════════════════════════════════════ */
+
+.chapterone-page .co-frame-outer {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  overflow: visible;
+}
+
+/* ── Clothbound-green bookplate card (4:5) ── */
+.chapterone-page .co-card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 0 1px rgba(42, 33, 24, 0.2), 0 18px 50px rgba(0, 0, 0, 0.55);
+}
+
+.chapterone-page .co-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+  user-select: none;
+}
+
+.chapterone-page .co-photo {
+  position: absolute;
+  object-fit: cover;
+  display: block;
+}
+
+.chapterone-page .co-textlayer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}
+
+.chapterone-page .co-remove-photo-btn {
+  position: absolute;
+  border-radius: 4px;
+  background: #1e3a2f;
+  border: 1px solid #f6f1e7;
+  color: #f6f1e7;
+  font-size: 13px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 5;
+  cursor: pointer;
+  padding: 0;
+}

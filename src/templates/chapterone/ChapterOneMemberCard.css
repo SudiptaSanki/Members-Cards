@@ -1,0 +1,439 @@
+/* ══════════════════════════════════════════
+   SoundCircleMemberCard.css — Scoped under .chapterone-page
+   (clothbound green + gold on cream paper)
+   ══════════════════════════════════════════ */
+
+.chapterone-page {
+  --co-bg: #12291f;
+  --co-panel: #1e3a2f;
+  --co-cream: #f6f1e7;
+  --co-gold: #c9a227;
+  --co-goldsoft: #e3c766;
+  --co-muted: rgba(246, 241, 231, 0.6);
+
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  color: var(--co-cream);
+  position: relative;
+}
+
+.chapterone-page.app {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background:
+    radial-gradient(ellipse at 50% -10%, rgba(201, 162, 39, 0.16) 0%, transparent 55%),
+    radial-gradient(circle at 88% 30%, rgba(227, 199, 102, 0.08) 0, transparent 30%),
+    var(--co-bg);
+  padding: 0 16px;
+}
+
+/* ── Header ── */
+.chapterone-page .app-header {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 26px 0 16px;
+  width: 100%;
+  max-width: 520px;
+}
+
+.chapterone-page .app-title {
+  font-family: Georgia, 'Times New Roman', 'Liberation Serif', serif;
+  font-style: italic;
+  font-size: clamp(30px, 8vw, 40px);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--co-cream);
+  line-height: 1.1;
+}
+
+.chapterone-page .app-title::after {
+  content: '';
+  display: block;
+  width: 64px;
+  height: 8px;
+  margin: 10px auto 0;
+  background: var(--co-gold);
+  border-radius: 4px;
+}
+
+.chapterone-page .app-subtitle {
+  font-size: clamp(12px, 3vw, 14px);
+  color: var(--co-muted);
+  margin-top: 10px;
+}
+
+/* ── Main ── */
+.chapterone-page .app-main {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 520px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-bottom: 20px;
+}
+
+.chapterone-page .preview-section {
+  display: block;
+  width: 100%;
+  animation: coFadeIn 0.4s ease-out;
+}
+
+.chapterone-page .upload-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  animation: coFadeIn 0.5s ease-out 0.1s both;
+}
+
+.chapterone-page .hidden-input {
+  display: none;
+}
+
+/* ── Identity inputs ── */
+.chapterone-page .co-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.chapterone-page .co-field-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--co-goldsoft);
+}
+
+.chapterone-page .co-input {
+  width: 100%;
+  background: var(--co-panel);
+  border: 1px solid rgba(246, 241, 231, 0.35);
+  border-radius: 6px;
+  color: var(--co-cream);
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px 14px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.chapterone-page .co-input::placeholder {
+  color: rgba(246, 241, 231, 0.3);
+  font-weight: 400;
+}
+
+.chapterone-page .co-input:focus {
+  border-color: var(--co-gold);
+  box-shadow: 0 0 0 3px rgba(201, 162, 39, 0.25);
+}
+
+/* ── Drop zone ── */
+.chapterone-page .drop-zone {
+  width: 100%;
+  min-height: 80px;
+  border: 1.5px dashed rgba(246, 241, 231, 0.4);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  background: rgba(201, 162, 39, 0.05);
+  padding: 16px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.chapterone-page .drop-zone:hover,
+.chapterone-page .drop-zone--active {
+  border-color: var(--co-gold);
+  background: rgba(201, 162, 39, 0.12);
+}
+
+.chapterone-page .drop-zone--has-photo {
+  border-color: rgba(227, 199, 102, 0.7);
+  background: rgba(227, 199, 102, 0.08);
+  min-height: 56px;
+}
+
+.chapterone-page .drop-zone-prompt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--co-cream);
+}
+
+.chapterone-page .drop-zone-text {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--co-cream);
+}
+
+.chapterone-page .drop-zone-hint {
+  font-size: 11.5px;
+  opacity: 0.5;
+  color: var(--co-cream);
+}
+
+.chapterone-page .drop-zone-success {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--co-goldsoft);
+  font-weight: 700;
+  font-size: 13.5px;
+}
+
+/* ── Buttons ── */
+.chapterone-page .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 6px;
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  font-weight: 800;
+  font-size: 14.5px;
+  padding: 14px 24px;
+  transition: all 0.2s ease;
+  min-height: 48px;
+  border: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.chapterone-page .btn:active {
+  transform: scale(0.97);
+}
+
+.chapterone-page .btn-camera {
+  background: rgba(246, 241, 231, 0.06);
+  color: var(--co-cream);
+  border: 1px solid rgba(246, 241, 231, 0.35);
+  width: 100%;
+}
+
+.chapterone-page .btn-camera:hover {
+  background: rgba(246, 241, 231, 0.12);
+  color: var(--co-goldsoft);
+}
+
+.chapterone-page .action-buttons {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.chapterone-page .btn-download {
+  flex: 1;
+  background: var(--co-gold);
+  color: #2a2118;
+  box-shadow: 0 4px 22px rgba(201, 162, 39, 0.35);
+}
+
+.chapterone-page .btn-download:hover:not(:disabled) {
+  background: #d9b73c;
+  transform: translateY(-1px);
+}
+
+.chapterone-page .btn-download:disabled {
+  background: var(--co-gold);
+  color: #2a2118;
+  opacity: 0.3;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.chapterone-page .btn-download:disabled:active {
+  transform: none;
+}
+
+.chapterone-page .btn-reset {
+  background: rgba(246, 241, 231, 0.06);
+  color: var(--co-cream);
+  border: 1px solid rgba(246, 241, 231, 0.35);
+  padding: 14px 18px;
+}
+
+.chapterone-page .btn-reset:hover {
+  background: rgba(246, 241, 231, 0.12);
+  color: var(--co-goldsoft);
+}
+
+/* ── Footer ── */
+.chapterone-page .app-footer {
+  position: relative;
+  z-index: 1;
+  padding: 20px 0;
+  text-align: center;
+  width: 100%;
+  max-width: 520px;
+}
+
+.chapterone-page .app-footer p {
+  font-size: 11.5px;
+  color: rgba(246, 241, 231, 0.35);
+}
+
+/* ── Cropper Modal (shared FofImageCropper, night skin) ── */
+.chapterone-page .cropper-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.88);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+  backdrop-filter: blur(4px);
+}
+
+.chapterone-page .cropper-modal-content {
+  background: var(--co-panel);
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(246, 241, 231, 0.25);
+}
+
+.chapterone-page .cropper-title {
+  margin: 0;
+  color: var(--co-cream);
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  font-weight: 800;
+  font-size: 21px;
+  text-align: center;
+}
+
+.chapterone-page .cropper-subtitle {
+  margin: 0;
+  color: var(--co-muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+.chapterone-page .cropper-container {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+  min-height: 300px;
+  max-height: 400px;
+  background: #000;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(246, 241, 231, 0.25);
+}
+
+.chapterone-page .reactEasyCrop_Container {
+  border-radius: 8px;
+}
+
+.chapterone-page .cropper-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 10px;
+}
+
+.chapterone-page .zoom-label {
+  font-weight: 700;
+  color: var(--co-goldsoft);
+  font-size: 14px;
+}
+
+.chapterone-page .zoom-slider {
+  width: 100%;
+  accent-color: var(--co-gold);
+}
+
+.chapterone-page .cropper-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.chapterone-page .cropper-btn-cancel {
+  flex: 1;
+  background: transparent;
+  color: var(--co-cream);
+  border: 1px solid rgba(246, 241, 231, 0.35);
+  font-size: 14px;
+}
+
+.chapterone-page .cropper-btn-apply {
+  flex: 2;
+  background: var(--co-gold);
+  color: #2a2118;
+  font-size: 14px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 480px) {
+  .chapterone-page .cropper-modal-overlay {
+    padding: 10px;
+  }
+  .chapterone-page .cropper-modal-content {
+    padding: 16px;
+  }
+  .chapterone-page .cropper-container {
+    height: 50vh;
+  }
+}
+
+@media (max-width: 380px) {
+  .chapterone-page.app {
+    padding: 0 10px;
+  }
+  .chapterone-page .app-header {
+    padding: 18px 0 10px;
+  }
+  .chapterone-page .btn {
+    padding: 12px 18px;
+    font-size: 13.5px;
+    min-height: 44px;
+  }
+  .chapterone-page .drop-zone {
+    min-height: 64px;
+    padding: 12px;
+  }
+  .chapterone-page .action-buttons {
+    flex-direction: column;
+  }
+}
+
+@media (min-width: 768px) {
+  .chapterone-page.app {
+    padding: 0 24px;
+  }
+  .chapterone-page .app-header {
+    padding: 34px 0 18px;
+  }
+}
+
+/* ── Animations ── */
+@keyframes coFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
