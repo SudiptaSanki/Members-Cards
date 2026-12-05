@@ -38,6 +38,24 @@ const PIXELPLAY_LOGO =
     '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="14" fill="#F4EFE4"/><circle cx="28" cy="28" r="22" fill="#E8442E"/><circle cx="74" cy="72" r="18" fill="#2456E6"/><rect x="62" y="12" width="24" height="24" fill="#F2B705"/></svg>',
   );
 
+import ChapterOneMemberCard from './chapterone/ChapterOneMemberCard';
+import CHAPTERONE_SAMPLE_B64 from './chapterone/assets/card-sample.webp.b64?raw';
+/* Cover is the sample card as a data URI (see cardArt.js for why
+   the artwork travels as base64 text). */
+const CHAPTERONE_SAMPLE = `data:image/webp;base64,${CHAPTERONE_SAMPLE_B64.trim()}`;
+
+const CHAPTERONE_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#1E3A2F"/><path d="M50 30 C40 22 28 22 20 26 L20 74 C28 70 40 70 50 78 C60 70 72 70 80 74 L80 26 C72 22 60 22 50 30 Z" fill="none" stroke="#C9A227" stroke-width="5" stroke-linejoin="round"/><line x1="50" y1="30" x2="50" y2="78" stroke="#C9A227" stroke-width="4"/></svg>',
+  );
+
+const CHAPTERONE_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#1E3A2F"/><path d="M50 30 C40 22 28 22 20 26 L20 74 C28 70 40 70 50 78 C60 70 72 70 80 74 L80 26 C72 22 60 22 50 30 Z" fill="none" stroke="#C9A227" stroke-width="5" stroke-linejoin="round"/><line x1="50" y1="30" x2="50" y2="78" stroke="#C9A227" stroke-width="4"/></svg>',
+  );
+
 const WANDERLENS_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
@@ -215,6 +233,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: PixelPlayMemberCard,
+  },
+  {
+    id: 'chapterone-membercard',
+    event: 'Chapter One',
+    eventFull: 'Chapter One — a book club & reading community',
+    name: 'Member Card',
+    path: '/ChapterOne/member-card',
+    title: 'Chapter One | Member Card Generator',
+    description:
+      'Create your Chapter One book club member card. Add your photo, name and current read, and download it in high quality!',
+    favicon: CHAPTERONE_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#1E3A2F',
+    cover: CHAPTERONE_SAMPLE,
+    logo: CHAPTERONE_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: ChapterOneMemberCard,
   },
 ];
 
