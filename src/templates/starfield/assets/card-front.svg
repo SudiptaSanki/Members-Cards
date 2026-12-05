@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="650" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Lens mask: midnight square over the photo window's corners,
+         with a circular hole so the member photo shows as a round
+         telescope lens. -->
+    <path d="M165 295 H355 V485 H165 Z M165 390 a95 95 0 1 0 190 0 a95 95 0 1 0 -190 0" fill="#0B1026" fill-rule="evenodd"/>
+
+    <!-- Gold lens ring + ticks + top marker -->
+    <circle cx="260" cy="390" r="95" fill="none" stroke="#E8B84B" stroke-width="2.5"/>
+    <g stroke="#E8B84B" stroke-width="3" stroke-linecap="round">
+      <line x1="330" y1="320" x2="337" y2="313"/>
+      <line x1="330" y1="460" x2="337" y2="467"/>
+      <line x1="190" y1="460" x2="183" y2="467"/>
+      <line x1="190" y1="320" x2="183" y2="313"/>
+    </g>
+    <circle cx="260" cy="295" r="4.5" fill="#E8B84B"/>
+  </g>
+
+  <!-- Card border -->
+  <rect x="0.5" y="0.5" width="519" height="649" rx="10" fill="none" stroke="#E8B84B" stroke-width="1.5"/>
+</svg>
