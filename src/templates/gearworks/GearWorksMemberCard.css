@@ -1,0 +1,439 @@
+/* ══════════════════════════════════════════
+   SoundCircleMemberCard.css — Scoped under .gearworks-page
+   (blueprint navy + safety orange)
+   ══════════════════════════════════════════ */
+
+.gearworks-page {
+  --gw-bg: #0a1f36;
+  --gw-panel: #123a5c;
+  --gw-pale: #eaf2f8;
+  --gw-orange: #ff6b1a;
+  --gw-orangelight: #ff9a5c;
+  --gw-muted: rgba(234, 242, 248, 0.6);
+
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  color: var(--gw-pale);
+  position: relative;
+}
+
+.gearworks-page.app {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background:
+    radial-gradient(ellipse at 50% -10%, rgba(255, 107, 26, 0.16) 0%, transparent 55%),
+    radial-gradient(circle at 88% 30%, rgba(255, 154, 92, 0.08) 0, transparent 30%),
+    var(--gw-bg);
+  padding: 0 16px;
+}
+
+/* ── Header ── */
+.gearworks-page .app-header {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 26px 0 16px;
+  width: 100%;
+  max-width: 520px;
+}
+
+.gearworks-page .app-title {
+  font-family: 'Courier New', Courier, monospace;
+  letter-spacing: 0.02em;
+  font-size: clamp(30px, 8vw, 40px);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--gw-pale);
+  line-height: 1.1;
+}
+
+.gearworks-page .app-title::after {
+  content: '';
+  display: block;
+  width: 64px;
+  height: 8px;
+  margin: 10px auto 0;
+  background: var(--gw-orange);
+  border-radius: 4px;
+}
+
+.gearworks-page .app-subtitle {
+  font-size: clamp(12px, 3vw, 14px);
+  color: var(--gw-muted);
+  margin-top: 10px;
+}
+
+/* ── Main ── */
+.gearworks-page .app-main {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 520px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-bottom: 20px;
+}
+
+.gearworks-page .preview-section {
+  display: block;
+  width: 100%;
+  animation: gwFadeIn 0.4s ease-out;
+}
+
+.gearworks-page .upload-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  animation: gwFadeIn 0.5s ease-out 0.1s both;
+}
+
+.gearworks-page .hidden-input {
+  display: none;
+}
+
+/* ── Identity inputs ── */
+.gearworks-page .gw-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.gearworks-page .gw-field-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gw-orangelight);
+}
+
+.gearworks-page .gw-input {
+  width: 100%;
+  background: var(--gw-panel);
+  border: 1px solid rgba(234, 242, 248, 0.35);
+  border-radius: 6px;
+  color: var(--gw-pale);
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px 14px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.gearworks-page .gw-input::placeholder {
+  color: rgba(234, 242, 248, 0.3);
+  font-weight: 400;
+}
+
+.gearworks-page .gw-input:focus {
+  border-color: var(--gw-orange);
+  box-shadow: 0 0 0 3px rgba(255, 107, 26, 0.2);
+}
+
+/* ── Drop zone ── */
+.gearworks-page .drop-zone {
+  width: 100%;
+  min-height: 80px;
+  border: 1.5px dashed rgba(234, 242, 248, 0.4);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  background: rgba(255, 107, 26, 0.05);
+  padding: 16px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.gearworks-page .drop-zone:hover,
+.gearworks-page .drop-zone--active {
+  border-color: var(--gw-orange);
+  background: rgba(255, 107, 26, 0.12);
+}
+
+.gearworks-page .drop-zone--has-photo {
+  border-color: rgba(255, 154, 92, 0.7);
+  background: rgba(255, 154, 92, 0.08);
+  min-height: 56px;
+}
+
+.gearworks-page .drop-zone-prompt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--gw-pale);
+}
+
+.gearworks-page .drop-zone-text {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--gw-pale);
+}
+
+.gearworks-page .drop-zone-hint {
+  font-size: 11.5px;
+  opacity: 0.5;
+  color: var(--gw-pale);
+}
+
+.gearworks-page .drop-zone-success {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--gw-orangelight);
+  font-weight: 700;
+  font-size: 13.5px;
+}
+
+/* ── Buttons ── */
+.gearworks-page .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 6px;
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  font-weight: 800;
+  font-size: 14.5px;
+  padding: 14px 24px;
+  transition: all 0.2s ease;
+  min-height: 48px;
+  border: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.gearworks-page .btn:active {
+  transform: scale(0.97);
+}
+
+.gearworks-page .btn-camera {
+  background: rgba(234, 242, 248, 0.06);
+  color: var(--gw-pale);
+  border: 1px solid rgba(234, 242, 248, 0.35);
+  width: 100%;
+}
+
+.gearworks-page .btn-camera:hover {
+  background: rgba(234, 242, 248, 0.12);
+  color: var(--gw-orangelight);
+}
+
+.gearworks-page .action-buttons {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.gearworks-page .btn-download {
+  flex: 1;
+  background: var(--gw-orange);
+  color: #0e2a47;
+  box-shadow: 0 4px 22px rgba(255, 107, 26, 0.35);
+}
+
+.gearworks-page .btn-download:hover:not(:disabled) {
+  background: #ff8550;
+  transform: translateY(-1px);
+}
+
+.gearworks-page .btn-download:disabled {
+  background: var(--gw-orange);
+  color: #0e2a47;
+  opacity: 0.3;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.gearworks-page .btn-download:disabled:active {
+  transform: none;
+}
+
+.gearworks-page .btn-reset {
+  background: rgba(234, 242, 248, 0.06);
+  color: var(--gw-pale);
+  border: 1px solid rgba(234, 242, 248, 0.35);
+  padding: 14px 18px;
+}
+
+.gearworks-page .btn-reset:hover {
+  background: rgba(234, 242, 248, 0.12);
+  color: var(--gw-orangelight);
+}
+
+/* ── Footer ── */
+.gearworks-page .app-footer {
+  position: relative;
+  z-index: 1;
+  padding: 20px 0;
+  text-align: center;
+  width: 100%;
+  max-width: 520px;
+}
+
+.gearworks-page .app-footer p {
+  font-size: 11.5px;
+  color: rgba(234, 242, 248, 0.35);
+}
+
+/* ── Cropper Modal (shared FofImageCropper, night skin) ── */
+.gearworks-page .cropper-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.88);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+  backdrop-filter: blur(4px);
+}
+
+.gearworks-page .cropper-modal-content {
+  background: var(--gw-panel);
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+  border: 1px solid rgba(234, 242, 248, 0.25);
+}
+
+.gearworks-page .cropper-title {
+  margin: 0;
+  color: var(--gw-pale);
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  font-weight: 800;
+  font-size: 21px;
+  text-align: center;
+}
+
+.gearworks-page .cropper-subtitle {
+  margin: 0;
+  color: var(--gw-muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+.gearworks-page .cropper-container {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+  min-height: 300px;
+  max-height: 400px;
+  background: #000;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(234, 242, 248, 0.25);
+}
+
+.gearworks-page .reactEasyCrop_Container {
+  border-radius: 8px;
+}
+
+.gearworks-page .cropper-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 10px;
+}
+
+.gearworks-page .zoom-label {
+  font-weight: 700;
+  color: var(--gw-orangelight);
+  font-size: 14px;
+}
+
+.gearworks-page .zoom-slider {
+  width: 100%;
+  accent-color: var(--gw-orange);
+}
+
+.gearworks-page .cropper-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.gearworks-page .cropper-btn-cancel {
+  flex: 1;
+  background: transparent;
+  color: var(--gw-pale);
+  border: 1px solid rgba(234, 242, 248, 0.35);
+  font-size: 14px;
+}
+
+.gearworks-page .cropper-btn-apply {
+  flex: 2;
+  background: var(--gw-orange);
+  color: #0e2a47;
+  font-size: 14px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 480px) {
+  .gearworks-page .cropper-modal-overlay {
+    padding: 10px;
+  }
+  .gearworks-page .cropper-modal-content {
+    padding: 16px;
+  }
+  .gearworks-page .cropper-container {
+    height: 50vh;
+  }
+}
+
+@media (max-width: 380px) {
+  .gearworks-page.app {
+    padding: 0 10px;
+  }
+  .gearworks-page .app-header {
+    padding: 18px 0 10px;
+  }
+  .gearworks-page .btn {
+    padding: 12px 18px;
+    font-size: 13.5px;
+    min-height: 44px;
+  }
+  .gearworks-page .drop-zone {
+    min-height: 64px;
+    padding: 12px;
+  }
+  .gearworks-page .action-buttons {
+    flex-direction: column;
+  }
+}
+
+@media (min-width: 768px) {
+  .gearworks-page.app {
+    padding: 0 24px;
+  }
+  .gearworks-page .app-header {
+    padding: 34px 0 18px;
+  }
+}
+
+/* ── Animations ── */
+@keyframes gwFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

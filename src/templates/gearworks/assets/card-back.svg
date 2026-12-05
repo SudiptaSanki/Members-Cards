@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="650" rx="10"/>
+    </clipPath>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0E2A47" stop-opacity="0.25"/>
+      <stop offset="0.55" stop-color="#0E2A47" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#0E2A47" stop-opacity="0.9"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#EAF2F8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Legibility gradient + blueprint grid over the full-bleed
+         robot photograph, which is composited under this artwork
+         at raster time (see CREDITS.md). -->
+    <rect x="0" y="0" width="520" height="650" fill="url(#fade)"/>
+    <rect x="0" y="0" width="520" height="650" fill="url(#grid)"/>
+
+    <!-- Corner registration marks -->
+    <g fill="none" stroke="#EAF2F8" stroke-opacity="0.6" stroke-width="1.5">
+      <path d="M18 34 V18 H34"/>
+      <path d="M502 34 V18 H486"/>
+      <path d="M18 616 V632 H34"/>
+      <path d="M502 616 V632 H486"/>
+    </g>
+    <g fill="#FF6B1A">
+      <circle cx="18" cy="18" r="2.5"/>
+      <circle cx="502" cy="18" r="2.5"/>
+      <circle cx="18" cy="632" r="2.5"/>
+      <circle cx="502" cy="632" r="2.5"/>
+    </g>
+
+    <!-- Brand -->
+    <text x="260" y="56" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="32" font-weight="700" letter-spacing="2" fill="#EAF2F8">GEARWORKS</text>
+    <text x="260" y="80" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="10.5" font-weight="700" letter-spacing="2.6" fill="#FF6B1A">ROBOTICS CLUB · BUILD · TEST · REPEAT</text>
+
+    <!-- Photo window bed (photo layer covers the bed) -->
+    <rect x="160" y="128" width="200" height="200" fill="#0A1F36"/>
+
+    <!-- Dashed divider -->
+    <line x1="24" y1="448" x2="496" y2="448" stroke="#EAF2F8" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="6 4"/>
+
+    <!-- Meta row (the member ID on the right is a dynamic text layer) -->
+    <g font-family="'Courier New', Courier, monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#EAF2F8" fill-opacity="0.85">
+      <text x="24" y="478">EST. 2026</text>
+      <text x="260" y="478" text-anchor="middle">SHEET 01 / REV A</text>
+    </g>
+
+    <!-- Dimension line for the photo window -->
+    <g stroke="#EAF2F8" stroke-opacity="0.5" stroke-width="1">
+      <line x1="150" y1="566" x2="370" y2="566"/>
+      <line x1="150" y1="560" x2="150" y2="572"/>
+      <line x1="370" y1="560" x2="370" y2="572"/>
+    </g>
+    <text x="260" y="556" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-size="9" font-weight="700" letter-spacing="1.6" fill="#EAF2F8" fill-opacity="0.6">PHOTO WINDOW · 200 × 200</text>
+
+    <!-- Faint gear outline, bottom-left -->
+    <g fill="none" stroke="#EAF2F8" stroke-opacity="0.14" stroke-width="2">
+      <g transform="translate(76 558)">
+        <circle r="34"/>
+        <circle r="14"/>
+        <rect x="-5" y="-46" width="10" height="12"/>
+        <rect x="-5" y="-46" width="10" height="12" transform="rotate(45)"/>
+        <rect x="-5" y="-46" width="10" height="12" transform="rotate(90)"/>
+        <rect x="-5" y="-46" width="10" height="12" transform="rotate(135)"/>
+        <rect x="-5" y="-46" width="10" height="12" transform="rotate(180)"/>
+        <rect x="-5" y="-46" width="10" height="12" transform="rotate(225)"/>
+        <rect x="-5" y="-46" width="10" height="12" transform="rotate(270)"/>
+        <rect x="-5" y="-46" width="10" height="12" transform="rotate(315)"/>
+      </g>
+    </g>
+
+    <!-- Bottom labels -->
+    <g font-family="'Courier New', Courier, monospace" font-size="10" font-weight="700" letter-spacing="1.6" fill="#EAF2F8" fill-opacity="0.55">
+      <text x="24" y="622">SCALE 1:1</text>
+      <text x="496" y="622" text-anchor="end">DWG NO. GW-001</text>
+    </g>
+  </g>
+
+  <!-- Card border -->
+  <rect x="0.5" y="0.5" width="519" height="649" rx="10" fill="none" stroke="#EAF2F8" stroke-opacity="0.5" stroke-width="1.5"/>
+</svg>

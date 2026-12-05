@@ -56,6 +56,24 @@ const CHAPTERONE_LOGO =
     '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#1E3A2F"/><path d="M50 30 C40 22 28 22 20 26 L20 74 C28 70 40 70 50 78 C60 70 72 70 80 74 L80 26 C72 22 60 22 50 30 Z" fill="none" stroke="#C9A227" stroke-width="5" stroke-linejoin="round"/><line x1="50" y1="30" x2="50" y2="78" stroke="#C9A227" stroke-width="4"/></svg>',
   );
 
+import GearWorksMemberCard from './gearworks/GearWorksMemberCard';
+import GEARWORKS_SAMPLE_B64 from './gearworks/assets/card-sample.webp.b64?raw';
+/* Cover is the sample card as a data URI (see cardArt.js for why
+   the artwork travels as base64 text). */
+const GEARWORKS_SAMPLE = `data:image/webp;base64,${GEARWORKS_SAMPLE_B64.trim()}`;
+
+const GEARWORKS_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#0E2A47"/><g fill="none" stroke="#FF6B1A" stroke-width="6"><circle cx="50" cy="50" r="22"/><circle cx="50" cy="50" r="8"/></g><g fill="#FF6B1A"><rect x="46" y="12" width="8" height="12"/><rect x="46" y="12" width="8" height="12" transform="rotate(45 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(90 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(135 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(180 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(225 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(270 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(315 50 50)"/></g></svg>',
+  );
+
+const GEARWORKS_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#0E2A47"/><g fill="none" stroke="#FF6B1A" stroke-width="6"><circle cx="50" cy="50" r="22"/><circle cx="50" cy="50" r="8"/></g><g fill="#FF6B1A"><rect x="46" y="12" width="8" height="12"/><rect x="46" y="12" width="8" height="12" transform="rotate(45 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(90 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(135 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(180 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(225 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(270 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(315 50 50)"/></g></svg>',
+  );
+
 const WANDERLENS_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
@@ -251,6 +269,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: ChapterOneMemberCard,
+  },
+  {
+    id: 'gearworks-membercard',
+    event: 'GearWorks',
+    eventFull: 'GearWorks — a robotics club',
+    name: 'Member Card',
+    path: '/GearWorks/member-card',
+    title: 'GearWorks | Member Card Generator',
+    description:
+      'Create your GearWorks robotics club member card. Add your photo, name and build, and download it in high quality!',
+    favicon: GEARWORKS_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#0E2A47',
+    cover: GEARWORKS_SAMPLE,
+    logo: GEARWORKS_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: GearWorksMemberCard,
   },
 ];
 
