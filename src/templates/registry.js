@@ -44,16 +44,22 @@ import CHAPTERONE_SAMPLE_B64 from './chapterone/assets/card-sample.webp.b64?raw'
    the artwork travels as base64 text). */
 const CHAPTERONE_SAMPLE = `data:image/webp;base64,${CHAPTERONE_SAMPLE_B64.trim()}`;
 
-const CHAPTERONE_FAVICON =
+import CheckMateMemberCard from './checkmate/CheckMateMemberCard';
+import CHECKMATE_SAMPLE_B64 from './checkmate/assets/card-sample.webp.b64?raw';
+/* Cover is the sample card as a data URI (see cardArt.js for why
+   the artwork travels as base64 text). */
+const CHECKMATE_SAMPLE = `data:image/webp;base64,${CHECKMATE_SAMPLE_B64.trim()}`;
+
+const CHECKMATE_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
-    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#1E3A2F"/><path d="M50 30 C40 22 28 22 20 26 L20 74 C28 70 40 70 50 78 C60 70 72 70 80 74 L80 26 C72 22 60 22 50 30 Z" fill="none" stroke="#C9A227" stroke-width="5" stroke-linejoin="round"/><line x1="50" y1="30" x2="50" y2="78" stroke="#C9A227" stroke-width="4"/></svg>',
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#F5F1E8"/><rect x="26" y="26" width="48" height="48" fill="#FFFFFF" stroke="#111111" stroke-width="3"/><g fill="#111111"><rect x="26" y="26" width="12" height="12"/><rect x="50" y="26" width="12" height="12"/><rect x="38" y="38" width="12" height="12"/><rect x="62" y="38" width="12" height="12"/><rect x="26" y="50" width="12" height="12"/><rect x="50" y="50" width="12" height="12"/><rect x="38" y="62" width="12" height="12"/><rect x="62" y="62" width="12" height="12"/></g></svg>',
   );
 
-const CHAPTERONE_LOGO =
+const CHECKMATE_LOGO =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
-    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#1E3A2F"/><path d="M50 30 C40 22 28 22 20 26 L20 74 C28 70 40 70 50 78 C60 70 72 70 80 74 L80 26 C72 22 60 22 50 30 Z" fill="none" stroke="#C9A227" stroke-width="5" stroke-linejoin="round"/><line x1="50" y1="30" x2="50" y2="78" stroke="#C9A227" stroke-width="4"/></svg>',
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#F5F1E8"/><rect x="26" y="26" width="48" height="48" fill="#FFFFFF" stroke="#111111" stroke-width="3"/><g fill="#111111"><rect x="26" y="26" width="12" height="12"/><rect x="50" y="26" width="12" height="12"/><rect x="38" y="38" width="12" height="12"/><rect x="62" y="38" width="12" height="12"/><rect x="26" y="50" width="12" height="12"/><rect x="50" y="50" width="12" height="12"/><rect x="38" y="62" width="12" height="12"/><rect x="62" y="62" width="12" height="12"/></g></svg>',
   );
 
 import GearWorksMemberCard from './gearworks/GearWorksMemberCard';
@@ -72,6 +78,36 @@ const GEARWORKS_LOGO =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
     '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#0E2A47"/><g fill="none" stroke="#FF6B1A" stroke-width="6"><circle cx="50" cy="50" r="22"/><circle cx="50" cy="50" r="8"/></g><g fill="#FF6B1A"><rect x="46" y="12" width="8" height="12"/><rect x="46" y="12" width="8" height="12" transform="rotate(45 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(90 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(135 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(180 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(225 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(270 50 50)"/><rect x="46" y="12" width="8" height="12" transform="rotate(315 50 50)"/></g></svg>',
+  );
+
+import VeloClubMemberCard from './veloclub/VeloClubMemberCard';
+import VELOCLUB_SAMPLE_B64 from './veloclub/assets/card-sample.webp.b64?raw';
+/* Cover is the sample card as a data URI (see cardArt.js for why
+   the artwork travels as base64 text). */
+const VELOCLUB_SAMPLE = `data:image/webp;base64,${VELOCLUB_SAMPLE_B64.trim()}`;
+
+const VELOCLUB_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#F7F3EA"/><circle cx="50" cy="50" r="30" fill="#F45D01"/><text x="50" y="66" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#F7F3EA" text-anchor="middle">V</text></svg>',
+  );
+
+const VELOCLUB_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#F7F3EA"/><circle cx="50" cy="50" r="30" fill="#F45D01"/><text x="50" y="66" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#F7F3EA" text-anchor="middle">V</text></svg>',
+  );
+
+const CHAPTERONE_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#1E3A2F"/><path d="M50 30 C40 22 28 22 20 26 L20 74 C28 70 40 70 50 78 C60 70 72 70 80 74 L80 26 C72 22 60 22 50 30 Z" fill="none" stroke="#C9A227" stroke-width="5" stroke-linejoin="round"/><line x1="50" y1="30" x2="50" y2="78" stroke="#C9A227" stroke-width="4"/></svg>',
+  );
+
+const CHAPTERONE_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#1E3A2F"/><path d="M50 30 C40 22 28 22 20 26 L20 74 C28 70 40 70 50 78 C60 70 72 70 80 74 L80 26 C72 22 60 22 50 30 Z" fill="none" stroke="#C9A227" stroke-width="5" stroke-linejoin="round"/><line x1="50" y1="30" x2="50" y2="78" stroke="#C9A227" stroke-width="4"/></svg>',
   );
 
 const WANDERLENS_FAVICON =
@@ -269,6 +305,42 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: ChapterOneMemberCard,
+  },
+  {
+    id: 'veloclub-membercard',
+    event: 'VeloClub',
+    eventFull: 'VeloClub — a cycling club',
+    name: 'Member Card',
+    path: '/VeloClub/member-card',
+    title: 'VeloClub | Member Card Generator',
+    description:
+      'Create your VeloClub cycling club member card. Add your photo, name and discipline, and download it in high quality!',
+    favicon: VELOCLUB_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#F7F3EA',
+    cover: VELOCLUB_SAMPLE,
+    logo: VELOCLUB_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: VeloClubMemberCard,
+  },
+  {
+    id: 'checkmate-membercard',
+    event: 'CheckMate',
+    eventFull: 'CheckMate — a chess club',
+    name: 'Member Card',
+    path: '/CheckMate/member-card',
+    title: 'CheckMate | Member Card Generator',
+    description:
+      'Create your CheckMate chess club member card. Add your photo, name and rating, and download it in high quality!',
+    favicon: CHECKMATE_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#F5F1E8',
+    cover: CHECKMATE_SAMPLE,
+    logo: CHECKMATE_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: CheckMateMemberCard,
   },
   {
     id: 'gearworks-membercard',
