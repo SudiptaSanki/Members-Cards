@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="650" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Photo mask: indigo over the photo window's corners, with a
+         rounded-rect hole (r 14) so the member photo shows with
+         soft corners. -->
+    <path d="M36 300 H206 V470 H36 Z M50 300 H192 A14 14 0 0 1 206 314 V456 A14 14 0 0 1 192 470 H50 A14 14 0 0 1 36 456 V314 A14 14 0 0 1 50 300 Z" fill="#141B33" fill-rule="evenodd"/>
+
+    <!-- Amber frame around the photo window -->
+    <path d="M50 300 H192 A14 14 0 0 1 206 314 V456 A14 14 0 0 1 192 470 H50 A14 14 0 0 1 36 456 V314 A14 14 0 0 1 50 300 Z" fill="none" stroke="#F5A623" stroke-width="2.5"/>
+  </g>
+
+  <!-- Card border -->
+  <rect x="0.5" y="0.5" width="519" height="649" rx="10" fill="none" stroke="#F5A623" stroke-width="1.5" stroke-opacity="0.5"/>
+</svg>

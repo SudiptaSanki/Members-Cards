@@ -1,0 +1,442 @@
+/* ══════════════════════════════════════════
+   LaunchPadMemberCard.css — Scoped under .launchpad-page
+   (indigo runway: dusk sky, amber accent)
+   ══════════════════════════════════════════ */
+
+.launchpad-page {
+  --lp-bg: #141B33;
+  --lp-paper: #FFFDF7;
+  --lp-ink: #F4F1EA;
+  --lp-gold: #F5A623;
+  --lp-orange: #F5A623;
+  --lp-navy: #141B33;
+  --lp-muted: rgba(244, 241, 234, 0.6);
+
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  color: var(--lp-ink);
+  position: relative;
+}
+
+.launchpad-page.app {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background:
+    radial-gradient(circle at 88% 4%, rgba(245, 166, 35, 0.12) 0, transparent 26%),
+    radial-gradient(circle at 6% 12%, rgba(244, 241, 234, 0.07) 0, transparent 24%),
+    var(--lp-bg);
+  padding: 0 16px;
+}
+
+/* ── Header ── */
+.launchpad-page .app-header {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 26px 0 16px;
+  width: 100%;
+  max-width: 520px;
+}
+
+.launchpad-page .app-title {
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  font-size: clamp(30px, 8vw, 40px);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--lp-ink);
+  line-height: 1.1;
+}
+
+.launchpad-page .app-title::after {
+  content: '';
+  display: block;
+  width: 64px;
+  height: 8px;
+  margin: 10px auto 0;
+  background: linear-gradient(90deg, var(--lp-orange) 0 33%, var(--lp-navy) 33% 66%, var(--lp-orange) 66% 100%);
+}
+
+.launchpad-page .app-subtitle {
+  font-size: clamp(12px, 3vw, 14px);
+  color: var(--lp-muted);
+  margin-top: 10px;
+}
+
+/* ── Main ── */
+.launchpad-page .app-main {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 520px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-bottom: 20px;
+}
+
+.launchpad-page .preview-section {
+  display: block;
+  width: 100%;
+  animation: vcFadeIn 0.4s ease-out;
+}
+
+.launchpad-page .upload-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  animation: vcFadeIn 0.5s ease-out 0.1s both;
+}
+
+.launchpad-page .hidden-input {
+  display: none;
+}
+
+/* ── Identity inputs ── */
+.launchpad-page .lp-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.launchpad-page .lp-field-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--lp-ink);
+}
+
+.launchpad-page .lp-input {
+  width: 100%;
+  background: var(--lp-paper);
+  border: 2px solid var(--lp-ink);
+  border-radius: 4px;
+  color: #141B33;
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px 14px;
+  outline: none;
+  transition: box-shadow 0.2s ease;
+}
+
+.launchpad-page .lp-input::placeholder {
+  color: rgba(20, 27, 51, 0.35);
+  font-weight: 400;
+}
+
+.launchpad-page .lp-input:focus {
+  box-shadow: 4px 4px 0 var(--lp-gold);
+}
+
+/* ── Drop zone ── */
+.launchpad-page .drop-zone {
+  width: 100%;
+  min-height: 80px;
+  border: 2px dashed rgba(244, 241, 234, 0.45);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  background: rgba(255, 253, 247, 0.06);
+  padding: 16px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.launchpad-page .drop-zone:hover,
+.launchpad-page .drop-zone--active {
+  border-color: var(--lp-navy);
+  background: rgba(244, 241, 234, 0.08);
+}
+
+.launchpad-page .drop-zone--has-photo {
+  border-color: var(--lp-ink);
+  background: rgba(245, 166, 35, 0.14);
+  min-height: 56px;
+}
+
+.launchpad-page .drop-zone-prompt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--lp-ink);
+}
+
+.launchpad-page .drop-zone-text {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--lp-ink);
+}
+
+.launchpad-page .drop-zone-hint {
+  font-size: 11.5px;
+  opacity: 0.55;
+  color: var(--lp-ink);
+}
+
+.launchpad-page .drop-zone-success {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--lp-ink);
+  font-weight: 700;
+  font-size: 13.5px;
+}
+
+/* ── Buttons ── */
+.launchpad-page .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 4px;
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  font-weight: 800;
+  font-size: 14.5px;
+  padding: 14px 24px;
+  transition: all 0.2s ease;
+  min-height: 48px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.launchpad-page .btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0 0 0 var(--lp-ink);
+}
+
+.launchpad-page .btn-camera {
+  background: var(--lp-paper);
+  color: #141B33;
+  border: 2px solid #F4F1EA;
+  box-shadow: 4px 4px 0 var(--lp-gold);
+  width: 100%;
+}
+
+.launchpad-page .btn-camera:hover {
+  background: var(--lp-gold);
+  color: #141B33;
+}
+
+.launchpad-page .action-buttons {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.launchpad-page .btn-download {
+  flex: 1;
+  background: var(--lp-orange);
+  color: #fffdf7;
+  border: 2px solid var(--lp-ink);
+  box-shadow: 4px 4px 0 var(--lp-ink);
+}
+
+.launchpad-page .btn-download:hover:not(:disabled) {
+  background: #C77F0E;
+}
+
+.launchpad-page .btn-download:disabled {
+  background: var(--lp-orange);
+  color: #fffdf7;
+  opacity: 0.35;
+  box-shadow: 4px 4px 0 var(--lp-ink);
+  cursor: not-allowed;
+}
+
+.launchpad-page .btn-download:disabled:active {
+  transform: none;
+}
+
+.launchpad-page .btn-reset {
+  background: var(--lp-paper);
+  color: var(--lp-ink);
+  border: 2px solid var(--lp-ink);
+  box-shadow: 4px 4px 0 var(--lp-ink);
+  padding: 14px 18px;
+}
+
+.launchpad-page .btn-reset:hover {
+  background: var(--lp-gold);
+  color: #141B33;
+}
+
+/* ── Footer ── */
+.launchpad-page .app-footer {
+  position: relative;
+  z-index: 1;
+  padding: 20px 0;
+  text-align: center;
+  width: 100%;
+  max-width: 520px;
+}
+
+.launchpad-page .app-footer p {
+  font-size: 11.5px;
+  color: rgba(244, 241, 234, 0.45);
+}
+
+/* ── Cropper Modal (shared FofImageCropper, Bauhaus skin) ── */
+.launchpad-page .cropper-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(20, 27, 51, 0.82);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+  backdrop-filter: blur(4px);
+}
+
+.launchpad-page .cropper-modal-content {
+  background: var(--lp-paper);
+  width: 100%;
+  max-width: 500px;
+  border-radius: 6px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 8px 8px 0 rgba(20, 27, 51, 0.9);
+  border: 2px solid var(--lp-ink);
+}
+
+.launchpad-page .cropper-title {
+  margin: 0;
+  color: var(--lp-ink);
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  font-weight: 800;
+  font-size: 21px;
+  text-align: center;
+}
+
+.launchpad-page .cropper-subtitle {
+  margin: 0;
+  color: var(--lp-muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+.launchpad-page .cropper-container {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+  min-height: 300px;
+  max-height: 400px;
+  background: #000;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 2px solid var(--lp-ink);
+}
+
+.launchpad-page .reactEasyCrop_Container {
+  border-radius: 4px;
+}
+
+.launchpad-page .cropper-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 10px;
+}
+
+.launchpad-page .zoom-label {
+  font-weight: 700;
+  color: var(--lp-ink);
+  font-size: 14px;
+}
+
+.launchpad-page .zoom-slider {
+  width: 100%;
+  accent-color: var(--lp-navy);
+}
+
+.launchpad-page .cropper-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.launchpad-page .cropper-btn-cancel {
+  flex: 1;
+  background: var(--lp-paper);
+  color: var(--lp-ink);
+  border: 2px solid var(--lp-ink);
+  box-shadow: 3px 3px 0 var(--lp-ink);
+  font-size: 14px;
+}
+
+.launchpad-page .cropper-btn-apply {
+  flex: 2;
+  background: var(--lp-orange);
+  color: #fffdf7;
+  border: 2px solid var(--lp-ink);
+  box-shadow: 3px 3px 0 var(--lp-ink);
+  font-size: 14px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 480px) {
+  .launchpad-page .cropper-modal-overlay {
+    padding: 10px;
+  }
+  .launchpad-page .cropper-modal-content {
+    padding: 16px;
+  }
+  .launchpad-page .cropper-container {
+    height: 50vh;
+  }
+}
+
+@media (max-width: 380px) {
+  .launchpad-page.app {
+    padding: 0 10px;
+  }
+  .launchpad-page .app-header {
+    padding: 18px 0 10px;
+  }
+  .launchpad-page .btn {
+    padding: 12px 18px;
+    font-size: 13.5px;
+    min-height: 44px;
+  }
+  .launchpad-page .drop-zone {
+    min-height: 64px;
+    padding: 12px;
+  }
+  .launchpad-page .action-buttons {
+    flex-direction: column;
+  }
+}
+
+@media (min-width: 768px) {
+  .launchpad-page.app {
+    padding: 0 24px;
+  }
+  .launchpad-page .app-header {
+    padding: 34px 0 18px;
+  }
+}
+
+/* ── Animations ── */
+@keyframes vcFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
