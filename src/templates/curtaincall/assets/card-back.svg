@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="650" rx="10"/>
+    </clipPath>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#140408" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#140408" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Card stock: burgundy covers y 200–650 only — the photo band
+         (y 0–200) stays open so the red-curtain photograph shows
+         through, with the wordmark over it. -->
+    <rect x="0" y="200" width="520" height="450" fill="#4A0E18"/>
+
+    <!-- Scrim so the wordmark reads over the bright curtain -->
+    <rect x="0" y="0" width="520" height="110" fill="url(#scrim)"/>
+
+    <!-- Wordmark over the curtain band -->
+    <text x="260" y="52" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" letter-spacing="4" fill="#D9A441">CURTAINCALL</text>
+    <text x="260" y="76" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="10" font-weight="700" letter-spacing="3.5" fill="#F7EFE3">THEATRE &amp; DRAMA SOCIETY</text>
+
+    <!-- Band rule -->
+    <rect x="0" y="200" width="520" height="2" fill="#D9A441" opacity="0.8"/>
+
+    <!-- Footlight dots along the bottom -->
+    <g fill="#D9A441" opacity="0.85">
+      <circle cx="200" cy="628" r="3"/>
+      <circle cx="230" cy="628" r="3"/>
+      <circle cx="260" cy="628" r="3"/>
+      <circle cx="290" cy="628" r="3"/>
+      <circle cx="320" cy="628" r="3"/>
+    </g>
+  </g>
+</svg>

@@ -122,6 +122,12 @@ import STARFIELD_SAMPLE_B64 from './starfield/assets/card-sample.webp.b64?raw';
    the artwork travels as base64 text). */
 const STARFIELD_SAMPLE = `data:image/webp;base64,${STARFIELD_SAMPLE_B64.trim()}`;
 
+import CurtainCallMemberCard from './curtaincall/CurtainCallMemberCard';
+import CURTAINCALL_SAMPLE_B64 from './curtaincall/assets/card-sample.webp.b64?raw';
+/* Cover is the sample card as a data URI (see cardArt.js for why
+   the artwork travels as base64 text). */
+const CURTAINCALL_SAMPLE = `data:image/webp;base64,${CURTAINCALL_SAMPLE_B64.trim()}`;
+
 import LaunchPadMemberCard from './launchpad/LaunchPadMemberCard';
 import LAUNCHPAD_SAMPLE_B64 from './launchpad/assets/card-sample.webp.b64?raw';
 /* Cover is the sample card as a data URI (see cardArt.js for why
@@ -138,6 +144,18 @@ const STARFIELD_LOGO =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
     '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#0B1026"/><g fill="#E8B84B"><circle cx="30" cy="32" r="4"/><circle cx="52" cy="22" r="3"/><circle cx="70" cy="36" r="4"/><circle cx="38" cy="58" r="3"/><circle cx="62" cy="62" r="4"/></g><g stroke="#E8B84B" stroke-width="2" opacity="0.7"><polyline points="30,32 52,22 70,36" fill="none"/><polyline points="38,58 62,62" fill="none"/></g></svg>',
+  );
+
+const CURTAINCALL_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#4A0E18"/><path d="M28 78 V52 A22 22 0 0 1 72 52 V78" fill="none" stroke="#D9A441" stroke-width="5"/><line x1="28" y1="78" x2="72" y2="78" stroke="#D9A441" stroke-width="5"/><circle cx="50" cy="30" r="4" fill="#D9A441"/></svg>',
+  );
+
+const CURTAINCALL_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#4A0E18"/><path d="M28 78 V52 A22 22 0 0 1 72 52 V78" fill="none" stroke="#D9A441" stroke-width="5"/><line x1="28" y1="78" x2="72" y2="78" stroke="#D9A441" stroke-width="5"/><circle cx="50" cy="30" r="4" fill="#D9A441"/></svg>',
   );
 
 const LAUNCHPAD_FAVICON =
@@ -467,6 +485,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: LaunchPadMemberCard,
+  },
+  {
+    id: 'curtaincall-membercard',
+    event: 'CurtainCall',
+    eventFull: 'CurtainCall — a theatre & drama society',
+    name: 'Member Card',
+    path: '/CurtainCall/member-card',
+    title: 'CurtainCall | Member Card Generator',
+    description:
+      'Create your CurtainCall theatre & drama society member card. Add your photo, name and role, and download it in high quality!',
+    favicon: CURTAINCALL_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#4A0E18',
+    cover: CURTAINCALL_SAMPLE,
+    logo: CURTAINCALL_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: CurtainCallMemberCard,
   },
 ];
 
