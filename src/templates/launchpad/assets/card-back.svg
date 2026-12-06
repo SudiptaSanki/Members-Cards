@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="650" rx="10"/>
+    </clipPath>
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#101428" stop-opacity="0.62"/>
+      <stop offset="1" stop-color="#101428" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Card stock: indigo covers y 210–650 only — the photo band
+         (y 0–210) stays open so the dusk-skyline photograph shows
+         through, with the wordmark over it. -->
+    <rect x="0" y="210" width="520" height="440" fill="#141B33"/>
+
+    <!-- Scrim so the wordmark reads over the bright sky -->
+    <rect x="0" y="0" width="520" height="120" fill="url(#scrim)"/>
+
+    <!-- Wordmark over the skyline band -->
+    <text x="260" y="48" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="27" font-weight="800" letter-spacing="5" fill="#F4F1EA">LAUNCHPAD</text>
+    <text x="260" y="72" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="10" font-weight="700" letter-spacing="4" fill="#F5A623">FOUNDERS COMMUNITY</text>
+
+    <!-- Band rule -->
+    <rect x="0" y="210" width="520" height="2" fill="#F5A623" opacity="0.8"/>
+
+    <!-- Editorial divider between photo and text block -->
+    <rect x="214" y="306" width="1" height="158" fill="#F4F1EA" opacity="0.18"/>
+
+    <!-- Amber kicker above the name block -->
+    <rect x="226" y="312" width="34" height="3" fill="#F5A623"/>
+
+    <!-- Bottom meta rows -->
+    <text x="260" y="545" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="11" font-weight="700" letter-spacing="3" fill="#F5A623">BUILD · LAUNCH · SCALE</text>
+    <path d="M150 541 l4 4 -4 4 -4 -4 Z" fill="#F5A623"/>
+    <path d="M370 541 l4 4 -4 4 -4 -4 Z" fill="#F5A623"/>
+    <text x="260" y="610" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="9" font-weight="700" letter-spacing="2.5" fill="#F4F1EA" fill-opacity="0.45">LAUNCHPAD · FOUNDERS COMMUNITY · EST. 2026</text>
+  </g>
+</svg>
