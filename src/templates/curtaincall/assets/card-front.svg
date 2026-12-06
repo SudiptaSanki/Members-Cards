@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="650" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Arch mask: burgundy over the photo window's top corners,
+         with an arch hole (semicircle top, radius 100) so the
+         member photo shows as a stage arch. -->
+    <path d="M160 250 H360 V450 H160 Z M160 450 V350 A100 100 0 0 1 360 350 V450 Z" fill="#4A0E18" fill-rule="evenodd"/>
+
+    <!-- Gold arch outline -->
+    <path d="M160 450 V350 A100 100 0 0 1 360 350 V450" fill="none" stroke="#D9A441" stroke-width="2.5"/>
+  </g>
+
+  <!-- Card border -->
+  <rect x="0.5" y="0.5" width="519" height="649" rx="10" fill="none" stroke="#D9A441" stroke-width="1.5" stroke-opacity="0.5"/>
+</svg>
