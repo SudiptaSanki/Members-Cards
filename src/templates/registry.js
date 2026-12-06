@@ -134,6 +134,12 @@ import LAUNCHPAD_SAMPLE_B64 from './launchpad/assets/card-sample.webp.b64?raw';
    the artwork travels as base64 text). */
 const LAUNCHPAD_SAMPLE = `data:image/webp;base64,${LAUNCHPAD_SAMPLE_B64.trim()}`;
 
+import EsportsMemberCard from './esports/EsportsMemberCard';
+import ESPORTS_SAMPLE_B64 from './esports/assets/card-sample.webp.b64?raw';
+/* Cover is the sample card as a data URI (see cardArt.js for why
+   the artwork travels as base64 text). */
+const ESPORTS_SAMPLE = `data:image/webp;base64,${ESPORTS_SAMPLE_B64.trim()}`;
+
 const STARFIELD_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
@@ -168,6 +174,18 @@ const LAUNCHPAD_LOGO =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
     '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#141B33"/><path d="M50 16 C60 28 64 42 64 54 L56 54 L56 64 L50 58 L44 64 L44 54 L36 54 C36 42 40 28 50 16 Z" fill="#F5A623"/><circle cx="50" cy="38" r="6" fill="#141B33"/><circle cx="50" cy="72" r="4" fill="#F5A623"/></svg>',
+  );
+
+const ESPORTS_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#0A0E1A"/><circle cx="50" cy="50" r="30" fill="none" stroke="#00FF88" stroke-width="6"/><text x="50" y="66" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#F2F7FF" text-anchor="middle">E</text></svg>',
+  );
+
+const ESPORTS_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#0A0E1A"/><circle cx="50" cy="50" r="30" fill="none" stroke="#00FF88" stroke-width="6"/><text x="50" y="66" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#F2F7FF" text-anchor="middle">E</text></svg>',
   );
 
 const CHAPTERONE_FAVICON =
@@ -503,6 +521,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: CurtainCallMemberCard,
+  },
+  {
+    id: 'esports-membercard',
+    event: 'Esports',
+    eventFull: 'Esports — a gaming community',
+    name: 'Member Card',
+    path: '/Esports/member-card',
+    title: 'Esports | Member Card Generator',
+    description:
+      'Create your Esports gaming community member card. Add your photo, name and game, and download it in high quality!',
+    favicon: ESPORTS_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#0A0E1A',
+    cover: ESPORTS_SAMPLE,
+    logo: ESPORTS_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: EsportsMemberCard,
   },
 ];
 
