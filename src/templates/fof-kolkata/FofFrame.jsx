@@ -1,10 +1,10 @@
 import './FofFrame.css';
 
 const LOGOS = {
-  fofkol: 'https://raw.githubusercontent.com/Alex-DevDrift/Assets/main/LEOxFOFKol/FOF%20KOL.png',
-  tmsl: 'https://raw.githubusercontent.com/Alex-DevDrift/Assets/main/LEOxFOFKol/TMSL%20LOGO.png',
-  gdg: 'https://raw.githubusercontent.com/Alex-DevDrift/Assets/main/LEOxFOFKol/GDG_On_Campus_TMSL.png',
-  leo: 'https://raw.githubusercontent.com/Alex-DevDrift/Assets/main/LEOxFOFKol/LEO.png.png',
+  fofkol: 'https://raw.githubusercontent.com/Alex-DevDrift/Assets/main/memberscards/FOF%20KOL.png',
+  tmsl: 'https://raw.githubusercontent.com/Alex-DevDrift/Assets/main/memberscards/TMSL%20LOGO.png',
+  gdg: 'https://raw.githubusercontent.com/Alex-DevDrift/Assets/main/memberscards/GDG_On_Campus_TMSL.png',
+  leo: 'https://raw.githubusercontent.com/Alex-DevDrift/Assets/main/memberscards/LEO.png.png',
 };
 
 /* SVG decorations strictly encoded so html2canvas renders them reliably */
