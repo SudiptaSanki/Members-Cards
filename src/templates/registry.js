@@ -373,7 +373,7 @@ export const TEMPLATES = [
     faviconType: 'image/svg+xml',
     themeColor: '#5C1B1B',
     cover: FOF_COVER,
-    logo: 'https://raw.githubusercontent.com/Alex-DevDrift/Assets/main/memberscards/fof-kolkata/FOF%20KOL.png',
+    logo: 'https://raw.githubusercontent.com/Alex-DevDrift/Assets/main/memberscards/fof-kolkata/FOF%20KOL.webp',
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: FofKolkataAttendeeCard,
