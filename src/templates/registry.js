@@ -140,6 +140,12 @@ import ESPORTS_SAMPLE_B64 from './esports/assets/card-sample.webp.b64?raw';
    the artwork travels as base64 text). */
 const ESPORTS_SAMPLE = `data:image/webp;base64,${ESPORTS_SAMPLE_B64.trim()}`;
 
+import FrostFestMemberCard from './frostfest/FrostFestMemberCard';
+import FROSTFEST_SAMPLE_B64 from './frostfest/assets/card-sample.webp.b64?raw';
+/* Cover is the sample card as a data URI (see cardArt.js for why
+   the artwork travels as base64 text). */
+const FROSTFEST_SAMPLE = `data:image/webp;base64,${FROSTFEST_SAMPLE_B64.trim()}`;
+
 const STARFIELD_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
@@ -188,6 +194,18 @@ const ESPORTS_LOGO =
     '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#0A0E1A"/><circle cx="50" cy="50" r="30" fill="none" stroke="#00FF88" stroke-width="6"/><text x="50" y="66" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#F2F7FF" text-anchor="middle">E</text></svg>',
   );
 
+
+const FROSTFEST_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#0F3D2E"/><g stroke="#FFF8EC" stroke-width="5" stroke-linecap="round"><line x1="50" y1="26" x2="50" y2="74"/><line x1="29" y1="38" x2="71" y2="62"/><line x1="29" y1="62" x2="71" y2="38"/></g><circle cx="50" cy="50" r="6" fill="#E8B84B"/></svg>',
+  );
+
+const FROSTFEST_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#0F3D2E"/><g stroke="#FFF8EC" stroke-width="5" stroke-linecap="round"><line x1="50" y1="26" x2="50" y2="74"/><line x1="29" y1="38" x2="71" y2="62"/><line x1="29" y1="62" x2="71" y2="38"/></g><circle cx="50" cy="50" r="6" fill="#E8B84B"/></svg>',
+  );
 const CHAPTERONE_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
@@ -539,6 +557,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: EsportsMemberCard,
+  },
+  {
+    id: 'frostfest-membercard',
+    event: 'FrostFest ’26',
+    eventFull: 'FrostFest ’26 — a winter fest & celebration',
+    name: 'Member Card',
+    path: '/FrostFest/member-card',
+    title: 'FrostFest ’26 | Member Card Generator',
+    description:
+      'Create your FrostFest ’26 winter fest member card. Add your photo, name and crew, and download it in high quality!',
+    favicon: FROSTFEST_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#0F3D2E',
+    cover: FROSTFEST_SAMPLE,
+    logo: FROSTFEST_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: FrostFestMemberCard,
   },
 ];
 

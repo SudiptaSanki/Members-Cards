@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="650" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Arch mask: deep evergreen over the photo window's top corners,
+         with an arch hole (semicircle r 100) so the member photo shows
+         as an arch-topped window. -->
+    <path d="M160 250 H360 V450 H160 Z M160 450 L160 350 A100 100 0 0 1 360 350 L360 450 Z" fill="#0F3D2E" fill-rule="evenodd"/>
+
+    <!-- Gold arch stroke following the window -->
+    <path d="M160 450 L160 350 A100 100 0 0 1 360 350 L360 450" fill="none" stroke="#E8B84B" stroke-width="2.5"/>
+
+    <!-- Small gold star crowning the arch -->
+    <path d="M260 234 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3 Z" fill="#E8B84B"/>
+  </g>
+
+  <!-- Card border -->
+  <rect x="0.5" y="0.5" width="519" height="649" rx="10" fill="none" stroke="#E8B84B" stroke-width="1.5" stroke-opacity="0.5"/>
+</svg>
