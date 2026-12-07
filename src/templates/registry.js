@@ -1,3 +1,21 @@
+import DanceMemberCard from './dance/DanceMemberCard';
+import DANCE_SAMPLE_B64 from './dance/assets/card-sample.webp.b64?raw';
+/* Cover is the sample card as a data URI (see cardArt.js for why
+   the artwork travels as base64 text). */
+const DANCE_SAMPLE = `data:image/webp;base64,${DANCE_SAMPLE_B64.trim()}`;
+
+const DANCE_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#1C0A18"/><circle cx="50" cy="50" r="30" fill="none" stroke="#E83E6B" stroke-width="6"/><text x="50" y="66" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#FFF6EC" text-anchor="middle">D</text></svg>',
+  );
+
+const DANCE_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#1C0A18"/><circle cx="50" cy="50" r="30" fill="none" stroke="#E83E6B" stroke-width="6"/><text x="50" y="66" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#FFF6EC" text-anchor="middle">D</text></svg>',
+  );
+
 import GdgTmslMemberCard from './gdg-tmsl/GdgTmslMemberCard';
 import FofKolkataAttendeeCard from './fof-kolkata/FofKolkataAttendeeCard';
 import HackNightParticipantCard from './hacknight/HackNightParticipantCard';
@@ -140,24 +158,6 @@ import ESPORTS_SAMPLE_B64 from './esports/assets/card-sample.webp.b64?raw';
    the artwork travels as base64 text). */
 const ESPORTS_SAMPLE = `data:image/webp;base64,${ESPORTS_SAMPLE_B64.trim()}`;
 
-import FrostFestMemberCard from './frostfest/FrostFestMemberCard';
-import FROSTFEST_SAMPLE_B64 from './frostfest/assets/card-sample.webp.b64?raw';
-/* Cover is the sample card as a data URI (see cardArt.js for why
-   the artwork travels as base64 text). */
-const FROSTFEST_SAMPLE = `data:image/webp;base64,${FROSTFEST_SAMPLE_B64.trim()}`;
-
-import ReelHouseMemberCard from './reelhouse/ReelHouseMemberCard';
-import REELHOUSE_SAMPLE_B64 from './reelhouse/assets/card-sample.webp.b64?raw';
-/* Cover is the sample card as a data URI (see cardArt.js for why
-   the artwork travels as base64 text). */
-const REELHOUSE_SAMPLE = `data:image/webp;base64,${REELHOUSE_SAMPLE_B64.trim()}`;
-
-import DanceMemberCard from './dance/DanceMemberCard';
-import DANCE_SAMPLE_B64 from './dance/assets/card-sample.webp.b64?raw';
-/* Cover is the sample card as a data URI (see cardArt.js for why
-   the artwork travels as base64 text). */
-const DANCE_SAMPLE = `data:image/webp;base64,${DANCE_SAMPLE_B64.trim()}`;
-
 const STARFIELD_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
@@ -206,48 +206,12 @@ const ESPORTS_LOGO =
     '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#0A0E1A"/><circle cx="50" cy="50" r="30" fill="none" stroke="#00FF88" stroke-width="6"/><text x="50" y="66" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#F2F7FF" text-anchor="middle">E</text></svg>',
   );
 
-
-const FROSTFEST_FAVICON =
-  'data:image/svg+xml;charset=utf-8,' +
-  encodeURIComponent(
-    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#0F3D2E"/><g stroke="#FFF8EC" stroke-width="5" stroke-linecap="round"><line x1="50" y1="26" x2="50" y2="74"/><line x1="29" y1="38" x2="71" y2="62"/><line x1="29" y1="62" x2="71" y2="38"/></g><circle cx="50" cy="50" r="6" fill="#E8B84B"/></svg>',
-  );
-
-const FROSTFEST_LOGO =
-  'data:image/svg+xml;charset=utf-8,' +
-  encodeURIComponent(
-    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#0F3D2E"/><g stroke="#FFF8EC" stroke-width="5" stroke-linecap="round"><line x1="50" y1="26" x2="50" y2="74"/><line x1="29" y1="38" x2="71" y2="62"/><line x1="29" y1="62" x2="71" y2="38"/></g><circle cx="50" cy="50" r="6" fill="#E8B84B"/></svg>',
-  );
-
-
-const REELHOUSE_FAVICON =
-  'data:image/svg+xml;charset=utf-8,' +
-  encodeURIComponent(
-    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#171310"/><circle cx="50" cy="50" r="28" fill="none" stroke="#F5A623" stroke-width="6"/><g fill="#F5A623"><circle cx="50" cy="32" r="5"/><circle cx="68" cy="50" r="5"/><circle cx="50" cy="68" r="5"/><circle cx="32" cy="50" r="5"/></g><circle cx="50" cy="50" r="5" fill="#FFF6E8"/></svg>',
-  );
-
-const REELHOUSE_LOGO =
-  'data:image/svg+xml;charset=utf-8,' +
-  encodeURIComponent(
-    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#171310"/><circle cx="50" cy="50" r="28" fill="none" stroke="#F5A623" stroke-width="6"/><g fill="#F5A623"><circle cx="50" cy="32" r="5"/><circle cx="68" cy="50" r="5"/><circle cx="50" cy="68" r="5"/><circle cx="32" cy="50" r="5"/></g><circle cx="50" cy="50" r="5" fill="#FFF6E8"/></svg>',
-  );const CHAPTERONE_FAVICON =
+const CHAPTERONE_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
     '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#1E3A2F"/><path d="M50 30 C40 22 28 22 20 26 L20 74 C28 70 40 70 50 78 C60 70 72 70 80 74 L80 26 C72 22 60 22 50 30 Z" fill="none" stroke="#C9A227" stroke-width="5" stroke-linejoin="round"/><line x1="50" y1="30" x2="50" y2="78" stroke="#C9A227" stroke-width="4"/></svg>',
   );
 
-
-const DANCE_FAVICON =
-  'data:image/svg+xml;charset=utf-8,' +
-  encodeURIComponent(
-    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#1C0A18"/><circle cx="50" cy="50" r="30" fill="none" stroke="#E83E6B" stroke-width="6"/><text x="50" y="66" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#FFF6EC" text-anchor="middle">D</text></svg>',
-  );
-
-const DANCE_LOGO =
-  'data:image/svg+xml;charset=utf-8,' +
-  encodeURIComponent(
-    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#1C0A18"/><circle cx="50" cy="50" r="30" fill="none" stroke="#E83E6B" stroke-width="6"/><text x="50" y="66" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#FFF6EC" text-anchor="middle">D</text></svg>',
-  );
 const CHAPTERONE_LOGO =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
@@ -325,6 +289,24 @@ export const PLATFORM = {
 
 export const TEMPLATES = [
   {
+    id: 'dance-membercard',
+    event: 'Dance',
+    eventFull: 'Dance — a dance society',
+    name: 'Member Card',
+    path: '/Dance/member-card',
+    title: 'Dance | Member Card Generator',
+    description:
+      'Create your Dance society member card. Add your photo, name and dance style, and download it in high quality!',
+    favicon: DANCE_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#1C0A18',
+    cover: DANCE_SAMPLE,
+    logo: DANCE_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: DanceMemberCard,
+  },
+  {
     id: 'gdg-tmsl-membercard',
     event: 'GDG TMSL',
     eventFull: 'Google Developer Groups On Campus — Techno Main Salt Lake',
@@ -355,7 +337,7 @@ export const TEMPLATES = [
     faviconType: 'image/svg+xml',
     themeColor: '#5C1B1B',
     cover: FOF_COVER,
-    logo: 'https://raw.githubusercontent.com/Alex-DevDrift/Assets/main/memberscards/fof-kolkata/FOF%20KOL.png',
+    logo: 'https://raw.githubusercontent.com/Alex-DevDrift/Assets/main/memberscards/FOF%20KOL.png',
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: FofKolkataAttendeeCard,
@@ -593,60 +575,6 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: EsportsMemberCard,
-  },
-  {
-    id: 'frostfest-membercard',
-    event: 'FrostFest ’26',
-    eventFull: 'FrostFest ’26 — a winter fest & celebration',
-    name: 'Member Card',
-    path: '/FrostFest/member-card',
-    title: 'FrostFest ’26 | Member Card Generator',
-    description:
-      'Create your FrostFest ’26 winter fest member card. Add your photo, name and crew, and download it in high quality!',
-    favicon: FROSTFEST_FAVICON,
-    faviconType: 'image/svg+xml',
-    themeColor: '#0F3D2E',
-    cover: FROSTFEST_SAMPLE,
-    logo: FROSTFEST_LOGO,
-    livePreview: true,
-    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
-    component: FrostFestMemberCard,
-  },
-  {
-    id: 'reelhouse-membercard',
-    event: 'ReelHouse',
-    eventFull: 'ReelHouse — a film & cinema society',
-    name: 'Member Card',
-    path: '/ReelHouse/member-card',
-    title: 'ReelHouse | Member Card Generator',
-    description:
-      'Create your ReelHouse film & cinema society member card. Add your photo, name and favourite genre, and download it in high quality!',
-    favicon: REELHOUSE_FAVICON,
-    faviconType: 'image/svg+xml',
-    themeColor: '#171310',
-    cover: REELHOUSE_SAMPLE,
-    logo: REELHOUSE_LOGO,
-    livePreview: true,
-    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
-    component: ReelHouseMemberCard,
-  },
-  {
-    id: 'dance-membercard',
-    event: 'Dance',
-    eventFull: 'Dance — a dance society',
-    name: 'Member Card',
-    path: '/Dance/member-card',
-    title: 'Dance | Member Card Generator',
-    description:
-      'Create your Dance society member card. Add your photo, name and dance style, and download it in high quality!',
-    favicon: DANCE_FAVICON,
-    faviconType: 'image/svg+xml',
-    themeColor: '#1C0A18',
-    cover: DANCE_SAMPLE,
-    logo: DANCE_LOGO,
-    livePreview: true,
-    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
-    component: DanceMemberCard,
   },
 ];
 
