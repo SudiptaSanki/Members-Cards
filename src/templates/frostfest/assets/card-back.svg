@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="650" rx="10"/>
+    </clipPath>
+    <!-- Scrim over the whole photo band (y 0–210): 0.7 at the top,
+         0.45 at y 120, fading to 0 at the bottom of the band, so the
+         wordmark block reads over the bright snow and lights. -->
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F3D2E" stop-opacity="0.7"/>
+      <stop offset="0.571" stop-color="#0F3D2E" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#0F3D2E" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Six-arm snowflake, drawn in currentColor so each <use> can
+         pick cream or gold. -->
+    <g id="flake" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" fill="none">
+      <line x1="-6" y1="0" x2="6" y2="0"/>
+      <line x1="-3" y1="-5.2" x2="3" y2="5.2"/>
+      <line x1="-3" y1="5.2" x2="3" y2="-5.2"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Card stock: deep evergreen covers y 210–650 only — the photo
+         band (y 0–210) stays open so the snowy-street photograph shows
+         through, with the wordmark over it. -->
+    <rect x="0" y="210" width="520" height="440" fill="#0F3D2E"/>
+
+    <!-- Scrim so the wordmark reads over the bright snow -->
+    <rect x="0" y="0" width="520" height="210" fill="url(#scrim)"/>
+
+    <!-- Wordmark over the snowy band -->
+    <text x="260" y="52" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="30" font-weight="800" letter-spacing="6" fill="#FFF8EC">FROSTFEST</text>
+    <text x="260" y="76" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="10" font-weight="700" letter-spacing="4" fill="#E8B84B">WINTER FEST · ’26</text>
+
+    <!-- Band rule -->
+    <rect x="0" y="210" width="520" height="2" fill="#E8B84B" opacity="0.9"/>
+
+    <!-- Scattered snowflakes in the evergreen body (kept clear of the
+         arch photo window and the centred text block) -->
+    <use href="#flake" x="52" y="240" color="#FFF8EC" opacity="0.55"/>
+    <use href="#flake" x="468" y="242" color="#E8B84B" opacity="0.6"/>
+    <use href="#flake" x="110" y="330" color="#FFF8EC" opacity="0.35"/>
+    <use href="#flake" x="412" y="330" color="#E8B84B" opacity="0.4"/>
+    <use href="#flake" x="40" y="470" color="#E8B84B" opacity="0.5"/>
+    <use href="#flake" x="480" y="470" color="#FFF8EC" opacity="0.5"/>
+    <use href="#flake" x="70" y="600" color="#FFF8EC" opacity="0.4"/>
+    <use href="#flake" x="452" y="600" color="#E8B84B" opacity="0.5"/>
+
+    <!-- Snowflake divider between the arch photo and the name -->
+    <rect x="150" y="477" width="88" height="1" fill="#FFF8EC" opacity="0.35"/>
+    <rect x="282" y="477" width="88" height="1" fill="#FFF8EC" opacity="0.35"/>
+    <use href="#flake" transform="translate(260 478) scale(1.35)" color="#E8B84B" opacity="0.95"/>
+
+    <!-- Bottom motto -->
+    <text x="260" y="614" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="10" font-weight="700" letter-spacing="3" fill="#E8B84B">WARM LIGHTS · COLD NIGHTS · GOOD CREW</text>
+  </g>
+</svg>
