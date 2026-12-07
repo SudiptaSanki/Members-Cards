@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="650" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Photo mask: warm near-black over the photo window's corners,
+         with a rounded-rect hole (r 8) so the member photo shows with
+         a slight film-frame rounding. -->
+    <path d="M36 290 H226 V480 H36 Z M44 290 H218 A8 8 0 0 1 226 298 V472 A8 8 0 0 1 218 480 H44 A8 8 0 0 1 36 472 V298 A8 8 0 0 1 44 290 Z" fill="#171310" fill-rule="evenodd"/>
+
+    <!-- Amber frame around the photo window -->
+    <path d="M44 290 H218 A8 8 0 0 1 226 298 V472 A8 8 0 0 1 218 480 H44 A8 8 0 0 1 36 472 V298 A8 8 0 0 1 44 290 Z" fill="none" stroke="#F5A623" stroke-width="2.5"/>
+
+    <!-- Sprocket holes along the top and bottom edges of the frame,
+         so the window reads as a strip of film. -->
+    <g fill="#171310" stroke="#F5A623" stroke-width="1">
+      <rect x="48" y="284" width="10" height="7"/><rect x="72" y="284" width="10" height="7"/><rect x="96" y="284" width="10" height="7"/><rect x="120" y="284" width="10" height="7"/><rect x="144" y="284" width="10" height="7"/><rect x="168" y="284" width="10" height="7"/><rect x="192" y="284" width="10" height="7"/>
+      <rect x="48" y="479" width="10" height="7"/><rect x="72" y="479" width="10" height="7"/><rect x="96" y="479" width="10" height="7"/><rect x="120" y="479" width="10" height="7"/><rect x="144" y="479" width="10" height="7"/><rect x="168" y="479" width="10" height="7"/><rect x="192" y="479" width="10" height="7"/>
+    </g>
+  </g>
+
+  <!-- Card border -->
+  <rect x="0.5" y="0.5" width="519" height="649" rx="10" fill="none" stroke="#F5A623" stroke-width="1.5" stroke-opacity="0.5"/>
+</svg>
