@@ -1,3 +1,21 @@
+import DanceMemberCard from './dance/DanceMemberCard';
+import DANCE_SAMPLE_B64 from './dance/assets/card-sample.webp.b64?raw';
+/* Cover is the sample card as a data URI (see cardArt.js for why
+   the artwork travels as base64 text). */
+const DANCE_SAMPLE = `data:image/webp;base64,${DANCE_SAMPLE_B64.trim()}`;
+
+const DANCE_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#1C0A18"/><circle cx="50" cy="50" r="30" fill="none" stroke="#E83E6B" stroke-width="6"/><text x="50" y="66" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#FFF6EC" text-anchor="middle">D</text></svg>',
+  );
+
+const DANCE_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#1C0A18"/><circle cx="50" cy="50" r="30" fill="none" stroke="#E83E6B" stroke-width="6"/><text x="50" y="66" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#FFF6EC" text-anchor="middle">D</text></svg>',
+  );
+
 import GdgTmslMemberCard from './gdg-tmsl/GdgTmslMemberCard';
 import FofKolkataAttendeeCard from './fof-kolkata/FofKolkataAttendeeCard';
 import HackNightParticipantCard from './hacknight/HackNightParticipantCard';
@@ -306,6 +324,24 @@ export const PLATFORM = {
 };
 
 export const TEMPLATES = [
+  {
+    id: 'dance-membercard',
+    event: 'Dance',
+    eventFull: 'Dance — a dance society',
+    name: 'Member Card',
+    path: '/Dance/member-card',
+    title: 'Dance | Member Card Generator',
+    description:
+      'Create your Dance society member card. Add your photo, name and dance style, and download it in high quality!',
+    favicon: DANCE_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#1C0A18',
+    cover: DANCE_SAMPLE,
+    logo: DANCE_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: DanceMemberCard,
+  },
   {
     id: 'gdg-tmsl-membercard',
     event: 'GDG TMSL',

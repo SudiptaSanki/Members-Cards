@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="650" rx="10"/>
+    </clipPath>
+    <!-- Scrim over the whole photo band (y 0–210): 0.72 at the top,
+         0.45 at y 120, fading to 0 at the bottom of the band, so the
+         wordmark block reads over the bright stage photo. -->
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1C0A18" stop-opacity="0.72"/>
+      <stop offset="0.571" stop-color="#1C0A18" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#1C0A18" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Card stock: warm cream covers y 210–650 only — the photo band
+         (y 0–210) stays open so the dance-stage photograph shows
+         through, with the wordmark over it. -->
+    <rect x="0" y="210" width="520" height="440" fill="#FBF3E6"/>
+
+    <!-- Scrim so the wordmark reads over the bright stage -->
+    <rect x="0" y="0" width="520" height="210" fill="url(#scrim)"/>
+
+    <!-- Wordmark over the stage band -->
+    <text x="260" y="48" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="30" font-weight="800" letter-spacing="6" fill="#FFF6EC">DANCE</text>
+    <text x="260" y="72" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="10" font-weight="700" letter-spacing="4" fill="#FF4D7E">DANCE SOCIETY</text>
+
+    <!-- Band rule -->
+    <rect x="0" y="210" width="520" height="2" fill="#C98A1B" opacity="0.9"/>
+
+    <!-- Editorial divider between photo and text block -->
+    <rect x="224" y="296" width="1" height="162" fill="#2A0A18" opacity="0.18"/>
+
+    <!-- Rose kicker above the name block -->
+    <rect x="236" y="300" width="34" height="3" fill="#E83E6B"/>
+
+    <!-- Bottom meta rows -->
+    <text x="260" y="545" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="11" font-weight="700" letter-spacing="3" fill="#E83E6B">MOVE · PERFORM · INSPIRE</text>
+    <path d="M120 541 l4 4 -4 4 -4 -4 Z" fill="#E83E6B"/>
+    <path d="M400 541 l4 4 -4 4 -4 -4 Z" fill="#E83E6B"/>
+    <text x="260" y="610" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="9" font-weight="700" letter-spacing="2.5" fill="#2A0A18" fill-opacity="0.45">DANCE · DANCE SOCIETY · EST. 2026</text>
+  </g>
+</svg>
