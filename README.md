@@ -53,6 +53,14 @@ Template routes follow one pattern: `/<event>/<template>`.
 | Member Card | VeloClub — a cycling club | `/VeloClub/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | CheckMate — a chess club | `/CheckMate/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | GearWorks — a robotics club | `/GearWorks/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | Dance — a dance society | `/Dance/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | EmberTable — a cooking & supper club | `/EmberTable/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | StarField — an astronomy club | `/StarField/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | LaunchPad — a startup founders community | `/LaunchPad/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | CurtainCall — a theatre & drama society | `/CurtainCall/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | Esports — a gaming community | `/Esports/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | FrostFest ’26 — a winter fest & celebration | `/FrostFest/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | ReelHouse — a film & cinema society | `/ReelHouse/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 
 More templates are added over time. Each one is independent: its own route, favicon, title and design.
 
