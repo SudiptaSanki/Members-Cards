@@ -149,6 +149,7 @@ export default function DawnDashFrame({ userPhoto, name, role, onRemovePhoto }) 
             style={removeStyle}
             onClick={onRemovePhoto}
             title="Remove photo"
+            aria-label="Remove photo"
           >
             ✕
           </button>
