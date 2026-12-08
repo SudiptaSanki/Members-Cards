@@ -36,6 +36,14 @@ Every template has its own page, its own design and its own link, so a host can 
 | `/VeloClub/member-card` | VeloClub cycling club member card |
 | `/CheckMate/member-card` | CheckMate chess club member card |
 | `/GearWorks/member-card` | GearWorks robotics club member card |
+| `/Dance/member-card` | Dance society member card |
+| `/EmberTable/member-card` | EmberTable cooking & supper club member card |
+| `/StarField/member-card` | StarField astronomy club member card |
+| `/LaunchPad/member-card` | LaunchPad startup founders community member card |
+| `/CurtainCall/member-card` | CurtainCall theatre & drama society member card |
+| `/Esports/member-card` | Esports gaming community member card |
+| `/FrostFest/member-card` | FrostFest ’26 winter fest & celebration member card |
+| `/ReelHouse/member-card` | ReelHouse film & cinema society member card |
 
 Template routes follow one pattern: `/<event>/<template>`.
 
