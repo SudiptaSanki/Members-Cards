@@ -49,6 +49,8 @@
 
 .jinglecrew-page .jc-remove-photo-btn {
   position: absolute;
+  min-width: 24px;
+  min-height: 24px;
   border-radius: 4px;
   background: #E8B84B;
   border: 1px solid #E8B84B;

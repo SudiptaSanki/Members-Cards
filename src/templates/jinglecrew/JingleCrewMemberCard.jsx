@@ -57,6 +57,16 @@ export default function JingleCrewMemberCard() {
     if (file) readFile(file);
   }, [readFile]);
 
+  /* Keyboard activation for the drop zone: it is a focusable
+     role="button", so Enter/Space must open the file picker just
+     like a click does. */
+  const handleDropZoneKeyDown = useCallback((e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      fileInputRef.current?.click();
+    }
+  }, []);
+
   const handleRemovePhoto = useCallback(() => {
     setUserPhoto(null);
   }, []);
@@ -150,6 +160,7 @@ export default function JingleCrewMemberCard() {
             onDragLeave={handleDragLeave}
             onDrop={handleDrop}
             onClick={() => fileInputRef.current?.click()}
+            onKeyDown={handleDropZoneKeyDown}
             role="button"
             tabIndex={0}
             aria-label="Upload member photo"

@@ -143,6 +143,7 @@ export default function JingleCrewFrame({ userPhoto, name, role, onRemovePhoto }
             style={removeStyle}
             onClick={onRemovePhoto}
             title="Remove photo"
+            aria-label="Remove photo"
           >
             ✕
           </button>
