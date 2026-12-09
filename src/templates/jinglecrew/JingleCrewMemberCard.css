@@ -1,0 +1,442 @@
+/* ══════════════════════════════════════════
+   JingleCrewMemberCard.css — Scoped under .jinglecrew-page
+   (deep Christmas red, gold + holly green accent)
+   ══════════════════════════════════════════ */
+
+.jinglecrew-page {
+  --jc-bg: #7A1E22;
+  --jc-paper: #FFF6E8;
+  --jc-ink: #FFF6E8;
+  --jc-gold: #E8B84B;
+  --jc-red: #C1272D;
+  --jc-pine: #7A1E22;
+  --jc-muted: rgba(255, 246, 232, 0.6);
+
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  color: var(--jc-ink);
+  position: relative;
+}
+
+.jinglecrew-page.app {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background:
+    radial-gradient(circle at 88% 4%, rgba(232, 184, 75, 0.14) 0, transparent 26%),
+    radial-gradient(circle at 6% 12%, rgba(193, 39, 45, 0.18) 0, transparent 24%),
+    var(--jc-bg);
+  padding: 0 16px;
+}
+
+/* ── Header ── */
+.jinglecrew-page .app-header {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 26px 0 16px;
+  width: 100%;
+  max-width: 520px;
+}
+
+.jinglecrew-page .app-title {
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  font-size: clamp(30px, 8vw, 40px);
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--jc-ink);
+  line-height: 1.1;
+}
+
+.jinglecrew-page .app-title::after {
+  content: '';
+  display: block;
+  width: 64px;
+  height: 8px;
+  margin: 10px auto 0;
+  background: linear-gradient(90deg, var(--jc-gold) 0 33%, var(--jc-red) 33% 66%, var(--jc-gold) 66% 100%);
+}
+
+.jinglecrew-page .app-subtitle {
+  font-size: clamp(12px, 3vw, 14px);
+  color: var(--jc-muted);
+  margin-top: 10px;
+}
+
+/* ── Main ── */
+.jinglecrew-page .app-main {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 520px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-bottom: 20px;
+}
+
+.jinglecrew-page .preview-section {
+  display: block;
+  width: 100%;
+  animation: vcFadeIn 0.4s ease-out;
+}
+
+.jinglecrew-page .upload-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  animation: vcFadeIn 0.5s ease-out 0.1s both;
+}
+
+.jinglecrew-page .hidden-input {
+  display: none;
+}
+
+/* ── Identity inputs ── */
+.jinglecrew-page .jc-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.jinglecrew-page .jc-field-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--jc-ink);
+}
+
+.jinglecrew-page .jc-input {
+  width: 100%;
+  background: var(--jc-paper);
+  border: 2px solid var(--jc-ink);
+  border-radius: 4px;
+  color: #7A1E22;
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px 14px;
+  outline: none;
+  transition: box-shadow 0.2s ease;
+}
+
+.jinglecrew-page .jc-input::placeholder {
+  color: rgba(122, 30, 34, 0.35);
+  font-weight: 400;
+}
+
+.jinglecrew-page .jc-input:focus {
+  box-shadow: 4px 4px 0 var(--jc-gold);
+}
+
+/* ── Drop zone ── */
+.jinglecrew-page .drop-zone {
+  width: 100%;
+  min-height: 80px;
+  border: 2px dashed rgba(255, 246, 232, 0.45);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  background: rgba(255, 246, 232, 0.06);
+  padding: 16px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.jinglecrew-page .drop-zone:hover,
+.jinglecrew-page .drop-zone--active {
+  border-color: var(--jc-gold);
+  background: rgba(255, 246, 232, 0.08);
+}
+
+.jinglecrew-page .drop-zone--has-photo {
+  border-color: var(--jc-ink);
+  background: rgba(232, 184, 75, 0.14);
+  min-height: 56px;
+}
+
+.jinglecrew-page .drop-zone-prompt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--jc-ink);
+}
+
+.jinglecrew-page .drop-zone-text {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--jc-ink);
+}
+
+.jinglecrew-page .drop-zone-hint {
+  font-size: 11.5px;
+  opacity: 0.55;
+  color: var(--jc-ink);
+}
+
+.jinglecrew-page .drop-zone-success {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--jc-ink);
+  font-weight: 700;
+  font-size: 13.5px;
+}
+
+/* ── Buttons ── */
+.jinglecrew-page .btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 4px;
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  font-weight: 800;
+  font-size: 14.5px;
+  padding: 14px 24px;
+  transition: all 0.2s ease;
+  min-height: 48px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.jinglecrew-page .btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0 0 0 var(--jc-ink);
+}
+
+.jinglecrew-page .btn-camera {
+  background: var(--jc-paper);
+  color: #7A1E22;
+  border: 2px solid #FFF6E8;
+  box-shadow: 4px 4px 0 var(--jc-gold);
+  width: 100%;
+}
+
+.jinglecrew-page .btn-camera:hover {
+  background: var(--jc-gold);
+  color: #7A1E22;
+}
+
+.jinglecrew-page .action-buttons {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+.jinglecrew-page .btn-download {
+  flex: 1;
+  background: var(--jc-gold);
+  color: #7A1E22;
+  border: 2px solid var(--jc-ink);
+  box-shadow: 4px 4px 0 var(--jc-ink);
+}
+
+.jinglecrew-page .btn-download:hover:not(:disabled) {
+  background: #D9A441;
+}
+
+.jinglecrew-page .btn-download:disabled {
+  background: var(--jc-gold);
+  color: #7A1E22;
+  opacity: 0.35;
+  box-shadow: 4px 4px 0 var(--jc-ink);
+  cursor: not-allowed;
+}
+
+.jinglecrew-page .btn-download:disabled:active {
+  transform: none;
+}
+
+.jinglecrew-page .btn-reset {
+  background: var(--jc-paper);
+  color: #7A1E22;
+  border: 2px solid #7A1E22;
+  box-shadow: 4px 4px 0 #7A1E22;
+  padding: 14px 18px;
+}
+
+.jinglecrew-page .btn-reset:hover {
+  background: var(--jc-gold);
+  color: #7A1E22;
+}
+
+/* ── Footer ── */
+.jinglecrew-page .app-footer {
+  position: relative;
+  z-index: 1;
+  padding: 20px 0;
+  text-align: center;
+  width: 100%;
+  max-width: 520px;
+}
+
+.jinglecrew-page .app-footer p {
+  font-size: 11.5px;
+  color: rgba(255, 246, 232, 0.45);
+}
+
+/* ── Cropper Modal (shared FofImageCropper, gold skin) ── */
+.jinglecrew-page .cropper-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(122, 30, 34, 0.82);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  padding: 20px;
+  backdrop-filter: blur(4px);
+}
+
+.jinglecrew-page .cropper-modal-content {
+  background: var(--jc-paper);
+  width: 100%;
+  max-width: 500px;
+  border-radius: 6px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 8px 8px 0 rgba(122, 30, 34, 0.9);
+  border: 2px solid var(--jc-ink);
+}
+
+.jinglecrew-page .cropper-title {
+  margin: 0;
+  color: #7A1E22;
+  font-family: 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif;
+  font-weight: 800;
+  font-size: 21px;
+  text-align: center;
+}
+
+.jinglecrew-page .cropper-subtitle {
+  margin: 0;
+  color: rgba(122, 30, 34, 0.6);
+  font-size: 13px;
+  text-align: center;
+}
+
+.jinglecrew-page .cropper-container {
+  position: relative;
+  width: 100%;
+  height: 60vh;
+  min-height: 300px;
+  max-height: 400px;
+  background: #000;
+  border-radius: 4px;
+  overflow: hidden;
+  border: 2px solid var(--jc-ink);
+}
+
+.jinglecrew-page .reactEasyCrop_Container {
+  border-radius: 4px;
+}
+
+.jinglecrew-page .cropper-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0 10px;
+}
+
+.jinglecrew-page .zoom-label {
+  font-weight: 700;
+  color: #7A1E22;
+  font-size: 14px;
+}
+
+.jinglecrew-page .zoom-slider {
+  width: 100%;
+  accent-color: var(--jc-pine);
+}
+
+.jinglecrew-page .cropper-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.jinglecrew-page .cropper-btn-cancel {
+  flex: 1;
+  background: var(--jc-paper);
+  color: #7A1E22;
+  border: 2px solid #7A1E22;
+  box-shadow: 3px 3px 0 #7A1E22;
+  font-size: 14px;
+}
+
+.jinglecrew-page .cropper-btn-apply {
+  flex: 2;
+  background: var(--jc-gold);
+  color: #7A1E22;
+  border: 2px solid #7A1E22;
+  box-shadow: 3px 3px 0 #7A1E22;
+  font-size: 14px;
+}
+
+/* ── Responsive ── */
+@media (max-width: 480px) {
+  .jinglecrew-page .cropper-modal-overlay {
+    padding: 10px;
+  }
+  .jinglecrew-page .cropper-modal-content {
+    padding: 16px;
+  }
+  .jinglecrew-page .cropper-container {
+    height: 50vh;
+  }
+}
+
+@media (max-width: 380px) {
+  .jinglecrew-page.app {
+    padding: 0 10px;
+  }
+  .jinglecrew-page .app-header {
+    padding: 18px 0 10px;
+  }
+  .jinglecrew-page .btn {
+    padding: 12px 18px;
+    font-size: 13.5px;
+    min-height: 44px;
+  }
+  .jinglecrew-page .drop-zone {
+    min-height: 64px;
+    padding: 12px;
+  }
+  .jinglecrew-page .action-buttons {
+    flex-direction: column;
+  }
+}
+
+@media (min-width: 768px) {
+  .jinglecrew-page.app {
+    padding: 0 24px;
+  }
+  .jinglecrew-page .app-header {
+    padding: 34px 0 18px;
+  }
+}
+
+/* ── Animations ── */
+@keyframes vcFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

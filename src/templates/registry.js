@@ -164,6 +164,12 @@ import FROSTFEST_SAMPLE_B64 from './frostfest/assets/card-sample.webp.b64?raw';
    the artwork travels as base64 text). */
 const FROSTFEST_SAMPLE = `data:image/webp;base64,${FROSTFEST_SAMPLE_B64.trim()}`;
 
+import JingleCrewMemberCard from './jinglecrew/JingleCrewMemberCard';
+import JINGLECREW_SAMPLE_B64 from './jinglecrew/assets/card-sample.webp.b64?raw';
+/* Cover is the sample card as a data URI (see cardArt.js for why
+   the artwork travels as base64 text). */
+const JINGLECREW_SAMPLE = `data:image/webp;base64,${JINGLECREW_SAMPLE_B64.trim()}`;
+
 import ReelHouseMemberCard from './reelhouse/ReelHouseMemberCard';
 import REELHOUSE_SAMPLE_B64 from './reelhouse/assets/card-sample.webp.b64?raw';
 /* Cover is the sample card as a data URI (see cardArt.js for why
@@ -231,6 +237,18 @@ const FROSTFEST_LOGO =
     '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#0F3D2E"/><g stroke="#FFF8EC" stroke-width="5" stroke-linecap="round"><line x1="50" y1="26" x2="50" y2="74"/><line x1="29" y1="38" x2="71" y2="62"/><line x1="29" y1="62" x2="71" y2="38"/></g><circle cx="50" cy="50" r="6" fill="#E8B84B"/></svg>',
   );
 
+
+const JINGLECREW_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#7A1E22"/><circle cx="50" cy="58" r="22" fill="#E8B84B"/><circle cx="50" cy="58" r="22" fill="none" stroke="#FFF6E8" stroke-width="2" opacity="0.6"/><rect x="44" y="28" width="12" height="8" rx="2" fill="#E8B84B"/><circle cx="50" cy="24" r="4" fill="none" stroke="#E8B84B" stroke-width="3"/></svg>',
+  );
+
+const JINGLECREW_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#7A1E22"/><circle cx="50" cy="58" r="22" fill="#E8B84B"/><circle cx="50" cy="58" r="22" fill="none" stroke="#FFF6E8" stroke-width="2" opacity="0.6"/><rect x="44" y="28" width="12" height="8" rx="2" fill="#E8B84B"/><circle cx="50" cy="24" r="4" fill="none" stroke="#E8B84B" stroke-width="3"/></svg>',
+  );
 
 const REELHOUSE_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
@@ -629,6 +647,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: FrostFestMemberCard,
+  },
+  {
+    id: 'jinglecrew-membercard',
+    event: 'JingleCrew ’26',
+    eventFull: 'JingleCrew ’26 — a Christmas crew & carol community',
+    name: 'Member Card',
+    path: '/JingleCrew/member-card',
+    title: 'JingleCrew ’26 | Member Card Generator',
+    description:
+      'Create your JingleCrew ’26 Christmas crew member card. Add your photo, name and role, and download it in high quality!',
+    favicon: JINGLECREW_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#7A1E22',
+    cover: JINGLECREW_SAMPLE,
+    logo: JINGLECREW_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: JingleCrewMemberCard,
   },
   {
     id: 'reelhouse-membercard',

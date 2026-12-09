@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="650" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Circle mask: deep Christmas red over the photo window's
+         corners, with a circular hole (r 100) so the member photo
+         shows as a bauble. -->
+    <path d="M160 250 H360 V450 H160 Z M260 250 A100 100 0 1 0 260 450 A100 100 0 1 0 260 250 Z" fill="#7A1E22" fill-rule="evenodd"/>
+
+    <!-- Gold bauble ring around the photo window -->
+    <circle cx="260" cy="350" r="100" fill="none" stroke="#E8B84B" stroke-width="3"/>
+    <circle cx="260" cy="350" r="106" fill="none" stroke="#E8B84B" stroke-width="1" stroke-opacity="0.4"/>
+
+    <!-- Bauble cap + hanging loop crowning the circle -->
+    <rect x="252" y="240" width="16" height="10" rx="2" fill="#E8B84B"/>
+    <circle cx="260" cy="236" r="4" fill="none" stroke="#E8B84B" stroke-width="2"/>
+  </g>
+
+  <!-- Card border -->
+  <rect x="0.5" y="0.5" width="519" height="649" rx="10" fill="none" stroke="#E8B84B" stroke-width="1.5" stroke-opacity="0.5"/>
+</svg>
