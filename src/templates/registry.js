@@ -176,6 +176,12 @@ import REELHOUSE_SAMPLE_B64 from './reelhouse/assets/card-sample.webp.b64?raw';
    the artwork travels as base64 text). */
 const REELHOUSE_SAMPLE = `data:image/webp;base64,${REELHOUSE_SAMPLE_B64.trim()}`;
 
+import DawnDashMemberCard from './dawndash/DawnDashMemberCard';
+import DAWNDASH_SAMPLE_B64 from './dawndash/assets/card-sample.webp.b64?raw';
+/* Cover is the sample card as a data URI (see cardArt.js for why
+   the artwork travels as base64 text). */
+const DAWNDASH_SAMPLE = `data:image/webp;base64,${DAWNDASH_SAMPLE_B64.trim()}`;
+
 const STARFIELD_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
@@ -260,6 +266,18 @@ const REELHOUSE_LOGO =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
     '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#171310"/><circle cx="50" cy="50" r="28" fill="none" stroke="#F5A623" stroke-width="6"/><g fill="#F5A623"><circle cx="50" cy="32" r="5"/><circle cx="68" cy="50" r="5"/><circle cx="50" cy="68" r="5"/><circle cx="32" cy="50" r="5"/></g><circle cx="50" cy="50" r="5" fill="#FFF6E8"/></svg>',
+  );
+
+const DAWNDASH_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#1B2340"/><circle cx="50" cy="42" r="11" fill="#F6E8D8"/><path d="M18 80 A32 32 0 0 1 82 80 Z" fill="#FF6B4A"/><line x1="24" y1="66" x2="76" y2="66" stroke="#1B2340" stroke-width="3"/></svg>',
+  );
+
+const DAWNDASH_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#1B2340"/><circle cx="50" cy="42" r="11" fill="#F6E8D8"/><path d="M18 80 A32 32 0 0 1 82 80 Z" fill="#FF6B4A"/><line x1="24" y1="66" x2="76" y2="66" stroke="#1B2340" stroke-width="3"/></svg>',
   );const CHAPTERONE_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
@@ -683,6 +701,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: ReelHouseMemberCard,
+  },
+  {
+    id: 'dawndash-membercard',
+    event: 'DawnDash',
+    eventFull: 'DawnDash — a sunrise running club',
+    name: 'Member Card',
+    path: '/DawnDash/member-card',
+    title: 'DawnDash | Member Card Generator',
+    description:
+      'Create your DawnDash sunrise run club member card. Add your photo, name and distance, and download it in high quality!',
+    favicon: DAWNDASH_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#1B2340',
+    cover: DAWNDASH_SAMPLE,
+    logo: DAWNDASH_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: DawnDashMemberCard,
   },
 ];
 

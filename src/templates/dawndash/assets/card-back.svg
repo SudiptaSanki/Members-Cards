@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="650" rx="10"/>
+    </clipPath>
+    <!-- Sunrise arc shape, reused as a clip for the lane stripes. -->
+    <clipPath id="arcClip">
+      <path d="M70 650 A190 190 0 0 1 450 650 Z"/>
+    </clipPath>
+    <!-- Scrim over the whole photo band (y 0–210): 0.7 at the top,
+         0.45 at y 120, fading to 0 at the bottom of the band, so the
+         wordmark block reads over the bright sunrise. -->
+    <linearGradient id="scrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1B2340" stop-opacity="0.7"/>
+      <stop offset="0.571" stop-color="#1B2340" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#1B2340" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Sunrise gradient: coral at the horizon, warming to sand. -->
+    <linearGradient id="sunGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFB59E"/>
+      <stop offset="0.45" stop-color="#FF6B4A"/>
+      <stop offset="1" stop-color="#E8502F"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Card stock: dawn indigo covers y 210–650 only — the photo
+         band (y 0–210) stays open so the sunrise-runner photograph
+         shows through, with the wordmark over it. -->
+    <rect x="0" y="210" width="520" height="440" fill="#1B2340"/>
+
+    <!-- Scrim so the wordmark reads over the bright sunrise -->
+    <rect x="0" y="0" width="520" height="210" fill="url(#scrim)"/>
+
+    <!-- Wordmark over the sunrise band -->
+    <text x="260" y="52" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="30" font-weight="800" letter-spacing="6" fill="#FFFFFF">DAWNDASH</text>
+    <text x="260" y="76" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="10" font-weight="700" letter-spacing="4" fill="#FF8A6B">SUNRISE RUN CLUB</text>
+
+    <!-- Band rule -->
+    <rect x="0" y="210" width="520" height="2" fill="#FF6B4A" opacity="0.9"/>
+
+    <!-- Small sand dots in the indigo body, clear of the photo
+         window (x 40–230) and the text block (x 250–490) -->
+    <circle cx="482" cy="232" r="3" fill="#F6E8D8" opacity="0.7"/>
+    <circle cx="500" cy="262" r="2" fill="#FF8A6B" opacity="0.8"/>
+    <circle cx="252" cy="420" r="2.5" fill="#F6E8D8" opacity="0.5"/>
+    <circle cx="496" cy="424" r="2.5" fill="#FF8A6B" opacity="0.6"/>
+
+    <!-- Coral finish-line tick under the text block -->
+    <rect x="250" y="402" width="40" height="3" fill="#FF6B4A"/>
+
+    <!-- Sunrise arc with track-lane stripes in the lower body -->
+    <path d="M70 650 A190 190 0 0 1 450 650 Z" fill="url(#sunGrad)"/>
+    <g clip-path="url(#arcClip)" stroke="#1B2340" stroke-width="5" opacity="0.55">
+      <line x1="0" y1="500" x2="520" y2="500"/>
+      <line x1="0" y1="545" x2="520" y2="545"/>
+      <line x1="0" y1="590" x2="520" y2="590"/>
+    </g>
+    <path d="M70 650 A190 190 0 0 1 450 650" fill="none" stroke="#F6E8D8" stroke-width="2" stroke-opacity="0.7"/>
+
+    <!-- Bottom motto, in indigo on the coral arc -->
+    <text x="260" y="614" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="10" font-weight="700" letter-spacing="3" fill="#1B2340">FIRST LIGHT · FAST FEET</text>
+  </g>
+</svg>
