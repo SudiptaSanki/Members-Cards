@@ -4,6 +4,12 @@ import DANCE_SAMPLE_B64 from './dance/assets/card-sample.webp.b64?raw';
    the artwork travels as base64 text). */
 const DANCE_SAMPLE = `data:image/webp;base64,${DANCE_SAMPLE_B64.trim()}`;
 
+import SketchbookMemberCard from './sketchbook/SketchbookMemberCard';
+import SKETCHBOOK_SAMPLE_B64 from './sketchbook/assets/card-sample.webp.b64?raw';
+/* Cover is the sample card as a data URI (see cardArt.js for why
+   the artwork travels as base64 text). */
+const SKETCHBOOK_SAMPLE = `data:image/webp;base64,${SKETCHBOOK_SAMPLE_B64.trim()}`;
+
 const DANCE_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
@@ -14,6 +20,18 @@ const DANCE_LOGO =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
     '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#1C0A18"/><circle cx="50" cy="50" r="30" fill="none" stroke="#E83E6B" stroke-width="6"/><text x="50" y="66" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#FFF6EC" text-anchor="middle">D</text></svg>',
+  );
+
+const SKETCHBOOK_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#FBF6EC"/><rect x="5" y="5" width="90" height="90" rx="14" fill="none" stroke="#23201B" stroke-width="3"/><text x="50" y="68" font-family="Georgia, serif" font-size="52" fill="#23201B" text-anchor="middle">S</text><path d="M28,78 L72,78" stroke="#C8442C" stroke-width="4"/></svg>',
+  );
+
+const SKETCHBOOK_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#FBF6EC"/><rect x="5" y="5" width="90" height="90" rx="14" fill="none" stroke="#23201B" stroke-width="3"/><text x="50" y="68" font-family="Georgia, serif" font-size="52" fill="#23201B" text-anchor="middle">S</text><path d="M28,78 L72,78" stroke="#C8442C" stroke-width="4"/></svg>',
   );
 
 import GdgTmslMemberCard from './gdg-tmsl/GdgTmslMemberCard';
@@ -395,6 +413,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: DanceMemberCard,
+  },
+  {
+    id: 'sketchbook-membercard',
+    event: 'Sketchbook',
+    eventFull: 'Sketchbook — an art & sketching society',
+    name: 'Member Card',
+    path: '/Sketchbook/member-card',
+    title: 'Sketchbook | Member Card Generator',
+    description:
+      'Create your Sketchbook art & sketching society member card. Add your photo, name and medium, and download it in high quality!',
+    favicon: SKETCHBOOK_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#23201B',
+    cover: SKETCHBOOK_SAMPLE,
+    logo: SKETCHBOOK_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: SketchbookMemberCard,
   },
   {
     id: 'gdg-tmsl-membercard',

@@ -37,6 +37,7 @@ Every template has its own page, its own design and its own link, so a host can 
 | `/CheckMate/member-card` | CheckMate chess club member card |
 | `/GearWorks/member-card` | GearWorks robotics club member card |
 | `/Dance/member-card` | Dance society member card |
+| `/Sketchbook/member-card` | Sketchbook art & sketching society member card |
 | `/EmberTable/member-card` | EmberTable cooking & supper club member card |
 | `/StarField/member-card` | StarField astronomy club member card |
 | `/LaunchPad/member-card` | LaunchPad startup founders community member card |
@@ -63,6 +64,7 @@ Template routes follow one pattern: `/<event>/<template>`.
 | Member Card | CheckMate — a chess club | `/CheckMate/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | GearWorks — a robotics club | `/GearWorks/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | Dance — a dance society | `/Dance/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | Sketchbook — an art & sketching society | `/Sketchbook/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | EmberTable — a cooking & supper club | `/EmberTable/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | StarField — an astronomy club | `/StarField/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | LaunchPad — a startup founders community | `/LaunchPad/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |

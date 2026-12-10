@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="650" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Card stock: paper covers y 0–566 only — the photo strip
+         (y 566–650) stays open so the sketching photograph shows
+         through. -->
+    <rect x="0" y="0" width="520" height="566" fill="#FBF6EC"/>
+
+    <!-- Band rule -->
+    <rect x="0" y="566" width="520" height="2" fill="#23201B" opacity="0.9"/>
+
+    <!-- Wordmark -->
+    <text x="260" y="54" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="700" letter-spacing="4" fill="#23201B">SKETCHBOOK</text>
+    <!-- Hand-drawn underline squiggle -->
+    <path d="M150,66 C170,72 190,60 210,66 C230,72 250,60 270,66 C290,72 310,60 330,66 C350,72 360,64 370,66" fill="none" stroke="#C8442C" stroke-width="2" stroke-linecap="round"/>
+    <text x="260" y="82" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="9.5" font-weight="700" letter-spacing="3" fill="#2B4C9B">ART &amp; SKETCHING SOCIETY</text>
+
+    <!-- Polaroid: soft shadow, then the white card. The member
+         photo (130, 116, 260×260) sits on top of it in the preview
+         and the download, leaving a 20px white border and a caption
+         strip below. -->
+    <rect x="114" y="100" width="300" height="340" fill="#23201B" fill-opacity="0.10"/>
+    <rect x="110" y="96" width="300" height="340" fill="#FFFFFF"/>
+    <text x="260" y="420" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="10" font-weight="700" letter-spacing="2" fill="#23201B">DRAW WHAT YOU SEE</text>
+
+    <!-- Margin doodles flanking the name block -->
+    <g stroke="#23201B" stroke-width="2" stroke-linecap="round">
+      <line x1="44" y1="470" x2="60" y2="486"/>
+      <line x1="60" y1="470" x2="44" y2="486"/>
+      <line x1="52" y1="466" x2="52" y2="490"/>
+      <line x1="40" y1="478" x2="64" y2="478"/>
+    </g>
+    <path d="M448,470 C456,464 464,464 468,470 C472,476 466,484 458,482 C450,480 448,472 454,470" fill="none" stroke="#C8442C" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Card border -->
+  <rect x="0.5" y="0.5" width="519" height="649" rx="10" fill="none" stroke="#23201B" stroke-width="1.5" stroke-opacity="0.4"/>
+</svg>
