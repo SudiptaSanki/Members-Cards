@@ -176,6 +176,12 @@ import ESPORTS_SAMPLE_B64 from './esports/assets/card-sample.webp.b64?raw';
    the artwork travels as base64 text). */
 const ESPORTS_SAMPLE = `data:image/webp;base64,${ESPORTS_SAMPLE_B64.trim()}`;
 
+import CountdownMemberCard from './countdown/CountdownMemberCard';
+import COUNTDOWN_SAMPLE_B64 from './countdown/assets/card-sample.webp.b64?raw';
+/* Cover is the sample card as a data URI (see cardArt.js for why
+   the artwork travels as base64 text). */
+const COUNTDOWN_SAMPLE = `data:image/webp;base64,${COUNTDOWN_SAMPLE_B64.trim()}`;
+
 import FrostFestMemberCard from './frostfest/FrostFestMemberCard';
 import FROSTFEST_SAMPLE_B64 from './frostfest/assets/card-sample.webp.b64?raw';
 /* Cover is the sample card as a data URI (see cardArt.js for why
@@ -252,6 +258,18 @@ const ESPORTS_LOGO =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
     '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#0A0E1A"/><circle cx="50" cy="50" r="30" fill="none" stroke="#00FF88" stroke-width="6"/><text x="50" y="66" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#F2F7FF" text-anchor="middle">E</text></svg>',
+  );
+
+const COUNTDOWN_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#0E1030"/><path d="M50 12 L53.5 22.5 L64 26 L53.5 29.5 L50 40 L46.5 29.5 L36 26 L46.5 22.5 Z" fill="#E8B84B"/><text x="50" y="72" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#E8B84B" text-anchor="middle">27</text></svg>',
+  );
+
+const COUNTDOWN_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#0E1030"/><path d="M50 12 L53.5 22.5 L64 26 L53.5 29.5 L50 40 L46.5 29.5 L36 26 L46.5 22.5 Z" fill="#E8B84B"/><text x="50" y="72" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#E8B84B" text-anchor="middle">27</text></svg>',
   );
 
 
@@ -701,6 +719,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: EsportsMemberCard,
+  },
+  {
+    id: 'countdown-membercard',
+    event: 'Countdown ’27',
+    eventFull: 'Countdown ’27 — a New Year celebration',
+    name: 'Member Card',
+    path: '/Countdown/member-card',
+    title: 'Countdown ’27 | Member Card Generator',
+    description:
+      'Create your Countdown ’27 New Year celebration member card. Add your photo, name and resolution, and download it in high quality!',
+    favicon: COUNTDOWN_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#0E1030',
+    cover: COUNTDOWN_SAMPLE,
+    logo: COUNTDOWN_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: CountdownMemberCard,
   },
   {
     id: 'frostfest-membercard',
