@@ -44,6 +44,7 @@ Every template has its own page, its own design and its own link, so a host can 
 | `/Esports/member-card` | Esports gaming community member card |
 | `/FrostFest/member-card` | FrostFest ’26 winter fest & celebration member card |
 | `/ReelHouse/member-card` | ReelHouse film & cinema society member card |
+| `/StillSpace/member-card` | StillSpace yoga & mindfulness circle member card |
 | `/Sketchbook/member-card` | Sketchbook art & sketching society member card |
 
 Template routes follow one pattern: `/<event>/<template>`.
@@ -70,6 +71,7 @@ Template routes follow one pattern: `/<event>/<template>`.
 | Member Card | Esports — a gaming community | `/Esports/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | FrostFest ’26 — a winter fest & celebration | `/FrostFest/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | ReelHouse — a film & cinema society | `/ReelHouse/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | StillSpace — a yoga & mindfulness circle | `/StillSpace/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | Sketchbook — an art & sketching society | `/Sketchbook/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 
 More templates are added over time. Each one is independent: its own route, favicon, title and design.
