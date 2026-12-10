@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="650" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Arch mask: paint sand over the two top corners of the photo
+         window (170, 268, 180×240) so the square photo reads as an
+         arch; the arch itself stays open. -->
+    <path d="M170,268 H350 V508 H170 Z M170,508 L170,358 A90,90 0 0 1 350,358 L350,508 Z" fill="#F2EBDD" fill-rule="evenodd"/>
+
+    <!-- Arch outline -->
+    <path d="M170,508 L170,358 A90,90 0 0 1 350,358 L350,508" fill="none" stroke="#6B7F5E" stroke-width="2.5"/>
+  </g>
+
+  <!-- Card border -->
+  <rect x="0.5" y="0.5" width="519" height="649" rx="10" fill="none" stroke="#6B7F5E" stroke-width="1.5" stroke-opacity="0.5"/>
+</svg>
