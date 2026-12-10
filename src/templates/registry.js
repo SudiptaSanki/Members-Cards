@@ -182,6 +182,12 @@ import DAWNDASH_SAMPLE_B64 from './dawndash/assets/card-sample.webp.b64?raw';
    the artwork travels as base64 text). */
 const DAWNDASH_SAMPLE = `data:image/webp;base64,${DAWNDASH_SAMPLE_B64.trim()}`;
 
+import SketchbookMemberCard from './sketchbook/SketchbookMemberCard';
+import SKETCHBOOK_SAMPLE_B64 from './sketchbook/assets/card-sample.webp.b64?raw';
+/* Cover is the sample card as a data URI (see cardArt.js for why
+   the artwork travels as base64 text). */
+const SKETCHBOOK_SAMPLE = `data:image/webp;base64,${SKETCHBOOK_SAMPLE_B64.trim()}`;
+
 const STARFIELD_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
@@ -278,6 +284,18 @@ const DAWNDASH_LOGO =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
     '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#1B2340"/><circle cx="50" cy="42" r="11" fill="#F6E8D8"/><path d="M18 80 A32 32 0 0 1 82 80 Z" fill="#FF6B4A"/><line x1="24" y1="66" x2="76" y2="66" stroke="#1B2340" stroke-width="3"/></svg>',
+  );
+
+const SKETCHBOOK_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#FBF6EC"/><rect x="5" y="5" width="90" height="90" rx="14" fill="none" stroke="#23201B" stroke-width="3"/><text x="50" y="68" font-family="Georgia, serif" font-size="52" fill="#23201B" text-anchor="middle">S</text><path d="M28,78 L72,78" stroke="#C8442C" stroke-width="4"/></svg>',
+  );
+
+const SKETCHBOOK_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#FBF6EC"/><rect x="5" y="5" width="90" height="90" rx="14" fill="none" stroke="#23201B" stroke-width="3"/><text x="50" y="68" font-family="Georgia, serif" font-size="52" fill="#23201B" text-anchor="middle">S</text><path d="M28,78 L72,78" stroke="#C8442C" stroke-width="4"/></svg>',
   );const CHAPTERONE_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
@@ -719,6 +737,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: DawnDashMemberCard,
+  },
+  {
+    id: 'sketchbook-membercard',
+    event: 'Sketchbook',
+    eventFull: 'Sketchbook — an art & sketching society',
+    name: 'Member Card',
+    path: '/Sketchbook/member-card',
+    title: 'Sketchbook | Member Card Generator',
+    description:
+      'Create your Sketchbook art & sketching society member card. Add your photo, name and medium, and download it in high quality!',
+    favicon: SKETCHBOOK_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#23201B',
+    cover: SKETCHBOOK_SAMPLE,
+    logo: SKETCHBOOK_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: SketchbookMemberCard,
   },
 ];
 
