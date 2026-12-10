@@ -182,6 +182,12 @@ import DAWNDASH_SAMPLE_B64 from './dawndash/assets/card-sample.webp.b64?raw';
    the artwork travels as base64 text). */
 const DAWNDASH_SAMPLE = `data:image/webp;base64,${DAWNDASH_SAMPLE_B64.trim()}`;
 
+import StillSpaceMemberCard from './stillspace/StillSpaceMemberCard';
+import STILLSPACE_SAMPLE_B64 from './stillspace/assets/card-sample.webp.b64?raw';
+/* Cover is the sample card as a data URI (see cardArt.js for why
+   the artwork travels as base64 text). */
+const STILLSPACE_SAMPLE = `data:image/webp;base64,${STILLSPACE_SAMPLE_B64.trim()}`;
+
 const STARFIELD_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
@@ -278,6 +284,18 @@ const DAWNDASH_LOGO =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
     '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#1B2340"/><circle cx="50" cy="42" r="11" fill="#F6E8D8"/><path d="M18 80 A32 32 0 0 1 82 80 Z" fill="#FF6B4A"/><line x1="24" y1="66" x2="76" y2="66" stroke="#1B2340" stroke-width="3"/></svg>',
+  );
+
+const STILLSPACE_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#33402F"/><path d="M50 62 C45 52 45 42 50 36 C55 42 55 52 50 62 Z" fill="#F2EBDD"/><path d="M50 62 Q38 54 36 44 Q46 48 50 62 Z" fill="#F2EBDD"/><path d="M50 62 Q62 54 64 44 Q54 48 50 62 Z" fill="#F2EBDD"/><circle cx="50" cy="72" r="3" fill="#C97B4A"/></svg>',
+  );
+
+const STILLSPACE_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#33402F"/><path d="M50 62 C45 52 45 42 50 36 C55 42 55 52 50 62 Z" fill="#F2EBDD"/><path d="M50 62 Q38 54 36 44 Q46 48 50 62 Z" fill="#F2EBDD"/><path d="M50 62 Q62 54 64 44 Q54 48 50 62 Z" fill="#F2EBDD"/><circle cx="50" cy="72" r="3" fill="#C97B4A"/></svg>',
   );const CHAPTERONE_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
@@ -719,6 +737,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: DawnDashMemberCard,
+  },
+  {
+    id: 'stillspace-membercard',
+    event: 'StillSpace',
+    eventFull: 'StillSpace — a yoga & mindfulness circle',
+    name: 'Member Card',
+    path: '/StillSpace/member-card',
+    title: 'StillSpace | Member Card Generator',
+    description:
+      'Create your StillSpace yoga & mindfulness circle member card. Add your photo, name and practice, and download it in high quality!',
+    favicon: STILLSPACE_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#33402F',
+    cover: STILLSPACE_SAMPLE,
+    logo: STILLSPACE_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: StillSpaceMemberCard,
   },
 ];
 

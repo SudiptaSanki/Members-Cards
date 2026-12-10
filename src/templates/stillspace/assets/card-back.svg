@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="650" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Card stock: warm sand covers y 180–650 only — the photo
+         band (y 0–180) stays open so the yoga photograph shows
+         through. -->
+    <rect x="0" y="180" width="520" height="470" fill="#F2EBDD"/>
+
+    <!-- Band rule -->
+    <rect x="0" y="180" width="520" height="2" fill="#C97B4A" opacity="0.9"/>
+
+    <!-- Lotus mark above the wordmark -->
+    <g fill="#6B7F5E">
+      <path d="M260,202 C254,192 254,182 260,176 C266,182 266,192 260,202 Z"/>
+      <path d="M260,202 Q240,192 238,180 Q252,184 260,202 Z"/>
+      <path d="M260,202 Q280,192 282,180 Q268,184 260,202 Z"/>
+    </g>
+    <path d="M244,205 Q260,211 276,205" fill="none" stroke="#6B7F5E" stroke-width="1.5"/>
+
+    <!-- Wordmark -->
+    <text x="260" y="236" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="700" letter-spacing="5" fill="#33402F">STILLSPACE</text>
+    <text x="260" y="256" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="9.5" font-weight="700" letter-spacing="3" fill="#C97B4A">YOGA &amp; MINDFULNESS CIRCLE</text>
+
+    <!-- Bottom motto -->
+    <circle cx="148" cy="625" r="2" fill="#C97B4A"/>
+    <circle cx="372" cy="625" r="2" fill="#C97B4A"/>
+    <text x="260" y="628" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="9" font-weight="700" letter-spacing="3" fill="#6B7F5E">BREATHE · MOVE · BE STILL</text>
+  </g>
+
+  <!-- Card border -->
+  <rect x="0.5" y="0.5" width="519" height="649" rx="10" fill="none" stroke="#6B7F5E" stroke-width="1.5" stroke-opacity="0.5"/>
+</svg>

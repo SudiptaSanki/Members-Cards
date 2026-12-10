@@ -124,7 +124,36 @@ export async function renderCardToBlob(spec) {
   if (spec.photoSrc) {
     const photo = await createImage(spec.photoSrc);
     const r = spec.photoRect;
-    ctx.drawImage(photo, r.x * scale, r.y * scale, r.w * scale, r.h * scale);
+    /* Cover-fit, like the preview's object-fit: cover — crop the
+       source to the window's aspect (centred) instead of squashing
+       it. For the square windows every existing template uses, the
+       aspects already match, so this draws exactly what the old
+       stretch drew; for a non-square window (e.g. Countdown's wide
+       landscape window) it is what keeps preview ≡ download. */
+    const srcAspect = photo.naturalWidth / photo.naturalHeight;
+    const dstAspect = r.w / r.h;
+    let sw = photo.naturalWidth;
+    let sh = photo.naturalHeight;
+    let sx = 0;
+    let sy = 0;
+    if (srcAspect > dstAspect) {
+      sw = photo.naturalHeight * dstAspect;
+      sx = (photo.naturalWidth - sw) / 2;
+    } else if (srcAspect < dstAspect) {
+      sh = photo.naturalWidth / dstAspect;
+      sy = (photo.naturalHeight - sh) / 2;
+    }
+    ctx.drawImage(
+      photo,
+      sx,
+      sy,
+      sw,
+      sh,
+      r.x * scale,
+      r.y * scale,
+      r.w * scale,
+      r.h * scale,
+    );
   }
 
   for (const text of spec.texts) {
