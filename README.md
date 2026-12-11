@@ -38,6 +38,7 @@ Every template has its own page, its own design and its own link, so a host can 
 | `/GearWorks/member-card` | GearWorks robotics club member card |
 | `/Dance/member-card` | Dance society member card |
 | `/Sketchbook/member-card` | Sketchbook art & sketching society member card |
+| `/TrailHead/member-card` | TrailHead hiking & trekking club member card |
 | `/EmberTable/member-card` | EmberTable cooking & supper club member card |
 | `/StarField/member-card` | StarField astronomy club member card |
 | `/LaunchPad/member-card` | LaunchPad startup founders community member card |
@@ -46,7 +47,6 @@ Every template has its own page, its own design and its own link, so a host can 
 | `/FrostFest/member-card` | FrostFest ’26 winter fest & celebration member card |
 | `/ReelHouse/member-card` | ReelHouse film & cinema society member card |
 | `/StillSpace/member-card` | StillSpace yoga & mindfulness circle member card |
-| `/TrailHead/member-card` | TrailHead hiking & trekking club member card |
 
 Template routes follow one pattern: `/<event>/<template>`.
 
@@ -66,6 +66,7 @@ Template routes follow one pattern: `/<event>/<template>`.
 | Member Card | GearWorks — a robotics club | `/GearWorks/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | Dance — a dance society | `/Dance/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | Sketchbook — an art & sketching society | `/Sketchbook/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | TrailHead — a hiking & trekking club | `/TrailHead/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | EmberTable — a cooking & supper club | `/EmberTable/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | StarField — an astronomy club | `/StarField/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | LaunchPad — a startup founders community | `/LaunchPad/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
@@ -74,7 +75,6 @@ Template routes follow one pattern: `/<event>/<template>`.
 | Member Card | FrostFest ’26 — a winter fest & celebration | `/FrostFest/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | ReelHouse — a film & cinema society | `/ReelHouse/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | StillSpace — a yoga & mindfulness circle | `/StillSpace/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
-| Member Card | TrailHead — a hiking & trekking club | `/TrailHead/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 
 More templates are added over time. Each one is independent: its own route, favicon, title and design.
 
