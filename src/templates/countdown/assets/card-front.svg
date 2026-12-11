@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="650" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Gold frame around the landscape photo window (40, 250, 440×200) -->
+    <rect x="40" y="250" width="440" height="200" fill="none" stroke="#E8B84B" stroke-width="3"/>
+    <rect x="45" y="255" width="430" height="190" fill="none" stroke="#E8B84B" stroke-width="1" stroke-opacity="0.4"/>
+
+    <!-- Small gold sparkler star overlapping the window's top-right corner -->
+    <path d="M480 236 L483.5 246.5 L494 250 L483.5 253.5 L480 264 L476.5 253.5 L466 250 L476.5 246.5 Z" fill="#E8B84B"/>
+  </g>
+
+  <!-- Card border -->
+  <rect x="0.5" y="0.5" width="519" height="649" rx="10" fill="none" stroke="#E8B84B" stroke-width="1.5" stroke-opacity="0.5"/>
+</svg>
