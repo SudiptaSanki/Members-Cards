@@ -50,6 +50,7 @@ Every template has its own page, its own design and its own link, so a host can 
 | `/Sketchbook/member-card` | Sketchbook art & sketching society member card |
 | `/Countdown/member-card` | Countdown ’27 New Year celebration member card |
 | `/TrailHead/member-card` | TrailHead hiking & trekking club member card |
+| `/SproutSociety/member-card` | Sprout Society plant & garden society member card |
 
 Template routes follow one pattern: `/<event>/<template>`.
 
@@ -81,6 +82,7 @@ Template routes follow one pattern: `/<event>/<template>`.
 | Member Card | Sketchbook — an art & sketching society | `/Sketchbook/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | Countdown ’27 — a New Year celebration | `/Countdown/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | TrailHead — a hiking & trekking club | `/TrailHead/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | Sprout Society — a plant & garden society | `/SproutSociety/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 
 More templates are added over time. Each one is independent: its own route, favicon, title and design.
 
