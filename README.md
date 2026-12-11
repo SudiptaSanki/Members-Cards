@@ -48,6 +48,8 @@ Every template has its own page, its own design and its own link, so a host can 
 | `/ReelHouse/member-card` | ReelHouse film & cinema society member card |
 | `/StillSpace/member-card` | StillSpace yoga & mindfulness circle member card |
 | `/Countdown/member-card` | Countdown ’27 New Year celebration member card |
+| `/JingleCrew/member-card` | JingleCrew ’26 Christmas crew & carol community member card |
+| `/DawnDash/member-card` | DawnDash sunrise running club member card |
 
 Template routes follow one pattern: `/<event>/<template>`.
 
@@ -77,6 +79,8 @@ Template routes follow one pattern: `/<event>/<template>`.
 | Member Card | ReelHouse — a film & cinema society | `/ReelHouse/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | StillSpace — a yoga & mindfulness circle | `/StillSpace/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | Countdown ’27 — a New Year celebration | `/Countdown/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | JingleCrew ’26 — a Christmas crew & carol community | `/JingleCrew/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | DawnDash — a sunrise running club | `/DawnDash/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 
 More templates are added over time. Each one is independent: its own route, favicon, title and design.
 
