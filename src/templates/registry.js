@@ -122,6 +122,12 @@ import VELOCLUB_SAMPLE_B64 from './veloclub/assets/card-sample.webp.b64?raw';
    the artwork travels as base64 text). */
 const VELOCLUB_SAMPLE = `data:image/webp;base64,${VELOCLUB_SAMPLE_B64.trim()}`;
 
+import TrailHeadMemberCard from './trailhead/TrailHeadMemberCard';
+import TRAILHEAD_SAMPLE_B64 from './trailhead/assets/card-sample.webp.b64?raw';
+/* Cover is the sample card as a data URI (see cardArt.js for why
+   the artwork travels as base64 text). */
+const TRAILHEAD_SAMPLE = `data:image/webp;base64,${TRAILHEAD_SAMPLE_B64.trim()}`;
+
 const VELOCLUB_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
@@ -132,6 +138,18 @@ const VELOCLUB_LOGO =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
     '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#F7F3EA"/><circle cx="50" cy="50" r="30" fill="#F45D01"/><text x="50" y="66" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#F7F3EA" text-anchor="middle">V</text></svg>',
+  );
+
+const TRAILHEAD_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#22392E"/><circle cx="70" cy="28" r="7" fill="#F2EAD8"/><path d="M14 80 L50 26 L86 80 Z" fill="#E8873A"/><path d="M38 44 L50 26 L62 44 L54 44 L50 38 L46 44 Z" fill="#F2EAD8"/></svg>',
+  );
+
+const TRAILHEAD_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#22392E"/><circle cx="70" cy="28" r="7" fill="#F2EAD8"/><path d="M14 80 L50 26 L86 80 Z" fill="#E8873A"/><path d="M38 44 L50 26 L62 44 L54 44 L50 38 L46 44 Z" fill="#F2EAD8"/></svg>',
   );
 
 import EmberTableMemberCard from './embertable/EmberTableMemberCard';
@@ -575,6 +593,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: VeloClubMemberCard,
+  },
+  {
+    id: 'trailhead-membercard',
+    event: 'TrailHead',
+    eventFull: 'TrailHead — a hiking & trekking club',
+    name: 'Member Card',
+    path: '/TrailHead/member-card',
+    title: 'TrailHead | Member Card Generator',
+    description:
+      'Create your TrailHead hiking & trekking club member card. Add your photo, name and trail, and download it in high quality!',
+    favicon: TRAILHEAD_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#22392E',
+    cover: TRAILHEAD_SAMPLE,
+    logo: TRAILHEAD_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: TrailHeadMemberCard,
   },
   {
     id: 'checkmate-membercard',

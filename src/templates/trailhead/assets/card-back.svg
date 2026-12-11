@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="650" rx="10"/>
+    </clipPath>
+    <!-- Top scrim over the mountain photograph (y 0–130): 0.65 at
+         the top, fading to 0, so the wordmark reads over the bright
+         sunrise sky. -->
+    <linearGradient id="topScrim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22392E" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#22392E" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Full-bleed mountain photograph shows through everywhere the
+         SVG leaves transparent: the whole card above the panel. -->
+    <rect x="0" y="0" width="520" height="130" fill="url(#topScrim)"/>
+
+    <!-- Wordmark over the sunrise sky -->
+    <text x="260" y="52" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="30" font-weight="800" letter-spacing="6" fill="#FFFFFF">TRAILHEAD</text>
+    <text x="260" y="76" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="10" font-weight="700" letter-spacing="4" fill="#E8873A">HIKING &amp; TREKKING CLUB</text>
+
+    <!-- Bottom panel: deep pine covers y 380–650; the member photo
+         badge and the name / trail / member Nº live on it. -->
+    <rect x="0" y="380" width="520" height="270" fill="#22392E"/>
+    <rect x="0" y="380" width="520" height="2" fill="#E8873A" opacity="0.5"/>
+
+    <!-- Trail route: a dashed path down the panel's left edge with
+         waypoint dots and a summit flag at the top. -->
+    <line x1="28" y1="405" x2="28" y2="625" stroke="#E8873A" stroke-width="3" stroke-dasharray="1 9" stroke-linecap="round"/>
+    <circle cx="28" cy="405" r="4.5" fill="#E8873A" stroke="#22392E" stroke-width="2"/>
+    <circle cx="28" cy="515" r="4.5" fill="#E8873A" stroke="#22392E" stroke-width="2"/>
+    <circle cx="28" cy="625" r="4.5" fill="#E8873A" stroke="#22392E" stroke-width="2"/>
+    <path d="M28 388 L28 405 L44 399 L28 394 Z" fill="#E8873A"/>
+  </g>
+</svg>

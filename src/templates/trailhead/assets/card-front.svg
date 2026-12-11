@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="520" height="650" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Circle mask: deep pine over the photo badge's corners, with
+         a circular hole (r 70) so the member photo shows as a
+         summit marker. The mask colour matches the panel, so the
+         seam is invisible. -->
+    <path d="M190 400 H330 V540 H190 Z M260 400 A70 70 0 1 0 260 540 A70 70 0 1 0 260 400 Z" fill="#22392E" fill-rule="evenodd"/>
+
+    <!-- Amber ring around the photo badge -->
+    <circle cx="260" cy="470" r="70" fill="none" stroke="#E8873A" stroke-width="3"/>
+    <circle cx="260" cy="470" r="76" fill="none" stroke="#E8873A" stroke-width="1" stroke-opacity="0.4"/>
+  </g>
+
+  <!-- Card border -->
+  <rect x="0.5" y="0.5" width="519" height="649" rx="10" fill="none" stroke="#E8873A" stroke-width="1.5" stroke-opacity="0.5"/>
+</svg>
