@@ -230,6 +230,22 @@ import STILLSPACE_SAMPLE_B64 from './stillspace/assets/card-sample.webp.b64?raw'
    the artwork travels as base64 text). */
 const STILLSPACE_SAMPLE = `data:image/webp;base64,${STILLSPACE_SAMPLE_B64.trim()}`;
 
+import SproutSocietyMemberCard from './sproutsociety/SproutSocietyMemberCard';
+import SPROUTSOCIETY_SAMPLE_B64 from './sproutsociety/assets/card-sample.webp.b64?raw';
+const SPROUTSOCIETY_SAMPLE = `data:image/webp;base64,${SPROUTSOCIETY_SAMPLE_B64.trim()}`;
+
+const SPROUTSOCIETY_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#F7F3E6"/><path d="M50,84 V50" stroke="#1E4634" stroke-width="6" stroke-linecap="round"/><path d="M50,50 C34,48 24,36 24,20 C40,22 50,34 50,50 Z" fill="#7A9B6D"/><path d="M50,42 C62,32 72,30 82,34 C78,48 64,54 50,42 Z" fill="#1E4634"/></svg>',
+  );
+
+const SPROUTSOCIETY_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#F7F3E6"/><path d="M50,84 V50" stroke="#1E4634" stroke-width="6" stroke-linecap="round"/><path d="M50,50 C34,48 24,36 24,20 C40,22 50,34 50,50 Z" fill="#7A9B6D"/><path d="M50,42 C62,32 72,30 82,34 C78,48 64,54 50,42 Z" fill="#1E4634"/></svg>',
+  );
+
 const STARFIELD_FAVICON =
   'data:image/svg+xml;charset=utf-8,' +
   encodeURIComponent(
@@ -863,6 +879,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: StillSpaceMemberCard,
+  },
+  {
+    id: 'sproutsociety-membercard',
+    event: 'Sprout Society',
+    eventFull: 'Sprout Society — a plant & garden society',
+    name: 'Member Card',
+    path: '/SproutSociety/member-card',
+    title: 'Sprout Society | Member Card Generator',
+    description:
+      'Create your Sprout Society plant & garden society member card. Add your photo, name and plant corner, and download it in high quality!',
+    favicon: SPROUTSOCIETY_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#1E4634',
+    cover: SPROUTSOCIETY_SAMPLE,
+    logo: SPROUTSOCIETY_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: SproutSocietyMemberCard,
   },
 ];
 
