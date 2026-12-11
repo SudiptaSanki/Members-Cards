@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip"><rect x="0" y="0" width="520" height="650" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <!-- Sand body below the sailboat photo band (y 0-196 stays open
+         so the photograph shows through). -->
+    <rect x="0" y="196" width="520" height="454" fill="#F4EAD8"/>
+    <rect x="0" y="196" width="520" height="4" fill="#FF6B4A"/>
+    <!-- Wordmark over the sea band -->
+    <text x="262" y="72" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" letter-spacing="8" fill="#0B2A3C" fill-opacity="0.35">SALTLINE</text>
+    <text x="260" y="70" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" letter-spacing="8" fill="#FFFFFF">SALTLINE</text>
+    <rect x="210" y="84" width="100" height="3" fill="#FF6B4A"/>
+    <text x="260" y="108" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="10" font-weight="700" letter-spacing="4" fill="#FFFFFF">SAILING &amp; SURF CLUB</text>
+    <!-- Compass ticks flanking the porthole -->
+    <g stroke="#14919B" stroke-width="2.5" stroke-linecap="round">
+      <line x1="52" y1="336" x2="92" y2="336"/><line x1="72" y1="316" x2="72" y2="356"/>
+      <line x1="428" y1="336" x2="468" y2="336"/><line x1="448" y1="316" x2="448" y2="356"/>
+    </g>
+    <circle cx="72" cy="336" r="5" fill="#FF6B4A"/>
+    <circle cx="448" cy="336" r="5" fill="#FF6B4A"/>
+    <!-- Wave rules at the foot -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M40,596 q30,-16 60,0 t60,0 t60,0 t60,0 t60,0 t60,0 t60,0" stroke="#14919B" stroke-width="3"/>
+      <path d="M40,616 q30,-16 60,0 t60,0 t60,0 t60,0 t60,0 t60,0 t60,0" stroke="#0B2A3C" stroke-width="3" stroke-opacity="0.55"/>
+      <path d="M40,636 q30,-16 60,0 t60,0 t60,0 t60,0 t60,0 t60,0 t60,0" stroke="#FF6B4A" stroke-width="3"/>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="519" height="649" rx="10" fill="none" stroke="#0B2A3C" stroke-width="1.5" stroke-opacity="0.4"/>
+</svg>
