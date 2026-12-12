@@ -48,6 +48,7 @@ Every template has its own page, its own design and its own link, so a host can 
 | `/DawnDash/member-card` | DawnDash sunrise running club member card |
 | `/StillSpace/member-card` | StillSpace yoga & mindfulness circle member card |
 | `/Sketchbook/member-card` | Sketchbook art & sketching society member card |
+| `/SproutSociety/member-card` | Sprout Society plant & garden society member card |
 | `/Countdown/member-card` | Countdown ’27 New Year celebration member card |
 | `/TrailHead/member-card` | TrailHead hiking & trekking club member card |
 | `/Saltline/member-card` | Saltline sailing & surf club member card |
@@ -80,6 +81,7 @@ Template routes follow one pattern: `/<event>/<template>`.
 | Member Card | DawnDash — a sunrise running club | `/DawnDash/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | StillSpace — a yoga & mindfulness circle | `/StillSpace/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | Sketchbook — an art & sketching society | `/Sketchbook/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | Sprout Society — a plant & garden society | `/SproutSociety/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | Countdown ’27 — a New Year celebration | `/Countdown/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | TrailHead — a hiking & trekking club | `/TrailHead/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | Saltline — a sailing & surf club | `/Saltline/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
