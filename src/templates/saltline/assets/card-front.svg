@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip"><rect x="0" y="0" width="520" height="650" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <!-- Porthole mask: sand over the square photo's corners -->
+    <path fill="#F4EAD8" fill-rule="evenodd" d="M146,222 h228 v228 h-228 Z M260,226 a110,110 0 1,0 0.001,0 Z"/>
+    <!-- Rope ring + coral rim -->
+    <circle cx="260" cy="336" r="119" fill="none" stroke="#0B2A3C" stroke-width="3" stroke-dasharray="7 6" stroke-opacity="0.7"/>
+    <circle cx="260" cy="336" r="110" fill="none" stroke="#FF6B4A" stroke-width="6"/>
+    <circle cx="260" cy="336" r="103" fill="none" stroke="#0B2A3C" stroke-width="1.5" stroke-opacity="0.5"/>
+    <!-- Pennant flag at the top of the ring -->
+    <line x1="260" y1="226" x2="260" y2="200" stroke="#0B2A3C" stroke-width="3"/>
+    <path d="M260,200 L292,208 L260,217 Z" fill="#FF6B4A"/>
+  </g>
+  <rect x="0.5" y="0.5" width="519" height="649" rx="10" fill="none" stroke="#0B2A3C" stroke-width="1.5" stroke-opacity="0.4"/>
+</svg>
