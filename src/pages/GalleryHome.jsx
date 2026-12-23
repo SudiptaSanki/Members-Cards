@@ -11,9 +11,16 @@ import './GalleryHome.css';
  */
 export default function GalleryHome({ onNavigate }) {
   const [query, setQuery] = useState('');
+  const [copiedId, setCopiedId] = useState(null);
   const open = (e, path) => {
     e.preventDefault();
     onNavigate(path);
+  };
+  const copyLink = async (t) => {
+    const url = `${window.location.origin}${t.path}`;
+    await navigator.clipboard.writeText(url);
+    setCopiedId(t.id);
+    window.setTimeout(() => setCopiedId((id) => (id === t.id ? null : id)), 2000);
   };
 
   const visible = useMemo(() => {
@@ -100,14 +107,27 @@ export default function GalleryHome({ onNavigate }) {
               </h2>
               <p className="gallery-card-event">{t.eventFull}</p>
               <p className="gallery-card-ratio">{t.ratio}</p>
-              <a
-                className="gallery-card-btn"
-                href={t.path}
-                onClick={(e) => open(e, t.path)}
-              >
-                Create your card →
-              </a>
+              <div className="gallery-card-actions">
+                <a
+                  className="gallery-card-btn"
+                  href={t.path}
+                  onClick={(e) => open(e, t.path)}
+                >
+                  Create your card →
+                </a>
+                <button
+                  type="button"
+                  className="gallery-card-copy"
+                  onClick={() => copyLink(t)}
+                  aria-label={`Copy the link to the ${t.event} ${t.name} template`}
+                >
+                  {copiedId === t.id ? 'Copied ✓' : 'Copy link'}
+                </button>
+              </div>
               <p className="gallery-card-link">{t.path}</p>
+              <span className="gallery-copy-status" role="status" aria-live="polite">
+                {copiedId === t.id ? `${t.event} ${t.name} link copied` : ''}
+              </span>
             </div>
           </article>
         ))}
