@@ -223,9 +223,16 @@
   color: #8A93A6;
 }
 
-.gallery-card-btn {
+.gallery-card-actions {
   margin-top: auto;
   padding-top: 6px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.gallery-card-btn {
   display: inline-block;
   color: #2F6BFF;
   font-weight: 700;
@@ -269,4 +276,30 @@
   .gallery-hero {
     padding-top: 32px;
   }
+}
+
+.gallery-card-copy {
+  min-height: 40px;
+  padding: 8px 16px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  color: #2F6BFF;
+  background: #FFFFFF;
+  border: 1px solid #B9CCFF;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.gallery-card-copy:hover {
+  background: #EEF3FF;
+}
+
+.gallery-copy-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }
