@@ -12,15 +12,47 @@ import './GalleryHome.css';
 export default function GalleryHome({ onNavigate }) {
   const [query, setQuery] = useState('');
   const [copiedId, setCopiedId] = useState(null);
+  const [copyFailedId, setCopyFailedId] = useState(null);
   const open = (e, path) => {
     e.preventDefault();
     onNavigate(path);
   };
   const copyLink = async (t) => {
     const url = `${window.location.origin}${t.path}`;
-    await navigator.clipboard.writeText(url);
-    setCopiedId(t.id);
-    window.setTimeout(() => setCopiedId((id) => (id === t.id ? null : id)), 2000);
+    let copied = false;
+    if (navigator.clipboard?.writeText) {
+      try {
+        await navigator.clipboard.writeText(url);
+        copied = true;
+      } catch {
+        copied = false;
+      }
+    }
+    if (!copied) {
+      // Fallback for non-secure contexts and denied clipboard permission.
+      const textarea = document.createElement('textarea');
+      textarea.value = url;
+      textarea.setAttribute('readonly', '');
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        copied = document.execCommand('copy');
+      } catch {
+        copied = false;
+      }
+      document.body.removeChild(textarea);
+    }
+    if (copied) {
+      setCopyFailedId(null);
+      setCopiedId(t.id);
+      window.setTimeout(() => setCopiedId((id) => (id === t.id ? null : id)), 2000);
+    } else {
+      setCopiedId(null);
+      setCopyFailedId(t.id);
+      window.setTimeout(() => setCopyFailedId((id) => (id === t.id ? null : id)), 4000);
+    }
   };
 
   const visible = useMemo(() => {
@@ -126,7 +158,11 @@ export default function GalleryHome({ onNavigate }) {
               </div>
               <p className="gallery-card-link">{t.path}</p>
               <span className="gallery-copy-status" role="status" aria-live="polite">
-                {copiedId === t.id ? `${t.event} ${t.name} link copied` : ''}
+                {copiedId === t.id
+                  ? `${t.event} ${t.name} link copied`
+                  : copyFailedId === t.id
+                    ? `Copy failed — copy the ${t.event} ${t.name} link shown below`
+                    : ''}
               </span>
             </div>
           </article>
