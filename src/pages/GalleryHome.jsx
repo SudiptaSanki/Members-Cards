@@ -68,6 +68,9 @@ export default function GalleryHome({ onNavigate }) {
 
   return (
     <div className="gallery">
+      <a className="gallery-skip-link" href="#gallery-templates">
+        Skip to templates
+      </a>
       <header className="gallery-header">
         <a className="gallery-brand" href="/" onClick={(e) => open(e, '/')}>
           <img src={PLATFORM.favicon} alt="" width="30" height="30" />
@@ -109,7 +112,7 @@ export default function GalleryHome({ onNavigate }) {
         )}
       </div>
 
-      <section className="gallery-grid" aria-label="Card templates">
+      <section className="gallery-grid" id="gallery-templates" tabIndex={-1} aria-label="Card templates">
         {visible.map((t) => (
           <article className="gallery-card" key={t.id}>
             <a
@@ -126,6 +129,7 @@ export default function GalleryHome({ onNavigate }) {
                     title={`${t.event} ${t.name} — live preview`}
                     loading="lazy"
                     tabIndex={-1}
+                    aria-hidden="true"
                   />
                 </span>
               ) : (

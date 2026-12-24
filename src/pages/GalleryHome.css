@@ -303,3 +303,57 @@
   clip: rect(0 0 0 0);
   white-space: nowrap;
 }
+
+/* Keyboard focus: a clear ring on every interactive gallery
+   element, only for keyboard-style focus so mouse users see no
+   change. Outline (not border/box-shadow alone) so it never
+   shifts layout, in the gallery accent colour. */
+.gallery-brand:focus-visible,
+.gallery-card-btn:focus-visible,
+.gallery-card-copy:focus-visible,
+.gallery-search-clear:focus-visible,
+.gallery-footer a:focus-visible {
+  outline: 3px solid #2F6BFF;
+  outline-offset: 3px;
+}
+
+/* The cover link fills the card top and the card clips overflow,
+   so its ring sits just inside the cover edge to stay visible. */
+.gallery-card-cover:focus-visible {
+  outline: 3px solid #2F6BFF;
+  outline-offset: -3px;
+}
+
+/* Search input keeps its existing focus border/shadow and gains
+   the same ring, replacing the removed default outline. */
+.gallery-search-input:focus-visible {
+  outline: 3px solid #2F6BFF;
+  outline-offset: 2px;
+}
+
+/* Skip link: hidden until keyboard focus, then pinned top-left
+   with the same focus ring as the rest of the gallery. */
+.gallery-skip-link {
+  position: fixed;
+  left: 16px;
+  top: -48px;
+  z-index: 10;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: #17233B;
+  color: #FFFFFF;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.gallery-skip-link:focus-visible {
+  top: 16px;
+  outline: 3px solid #2F6BFF;
+  outline-offset: 3px;
+}
+
+/* The skip target receives focus programmatically; it is not a
+   tab stop, so it should not draw a ring of its own. */
+.gallery-grid:focus {
+  outline: none;
+}
