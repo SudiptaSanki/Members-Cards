@@ -66,6 +66,22 @@ const PAPERFOLD_LOGO =
     '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#EEF1F1"/><path d="M50,14 L86,50 L50,86 L14,50 Z" fill="none" stroke="#20262A" stroke-width="6"/><circle cx="50" cy="50" r="7" fill="#D64533"/></svg>',
   );
 
+import KilnHouseMemberCard from './kilnhouse/KilnHouseMemberCard';
+import KILNHOUSE_SAMPLE_B64 from './kilnhouse/assets/card-sample.webp.b64?raw';
+const KILNHOUSE_SAMPLE = `data:image/webp;base64,${KILNHOUSE_SAMPLE_B64.trim()}`;
+
+const KILNHOUSE_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#F7EFE3"/><path d="M28,82 L28,46 A22,22 0 0 1 72,46 L72,82 Z" fill="none" stroke="#B4552D" stroke-width="6"/><circle cx="50" cy="64" r="7" fill="#3B2416"/></svg>',
+  );
+
+const KILNHOUSE_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#F7EFE3"/><path d="M28,82 L28,46 A22,22 0 0 1 72,46 L72,82 Z" fill="none" stroke="#B4552D" stroke-width="6"/><circle cx="50" cy="64" r="7" fill="#3B2416"/></svg>',
+  );
+
 import GdgTmslMemberCard from './gdg-tmsl/GdgTmslMemberCard';
 import FofKolkataAttendeeCard from './fof-kolkata/FofKolkataAttendeeCard';
 import HackNightParticipantCard from './hacknight/HackNightParticipantCard';
@@ -533,6 +549,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: PaperFoldMemberCard,
+  },
+  {
+    id: 'kilnhouse-membercard',
+    event: 'KilnHouse',
+    eventFull: 'KilnHouse — a pottery studio',
+    name: 'Member Card',
+    path: '/KilnHouse/member-card',
+    title: 'KilnHouse | Member Card Generator',
+    description:
+      'Create your KilnHouse pottery studio member card. Add your photo, name and studio role, and download it in high quality!',
+    favicon: KILNHOUSE_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#3B2416',
+    cover: KILNHOUSE_SAMPLE,
+    logo: KILNHOUSE_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: KilnHouseMemberCard,
   },
   {
     id: 'sketchbook-membercard',

@@ -53,6 +53,7 @@ Every template has its own page, its own design and its own link, so a host can 
 | `/TrailHead/member-card` | TrailHead hiking & trekking club member card |
 | `/Saltline/member-card` | Saltline sailing & surf club member card |
 | `/PaperFold/member-card` | PaperFold origami society member card |
+| `/KilnHouse/member-card` | KilnHouse pottery studio member card |
 
 Template routes follow one pattern: `/<event>/<template>`.
 
@@ -87,6 +88,7 @@ Template routes follow one pattern: `/<event>/<template>`.
 | Member Card | TrailHead — a hiking & trekking club | `/TrailHead/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | Saltline — a sailing & surf club | `/Saltline/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 | Member Card | PaperFold — an origami society | `/PaperFold/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
+| Member Card | KilnHouse — a pottery studio | `/KilnHouse/member-card` | Portrait (4:5), sized for LinkedIn and Instagram posts |
 
 More templates are added over time. Each one is independent: its own route, favicon, title and design.
 
