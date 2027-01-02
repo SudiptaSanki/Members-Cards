@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip"><rect x="0" y="0" width="520" height="650" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <!-- Cream right panel; left column (x 0-196) stays open so the
+         pottery photograph shows through. -->
+    <rect x="196" y="0" width="324" height="650" fill="#F7EFE3"/>
+    <rect x="196" y="0" width="5" height="650" fill="#B4552D"/>
+    <!-- Stacked wordmark -->
+    <text x="228" y="88" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="700" letter-spacing="5" fill="#3B2416">KILN</text>
+    <text x="228" y="128" font-family="Georgia, 'Times New Roman', serif" font-size="36" font-weight="700" letter-spacing="5" fill="#3B2416">HOUSE</text>
+    <rect x="230" y="140" width="64" height="4" fill="#B4552D"/>
+    <text x="230" y="164" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="10" font-weight="700" letter-spacing="3.5" fill="#7A7C5A">POTTERY STUDIO</text>
+    <!-- Kiln arch mark, top right -->
+    <path d="M448,128 L448,84 A26,26 0 0 1 500,84 L500,128 Z" fill="none" stroke="#B4552D" stroke-width="4"/>
+    <path d="M462,128 L462,96 A12,12 0 0 1 486,96 L486,128 Z" fill="#E8D8BE"/>
+    <circle cx="474" cy="112" r="5" fill="#B4552D"/>
+    <!-- Glaze dots at the foot of the panel -->
+    <g>
+      <circle cx="308" cy="588" r="11" fill="#B4552D"/>
+      <circle cx="342" cy="588" r="11" fill="#7A7C5A"/>
+      <circle cx="376" cy="588" r="11" fill="#E0B184"/>
+      <circle cx="410" cy="588" r="11" fill="#3B2416"/>
+    </g>
+    <text x="358" y="622" text-anchor="middle" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="9" font-weight="700" letter-spacing="3" fill="#8A6F57">EST. FOR THE LOVE OF CLAY</text>
+  </g>
+  <rect x="0.5" y="0.5" width="519" height="649" rx="10" fill="none" stroke="#3B2416" stroke-width="1.5" stroke-opacity="0.4"/>
+</svg>
