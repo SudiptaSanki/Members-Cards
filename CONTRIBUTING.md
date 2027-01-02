@@ -98,6 +98,8 @@ npm run build    # production build — must pass before review
 - [ ] Preview and downloaded card match — what members see is
       what they download
 - [ ] New assets are licensed for use, with source noted
+- [ ] New templates follow "Adding a new template" above,
+      including the registry entry and `CREDITS.md`
 - [ ] GDG TMSL and FOF Kolkata templates untouched
 - [ ] Gallery still lists every template and search still works
 
@@ -108,3 +110,4 @@ npm run build    # production build — must pass before review
   get empty alt text.
 - Do not rely on colour alone to convey state.
 - Respect `prefers-reduced-motion` for any animation you add.
+
