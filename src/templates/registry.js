@@ -50,6 +50,22 @@ const SALTLINE_LOGO =
     '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#0B2A3C"/><circle cx="50" cy="42" r="24" fill="none" stroke="#FF6B4A" stroke-width="6"/><path d="M14,78 q12,-10 24,0 t24,0 t24,0" fill="none" stroke="#14919B" stroke-width="6" stroke-linecap="round"/></svg>',
   );
 
+import PaperFoldMemberCard from './paperfold/PaperFoldMemberCard';
+import PAPERFOLD_SAMPLE_B64 from './paperfold/assets/card-sample.webp.b64?raw';
+const PAPERFOLD_SAMPLE = `data:image/webp;base64,${PAPERFOLD_SAMPLE_B64.trim()}`;
+
+const PAPERFOLD_FAVICON =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#EEF1F1"/><path d="M50,14 L86,50 L50,86 L14,50 Z" fill="none" stroke="#20262A" stroke-width="6"/><circle cx="50" cy="50" r="7" fill="#D64533"/></svg>',
+  );
+
+const PAPERFOLD_LOGO =
+  'data:image/svg+xml;charset=utf-8,' +
+  encodeURIComponent(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" rx="18" fill="#EEF1F1"/><path d="M50,14 L86,50 L50,86 L14,50 Z" fill="none" stroke="#20262A" stroke-width="6"/><circle cx="50" cy="50" r="7" fill="#D64533"/></svg>',
+  );
+
 import GdgTmslMemberCard from './gdg-tmsl/GdgTmslMemberCard';
 import FofKolkataAttendeeCard from './fof-kolkata/FofKolkataAttendeeCard';
 import HackNightParticipantCard from './hacknight/HackNightParticipantCard';
@@ -499,6 +515,24 @@ export const TEMPLATES = [
     livePreview: true,
     ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
     component: SaltlineMemberCard,
+  },
+  {
+    id: 'paperfold-membercard',
+    event: 'PaperFold',
+    eventFull: 'PaperFold — an origami society',
+    name: 'Member Card',
+    path: '/PaperFold/member-card',
+    title: 'PaperFold | Member Card Generator',
+    description:
+      'Create your PaperFold origami society member card. Add your photo, name and fold title, and download it in high quality!',
+    favicon: PAPERFOLD_FAVICON,
+    faviconType: 'image/svg+xml',
+    themeColor: '#20262A',
+    cover: PAPERFOLD_SAMPLE,
+    logo: PAPERFOLD_LOGO,
+    livePreview: true,
+    ratio: 'Portrait card (4:5) · made for LinkedIn & Instagram posts',
+    component: PaperFoldMemberCard,
   },
   {
     id: 'sketchbook-membercard',

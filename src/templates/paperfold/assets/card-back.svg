@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip"><rect x="0" y="0" width="520" height="650" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <!-- Paper body below the crane photograph band (y 0-270 stays
+         open so the photograph shows through). -->
+    <rect x="0" y="270" width="520" height="380" fill="#EEF1F1"/>
+    <rect x="0" y="270" width="520" height="4" fill="#20262A"/>
+    <!-- Faint crease lines on the paper body -->
+    <g stroke="#20262A" stroke-opacity="0.10" stroke-width="2">
+      <line x1="0" y1="274" x2="146" y2="406"/>
+      <line x1="520" y1="274" x2="374" y2="406"/>
+      <line x1="146" y1="406" x2="0" y2="560"/>
+      <line x1="374" y1="406" x2="520" y2="560"/>
+      <line x1="0" y1="462" x2="140" y2="462"/>
+      <line x1="380" y1="462" x2="520" y2="462"/>
+    </g>
+    <!-- Wordmark on the photograph's pale field -->
+    <text x="40" y="84" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700" letter-spacing="4" fill="#20262A">PAPER</text>
+    <text x="40" y="126" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700" letter-spacing="4" fill="#20262A">FOLD</text>
+    <rect x="42" y="138" width="56" height="4" fill="#D64533"/>
+    <text x="42" y="162" font-family="'Helvetica Neue', Arial, 'Liberation Sans', sans-serif" font-size="10" font-weight="700" letter-spacing="3.5" fill="#6B767C">ORIGAMI SOCIETY</text>
+    <!-- Vermilion stamp -->
+    <rect x="42" y="180" width="36" height="36" rx="4" fill="#D64533"/>
+    <text x="60" y="205" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#FFFFFF">PF</text>
+  </g>
+  <rect x="0.5" y="0.5" width="519" height="649" rx="10" fill="none" stroke="#20262A" stroke-width="1.5" stroke-opacity="0.4"/>
+</svg>
