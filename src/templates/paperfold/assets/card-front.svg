@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1950" viewBox="0 0 520 650">
+  <defs>
+    <clipPath id="cardClip"><rect x="0" y="0" width="520" height="650" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#cardClip)">
+    <!-- Diamond mask: paper over the square photo's corners.
+         Diamond points (260,296) (370,406) (260,516) (150,406). -->
+    <path fill="#EEF1F1" fill-rule="evenodd" d="M146,292 h228 v228 h-228 Z M260,296 L370,406 L260,516 L150,406 Z"/>
+    <!-- Fold rings -->
+    <path d="M260,282 L384,406 L260,530 L136,406 Z" fill="none" stroke="#6B767C" stroke-width="2.5" stroke-dasharray="7 6" stroke-opacity="0.8"/>
+    <path d="M260,296 L370,406 L260,516 L150,406 Z" fill="none" stroke="#20262A" stroke-width="6"/>
+    <path d="M260,310 L356,406 L260,502 L164,406 Z" fill="none" stroke="#D64533" stroke-width="2.5"/>
+    <!-- Crease ticks at the diamond points -->
+    <g stroke="#D64533" stroke-width="4" stroke-linecap="round">
+      <line x1="260" y1="278" x2="260" y2="292"/>
+      <line x1="260" y1="520" x2="260" y2="534"/>
+      <line x1="132" y1="406" x2="146" y2="406"/>
+      <line x1="374" y1="406" x2="388" y2="406"/>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="519" height="649" rx="10" fill="none" stroke="#20262A" stroke-width="1.5" stroke-opacity="0.4"/>
+</svg>
